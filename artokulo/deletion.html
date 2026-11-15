@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artokulo - Veri Silme Talebi / Data Deletion Request</title>
+    <style>
+        :root {
+            --bg-color: #0b0f17;
+            --surface-color: #131a26;
+            --primary: #00c29f;
+            --primary-glow: rgba(0, 194, 159, 0.15);
+            --text-main: #f0f4fc;
+            --text-muted: #94a3b8;
+            --border-color: rgba(255, 255, 255, 0.08);
+        }
+        @media (prefers-color-scheme: light) {
+            :root {
+                --bg-color: #f8fafc;
+                --surface-color: #ffffff;
+                --primary: #008f75;
+                --primary-glow: rgba(0, 143, 117, 0.12);
+                --text-main: #0f172a;
+                --text-muted: #64748b;
+                --border-color: rgba(0, 0, 0, 0.08);
+            }
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.65;
+            padding: 24px 16px;
+        }
+        .container { max-width: 760px; margin: 0 auto; }
+        .lang-switcher {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 24px;
+            background: var(--surface-color);
+            padding: 6px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            width: fit-content;
+        }
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-size: 13px;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .lang-btn.active { background: var(--primary); color: #ffffff; }
+        header { margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border-color); }
+        .badge {
+            display: inline-block;
+            background: var(--primary-glow);
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+        h1 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+        section {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 20px 24px;
+            margin-bottom: 16px;
+        }
+        h2 { font-size: 17px; font-weight: 700; color: var(--primary); margin-bottom: 10px; }
+        p, li { font-size: 14px; color: var(--text-muted); margin-bottom: 8px; }
+        ol, ul { margin-left: 20px; margin-bottom: 10px; }
+        a { color: var(--primary); text-decoration: none; }
+        .lang-content { display: none; }
+        .lang-content.active { display: block; }
+        footer {
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lang-switcher">
+            <button class="lang-btn" onclick="setLanguage('tr')" id="btn-tr">🇹🇷 Türkçe</button>
+            <button class="lang-btn" onclick="setLanguage('en')" id="btn-en">🇬🇧 English</button>
+            <button class="lang-btn" onclick="setLanguage('de')" id="btn-de">🇩🇪 Deutsch</button>
+            <button class="lang-btn" onclick="setLanguage('id')" id="btn-id">🇮🇩 Indonesia</button>
+        </div>
+
+        <div class="lang-content" id="content-tr">
+            <header>
+                <span class="badge">Google Play Veri Silme Politikası Uyumluluğu</span>
+                <h1>Veri ve Hesap Silme Prosedürü</h1>
+            </header>
+            <section>
+                <h2>1. Uygulama İçinden Anında Kalıcı Silme</h2>
+                <ol>
+                    <li>Artokulo uygulamasını açın ve alt menüden <strong>Profil</strong> sekmesine gidin.</li>
+                    <li><strong>Tüm Verileri Sıfırla</strong> seçeneğine dokunun ve onaylayın.</li>
+                    <li>Cihazınızdaki tüm harcama kayıtları, bütçe ayarları ve şifreleme anahtarları anında kalıcı olarak silinir.</li>
+                </ol>
+            </section>
+            <section>
+                <h2>2. Uygulama Kaldırıldığında veya E-posta İle Talep</h2>
+                <p>Artokulo merkezi bir sunucuda kullanıcı hesabı veya harcama geçmişi tutmaz; uygulamayı cihazınızdan sildiğinizde tüm yerel veriler otomatik olarak yok edilir. Ek destek veya silme teyidi için <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> adresine e-posta gönderebilirsiniz.</p>
+            </section>
+        </div>
+
+        <div class="lang-content" id="content-en">
+            <header>
+                <span class="badge">Google Play Data Deletion Policy</span>
+                <h1>Data &amp; Account Deletion Procedure</h1>
+            </header>
+            <section>
+                <h2>1. Instant In-App Data Deletion</h2>
+                <ol>
+                    <li>Open the Artokulo app and navigate to the <strong>Profile</strong> tab.</li>
+                    <li>Tap <strong>Reset All Data</strong> and confirm.</li>
+                    <li>All local expense records, budgets, and cryptographic keys on your device are permanently erased immediately.</li>
+                </ol>
+            </section>
+            <section>
+                <h2>2. Uninstalling or Requesting Support via Email</h2>
+                <p>Artokulo does not store personal user accounts or expense histories on central servers; uninstalling the app automatically purges all local data. For any inquiries or deletion confirmation, contact us at <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a>.</p>
+            </section>
+        </div>
+
+        <div class="lang-content" id="content-de">
+            <header>
+                <span class="badge">Google Play-Richtlinie zur Datenlöschung</span>
+                <h1>Verfahren zur Datenlöschung</h1>
+            </header>
+            <section>
+                <h2>1. Sofortige Löschung in der App</h2>
+                <ol>
+                    <li>Öffnen Sie Artokulo und wechseln Sie zum Reiter <strong>Profil</strong>.</li>
+                    <li>Tippen Sie auf <strong>Alle Daten zurücksetzen</strong> und bestätigen Sie.</li>
+                    <li>Alle lokalen Ausgaben, Budgets und Schlüssel werden sofort unwiderruflich gelöscht.</li>
+                </ol>
+            </section>
+            <section>
+                <h2>2. Deinstallation oder Anfrage per E-Mail</h2>
+                <p>Artokulo speichert keine Nutzerkonten auf zentralen Servern. Durch das Deinstallieren der App werden alle lokalen Daten automatisch entfernt. Kontakt: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a>.</p>
+            </section>
+        </div>
+
+        <div class="lang-content" id="content-id">
+            <header>
+                <span class="badge">Kebijakan Penghapusan Data Google Play</span>
+                <h1>Prosedur Penghapusan Data</h1>
+            </header>
+            <section>
+                <h2>1. Penghapusan Langsung dari Dalam Aplikasi</h2>
+                <ol>
+                    <li>Buka aplikasi Artokulo dan buka tab <strong>Profil</strong>.</li>
+                    <li>Ketuk <strong>Reset Semua Data</strong> lalu konfirmasi.</li>
+                    <li>Seluruh catatan pengeluaran dan anggaran lokal di perangkat Anda akan langsung dihapus secara permanen.</li>
+                </ol>
+            </section>
+            <section>
+                <h2>2. Mencopot Aplikasi atau Permintaan melalui Email</h2>
+                <p>Artokulo tidak menyimpan akun pengguna di server pusat; mencopot pemasangan aplikasi akan otomatis menghapus seluruh data lokal. Hubungi kami di <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a>.</p>
+            </section>
+        </div>
+
+        <footer>
+            &copy; 2026 Artokulo. All rights reserved. • <a href="privacy.html">Privacy Policy</a> • <a href="terms.html">Terms of Service</a> • <a href="deletion.html">Data Deletion</a>
+        </footer>
+    </div>
+
+    <script>
+        function setLanguage(lang) {
+            var validLangs = ['tr', 'en', 'de', 'id'];
+            if (!validLangs.includes(lang)) { lang = 'en'; }
+            document.querySelectorAll('.lang-content').forEach(function(el) { el.classList.remove('active'); });
+            document.querySelectorAll('.lang-btn').forEach(function(el) { el.classList.remove('active'); });
+            var targetContent = document.getElementById('content-' + lang);
+            var targetBtn = document.getElementById('btn-' + lang);
+            if (targetContent) targetContent.classList.add('active');
+            if (targetBtn) targetBtn.classList.add('active');
+            try {
+                var url = new URL(window.location);
+                url.searchParams.set('lang', lang);
+                window.history.replaceState({}, '', url);
+            } catch(e) {}
+        }
+        var params = new URLSearchParams(window.location.search);
+        var initialLang = params.get('lang');
+        if (!initialLang) {
+            var browserLang = (navigator.language || 'en').substring(0, 2).toLowerCase();
+            initialLang = (browserLang === 'tr' || browserLang === 'de' || browserLang === 'id') ? browserLang : 'en';
+        }
+        setLanguage(initialLang);
+    </script>
+</body>
+</html>

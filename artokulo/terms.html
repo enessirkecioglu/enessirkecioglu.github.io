@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Artokulo - Kullanım Koşulları / Terms of Service / Ketentuan Layanan</title>
+    <title>Artokulo - Kullanım Koşulları / Terms of Service / Nutzungsbedingungen / Ketentuan Layanan</title>
     <style>
         :root {
             --bg-color: #0b0f17;
@@ -43,6 +43,7 @@
         }
         .lang-switcher {
             display: flex;
+            flex-wrap: wrap;
             gap: 8px;
             margin-bottom: 24px;
             background: var(--surface-color);
@@ -129,6 +130,8 @@
             font-size: 14px;
         }
         li { margin-bottom: 6px; }
+        a { color: var(--primary); text-decoration: none; }
+        a:hover { text-decoration: underline; }
         .lang-content { display: none; }
         .lang-content.active { display: block; }
         footer {
@@ -147,6 +150,7 @@
         <div class="lang-switcher">
             <button class="lang-btn" onclick="setLanguage('tr')" id="btn-tr">🇹🇷 Türkçe</button>
             <button class="lang-btn" onclick="setLanguage('en')" id="btn-en">🇬🇧 English</button>
+            <button class="lang-btn" onclick="setLanguage('de')" id="btn-de">🇩🇪 Deutsch</button>
             <button class="lang-btn" onclick="setLanguage('id')" id="btn-id">🇮🇩 Indonesia</button>
         </div>
 
@@ -154,17 +158,17 @@
         <div class="lang-content" id="content-tr">
             <header>
                 <span class="badge">Artokulo Yasal</span>
-                <h1>Kullanım Koşulları</h1>
-                <p class="date">Son Güncelleme: 17 Ekim 2026 • Sürüm 1.0.0</p>
+                <h1>Kullanım Koşulları (Terms of Service)</h1>
+                <p class="date">Son Güncelleme: 15 Kasım 2026 • Sürüm 1.1.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Kullanım Şartları Özeti:</strong> Artokulo uygulamasını indirerek bu sözleşmedeki şartları kabul etmiş olursunuz. Artokulo, kişisel finans ve bütçe yönetimi sağlayan bir yardımcı araçtır; resmi muhasebe, vergi danışmanlığı veya yatırım tavsiyesi sunmaz.
+                <strong>Kullanım Şartları Özeti:</strong> Artokulo uygulamasını indirerek veya kullanarak bu sözleşmedeki şartları kabul etmiş olursunuz. Artokulo, kişisel finans ve bütçe yönetimi sağlayan bir yardımcı araçtır; resmi muhasebe, vergi danışmanlığı, bankacılık hizmeti veya lisanslı yatırım tavsiyesi sunmaz.
             </div>
 
             <section>
                 <h2>1. Hizmetin Kapsamı</h2>
-                <p>Artokulo; fiş görseli ayrıştırma, harcama gruplama, aylık bütçe kotası ve ürün bazlı fiyat sapması (shrinkflation / gizli zam) analitiği sağlar. Uygulama kişisel bütçe farkındalığı oluşturmak amacıyla geliştirilmiştir.</p>
+                <p>Artokulo; fiş görseli ayrıştırma, harcama gruplama, aylık bütçe kotası ve ürün bazlı fiyat/gramaj sapması (shrinkflation / gizli zam) analitiği sağlar. Uygulama yalnızca kişisel bütçe farkındalığı oluşturmak amacıyla geliştirilmiştir.</p>
             </section>
 
             <section>
@@ -174,23 +178,24 @@
 
             <section>
                 <h2>3. Abonelik ve Ücretlendirme (Artokulo Pro)</h2>
-                <p>Standart kullanıcılar aylık 10 adet ücretsiz fiş tarama hakkına sahiptir. Sınırsız fiş taraması ve derinlemesine enflasyon geçmişi analizleri için Artokulo Pro aboneliği sunulur. Abonelik ödemeleri kullanıcının Apple Kimliği / App Store hesabı üzerinden yürütülür.</p>
+                <p>Standart kullanıcılar aylık 10 adet ücretsiz fiş tarama hakkına ve yeni kurulumda 7 günlük ücretsiz Pro deneme süresine sahiptir. Sınırsız akıllı fiş taraması, kişisel sepet enflasyonu analitiği, Shrinkflation Müzesi ve CSV dışa aktarma özellikleri için aylık veya yıllık <strong>Artokulo Pro</strong> aboneliği sunulur.</p>
+                <p>Abonelik ödemeleri ve faturalandırma işlemleri, kullandığınız cihaza bağlı olarak doğrudan <strong>Google Play Store (Google Play Faturalandırma)</strong> veya <strong>Apple App Store (In-App Purchase)</strong> hesabınız üzerinden güvenli bir şekilde yürütülür. Mevcut abonelik döneminin bitiminden en az 24 saat önce iptal edilmediği sürece abonelikler otomatik olarak yenilenir. Aboneliğinizi dilediğiniz zaman <strong>Google Play Store &gt; Ödemeler ve Abonelikler &gt; Abonelikler</strong> veya <strong>Apple App Store &gt; Abonelikler</strong> menüsünden yönetebilir ya da ücretsiz iptal edebilirsiniz.</p>
             </section>
 
             <section>
-                <h2>4. Fikri Mülkiyet Hakları</h2>
-                <p>Artokulo logosu, kullanıcı arayüzü tasarımı, algoritmaları ve tüm materyalleri telif hakkı ile korunmaktadır. Kopyalanamaz, çoğaltılamaz veya tersine mühendisliğe tabi tutulamaz.</p>
+                <h2>4. Cihaz Güvenliği ve Fikri Mülkiyet Hakları</h2>
+                <p>Cihazınızın biyometrik güvenliğini ve PIN kilidini korumak kullanıcının sorumluluğundadır. Artokulo logosu, kullanıcı arayüzü tasarımı, algoritmaları ve kaynak kodu fikri mülkiyet yasaları ile korunmaktadır; kopyalanamaz, çoğaltılamaz veya tersine mühendisliğe tabi tutulamaz.</p>
             </section>
 
             <section>
                 <h2>5. Sorumluluğun Sınırlandırılması</h2>
-                <p>Artokulo, uygulamanın kullanımından kaynaklanabilecek doğrudan veya dolaylı maddi veya manevi kayıplardan sorumlu tutulamaz. Yazılım "olduğu gibi" (as-is) sunulur.</p>
+                <p>Artokulo, uygulamanın kullanımından kaynaklanabilecek doğrudan veya dolaylı maddi ya da manevi kayıplardan sorumlu tutulamaz. Yazılım "olduğu gibi" (as-is) sunulur.</p>
             </section>
 
             <section>
                 <h2>6. Değişiklikler ve İletişim</h2>
-                <p>Kullanım koşulları zaman zaman güncellenebilir. Herhangi bir sorunuz için:</p>
-                <p><strong>E-posta:</strong> support@artokulo.com</p>
+                <p>Kullanım koşulları zaman zaman güncellenebilir. Gizlilik ve veri silme detayları için <a href="privacy.html?lang=tr">Gizlilik Politikası</a> ve <a href="deletion.html?lang=tr">Veri Silme Talebi</a> sayfalarımızı inceleyebilirsiniz. Herhangi bir sorunuz için:</p>
+                <p><strong>E-posta:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
             </section>
         </div>
 
@@ -199,16 +204,16 @@
             <header>
                 <span class="badge">Artokulo Legal</span>
                 <h1>Terms of Service</h1>
-                <p class="date">Last Updated: October 17, 2026 • Version 1.0.0</p>
+                <p class="date">Last Updated: November 15, 2026 • Version 1.1.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Terms Summary:</strong> By downloading and using Artokulo, you agree to these Terms. Artokulo is an intelligent personal expense and budget assistant; it does not provide certified accounting, tax audit, or licensed investment advice.
+                <strong>Terms Summary:</strong> By downloading and using Artokulo, you agree to these Terms. Artokulo is an intelligent personal expense and budget assistant; it does not provide certified accounting, tax audit, banking services, or licensed financial investment advice.
             </div>
 
             <section>
                 <h2>1. Scope of Service</h2>
-                <p>Artokulo provides automated receipt line-item parsing, monthly budget management, and personal basket price drift (shrinkflation / price hike) detection. The service is strictly intended for personal financial awareness.</p>
+                <p>Artokulo provides automated receipt line-item parsing, monthly budget management, and personal basket price drift (shrinkflation / hidden price hike) detection. The service is strictly intended for personal financial awareness.</p>
             </section>
 
             <section>
@@ -218,12 +223,13 @@
 
             <section>
                 <h2>3. Subscriptions &amp; Purchases (Artokulo Pro)</h2>
-                <p>Standard users receive a monthly allowance of 10 free receipt scans. Artokulo Pro unlocks unlimited scanning, data exports, and multi-year inflation analytics. Payments are processed securely via Apple In-App Purchase through your Apple ID.</p>
+                <p>Standard users receive a monthly allowance of 10 free receipt scans along with a 7-day complimentary Pro trial upon initial installation. <strong>Artokulo Pro</strong> (available as Monthly or Yearly plans) unlocks unlimited smart receipt scanning, personal basket inflation analytics, the Shrinkflation Museum, and spreadsheet-compatible CSV exports.</p>
+                <p>Payments and subscriptions are processed securely through <strong>Google Play Store (Google Play Billing)</strong> on Android devices or <strong>Apple App Store (In-App Purchase)</strong> on iOS devices. Subscriptions automatically renew unless canceled at least 24 hours before the end of the current billing period. You can manage or cancel your subscription at any time via <strong>Google Play Store &gt; Payments &amp; subscriptions &gt; Subscriptions</strong> or <strong>Apple App Store &gt; Subscriptions</strong>.</p>
             </section>
 
             <section>
-                <h2>4. Intellectual Property</h2>
-                <p>The Artokulo application, logos, UI designs, algorithms, and source code are protected by intellectual property laws. Reverse engineering, redistribution, or unauthorized duplication is strictly prohibited.</p>
+                <h2>4. Device Security &amp; Intellectual Property</h2>
+                <p>Users are responsible for maintaining their device's biometric and PIN security. The Artokulo application, logos, UI designs, algorithms, and source code are protected by international intellectual property laws. Reverse engineering, redistribution, or unauthorized duplication is strictly prohibited.</p>
             </section>
 
             <section>
@@ -233,8 +239,53 @@
 
             <section>
                 <h2>6. Changes &amp; Contact</h2>
-                <p>These terms may be revised periodically. For inquiries:</p>
-                <p><strong>Email:</strong> support@artokulo.com</p>
+                <p>These terms may be revised periodically. Please also review our <a href="privacy.html?lang=en">Privacy Policy</a> and <a href="deletion.html?lang=en">Data Deletion Policy</a>. For inquiries:</p>
+                <p><strong>Email:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
+            </section>
+        </div>
+
+        <!-- ================= GERMAN CONTENT ================= -->
+        <div class="lang-content" id="content-de">
+            <header>
+                <span class="badge">Artokulo Rechtliches</span>
+                <h1>Nutzungsbedingungen</h1>
+                <p class="date">Zuletzt aktualisiert: 15. November 2026 • Version 1.1.0</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Zusammenfassung:</strong> Durch das Herunterladen und Verwenden von Artokulo stimmen Sie diesen Nutzungsbedingungen zu. Artokulo ist ein intelligenter Assistent für persönliche Ausgaben und Budgetplanung und bietet keine zertifizierte Buchhaltung, Steuerberatung oder lizenzierte Anlageberatung.
+            </div>
+
+            <section>
+                <h2>1. Leistungsumfang</h2>
+                <p>Artokulo bietet automatische Beleg- und Einzelpostenerkennung, monatliche Budgetverwaltung sowie die Erkennung versteckter Preiserhöhungen und Mogelpackungen (Shrinkflation) für den persönlichen Finanzüberblick.</p>
+            </section>
+
+            <section>
+                <h2>2. KI-Genauigkeit &amp; Überprüfungspflicht</h2>
+                <p>Die Extraktion von Belegdaten erfolgt über multimodale KI-Bilderkennungsmodelle. Durch verblasstes Thermopapier, Knicke oder schwache Beleuchtung kann es vereinzelt zu Lesefehlern kommen. Nutzer sind dafür verantwortlich, alle Beträge und Positionen vor dem Speichern auf dem Überprüfungsbildschirm zu kontrollieren.</p>
+            </section>
+
+            <section>
+                <h2>3. Abonnements &amp; Zahlungen (Artokulo Pro)</h2>
+                <p>Standardnutzer erhalten monatlich 10 kostenlose Beleg-Scans sowie eine 7-tägige kostenlose Pro-Testphase. <strong>Artokulo Pro</strong> (als Monats- oder Jahresplan verfügbar) schaltet unbegrenzte Beleg-Scans, persönliche Warenkorb-Inflationsanalysen, das Shrinkflation-Museum und den CSV-Datenexport frei.</p>
+                <p>Zahlungen und Abonnements werden sicher über den <strong>Google Play Store (Google Play Billing)</strong> auf Android-Geräten bzw. den <strong>Apple App Store (In-App-Kauf)</strong> auf iOS-Geräten abgewickelt. Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ablauf des aktuellen Abrechnungszeitraums gekündigt werden. Sie können Ihr Abonnement jederzeit unter <strong>Google Play Store &gt; Zahlungen &amp; Abos &gt; Abos</strong> oder in den <strong>Apple App Store-Abonnements</strong> verwalten und kündigen.</p>
+            </section>
+
+            <section>
+                <h2>4. Geistiges Eigentum</h2>
+                <p>Die Anwendung Artokulo, Logos, Benutzeroberflächen, Algorithmen und der Quellcode sind urheberrechtlich geschützt. Reverse Engineering, Weiterverbreitung oder unbefugte Vervielfältigung sind untersagt.</p>
+            </section>
+
+            <section>
+                <h2>5. Haftungsbeschränkung</h2>
+                <p>Artokulo wird ohne Mängelgewähr („wie besehen“) bereitgestellt. Artokulo haftet nicht für direkte oder indirekte finanzielle Abweichungen.</p>
+            </section>
+
+            <section>
+                <h2>6. Änderungen &amp; Kontakt</h2>
+                <p>Weitere Informationen finden Sie in unserer <a href="privacy.html?lang=de">Datenschutzerklärung</a> und <a href="deletion.html?lang=de">Richtlinie zur Datenlöschung</a>. Bei Fragen erreichen Sie uns unter:</p>
+                <p><strong>E-Mail:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
             </section>
         </div>
 
@@ -243,11 +294,11 @@
             <header>
                 <span class="badge">Legal Artokulo</span>
                 <h1>Ketentuan Layanan</h1>
-                <p class="date">Terakhir Diperbarui: 17 Oktober 2026 • Versi 1.0.0</p>
+                <p class="date">Terakhir Diperbarui: 15 November 2026 • Versi 1.1.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Ringkasan Ketentuan:</strong> Dengan mengunduh dan menggunakan Artokulo, Anda menyetujui ketentuan ini. Artokulo adalah asisten pengeluaran pribadi cerdas; aplikasi ini bukan layanan akuntansi resmi, penasihat pajak, atau konsultan keuangan berlisensi.
+                <strong>Ringkasan Ketentuan:</strong> Dengan mengunduh dan menggunakan Artokulo, Anda menyetujui ketentuan ini. Artokulo adalah asisten pengeluaran pribadi cerdas; aplikasi ini bukan layanan akuntansi resmi, penasihat pajak, layanan perbankan, atau konsultan keuangan berlisensi.
             </div>
 
             <section>
@@ -261,8 +312,9 @@
             </section>
 
             <section>
-                <h2>3. Langganan &amp; Paket Pro</h2>
-                <p>Pengguna standar mendapatkan 10 kali pemindaian struk gratis setiap bulan. Paket Artokulo Pro menawarkan pemindaian tak terbatas dan analisis inflasi mendalam. Pembayaran diproses dengan aman melalui Apple In-App Purchase.</p>
+                <h2>3. Langganan &amp; Paket Pro (Artokulo Pro)</h2>
+                <p>Pengguna standar mendapatkan 10 kali pemindaian struk gratis setiap bulan serta uji coba gratis Pro selama 7 hari. Paket <strong>Artokulo Pro</strong> (Bulanan atau Tahunan) menawarkan pemindaian cerdas tanpa batas, analisis inflasi keranjang pribadi, Museum Shrinkflation, dan ekspor CSV.</p>
+                <p>Pembayaran dan langganan diproses dengan aman melalui <strong>Google Play Store (Google Play Billing)</strong> di perangkat Android atau <strong>Apple App Store (In-App Purchase)</strong> di perangkat iOS. Langganan diperpanjang secara otomatis kecuali dibatalkan setidaknya 24 jam sebelum akhir periode berjalan. Anda dapat mengelola atau membatalkan langganan kapan saja melalui menu <strong>Google Play Store &gt; Pembayaran &amp; langganan &gt; Langganan</strong> atau <strong>Apple App Store &gt; Langganan</strong>.</p>
             </section>
 
             <section>
@@ -277,19 +329,19 @@
 
             <section>
                 <h2>6. Kontak Kami</h2>
-                <p>Untuk pertanyaan terkait ketentuan layanan ini:</p>
-                <p><strong>Email:</strong> support@artokulo.com</p>
+                <p>Lihat juga <a href="privacy.html?lang=id">Kebijakan Privasi</a> dan <a href="deletion.html?lang=id">Prosedur Penghapusan Data</a> kami. Untuk pertanyaan terkait ketentuan layanan ini:</p>
+                <p><strong>Email:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
             </section>
         </div>
 
         <footer>
-            &copy; 2026 Artokulo Inc. All rights reserved.
+            &copy; 2026 Artokulo. All rights reserved. • <a href="privacy.html">Privacy Policy</a> • <a href="terms.html">Terms of Service</a> • <a href="deletion.html">Data Deletion</a>
         </footer>
     </div>
 
     <script>
         function setLanguage(lang) {
-            var validLangs = ['tr', 'en', 'id'];
+            var validLangs = ['tr', 'en', 'de', 'id'];
             if (!validLangs.includes(lang)) { lang = 'en'; }
             
             document.querySelectorAll('.lang-content').forEach(function(el) {
@@ -315,7 +367,7 @@
         var initialLang = params.get('lang');
         if (!initialLang) {
             var browserLang = (navigator.language || 'en').substring(0, 2).toLowerCase();
-            initialLang = (browserLang === 'tr' || browserLang === 'id') ? browserLang : 'en';
+            initialLang = (browserLang === 'tr' || browserLang === 'de' || browserLang === 'id') ? browserLang : 'en';
         }
         setLanguage(initialLang);
     </script>

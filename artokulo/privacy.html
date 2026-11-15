@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Artokulo - Gizlilik Politikası / Privacy Policy / Kebijakan Privasi</title>
+    <title>Artokulo - Gizlilik Politikası / Privacy Policy / Datenschutzerklärung / Kebijakan Privasi</title>
     <style>
         :root {
             --bg-color: #0b0f17;
@@ -43,6 +43,7 @@
         }
         .lang-switcher {
             display: flex;
+            flex-wrap: wrap;
             gap: 8px;
             margin-bottom: 24px;
             background: var(--surface-color);
@@ -129,6 +130,8 @@
             font-size: 14px;
         }
         li { margin-bottom: 6px; }
+        a { color: var(--primary); text-decoration: none; }
+        a:hover { text-decoration: underline; }
         .lang-content { display: none; }
         .lang-content.active { display: block; }
         footer {
@@ -147,113 +150,162 @@
         <div class="lang-switcher">
             <button class="lang-btn" onclick="setLanguage('tr')" id="btn-tr">🇹🇷 Türkçe</button>
             <button class="lang-btn" onclick="setLanguage('en')" id="btn-en">🇬🇧 English</button>
+            <button class="lang-btn" onclick="setLanguage('de')" id="btn-de">🇩🇪 Deutsch</button>
             <button class="lang-btn" onclick="setLanguage('id')" id="btn-id">🇮🇩 Indonesia</button>
         </div>
 
         <!-- ================= TURKISH CONTENT ================= -->
         <div class="lang-content" id="content-tr">
             <header>
-                <span class="badge">Artokulo Yasal</span>
+                <span class="badge">Google Play Data Safety &amp; KVKK / GDPR Uyumlu</span>
                 <h1>Gizlilik Politikası</h1>
-                <p class="date">Son Güncelleme: 17 Ekim 2026 • Sürüm 1.0.0</p>
+                <p class="date">Son Güncelleme: 15 Kasım 2026 • Sürüm 1.1.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Gizlilik İlkemiz:</strong> Artokulo, gizliliğinizi en üst düzeyde korumayı taahhüt eder. Harcama ve fiş verileriniz cihazınızda yerel olarak saklanır. Kişisel verileriniz hiçbir üçüncü tarafa veya reklam şirketine satılmaz.
+                <strong>Gizlilik İlkemiz:</strong> Artokulo, sıfır-bilgi (zero-knowledge) yaklaşımıyla gizliliğinizi en üst düzeyde korur. Harcama ve fiş verileriniz cihazınızda yerel olarak saklanır. Kişisel veya finansal verileriniz hiçbir üçüncü tarafa ya da reklam ağlarına satılmaz; uygulamada reklam SDK'sı bulunmaz.
             </div>
 
             <section>
                 <h2>1. Toplanan Veriler ve Kullanım Amacı</h2>
                 <p>Artokulo uygulaması yalnızca kişisel bütçe ve harcama yönetimi işlevlerini sunmak amacıyla aşağıdaki verileri işler:</p>
                 <ul>
-                    <li><strong>Fiş Görselleri:</strong> Kamera veya fotoğraf galerisinden seçtiğiniz fişler, satır bazlı ürün ve harcama kalemlerini ayrıştırmak amacıyla işlenir.</li>
+                    <li><strong>Fiş Görselleri (İsteğe Bağlı):</strong> Kamera veya fotoğraf galerisinden seçtiğiniz fişler, satır bazlı ürün, tarih ve harcama kalemlerini ayrıştırmak amacıyla işlenir.</li>
                     <li><strong>Harcama Kayıtları:</strong> Mağaza adı, tarih, para birimi, kategori ve sepet ürünleri cihazınızın güvenli yerel depolama alanında tutulur.</li>
-                    <li><strong>Kullanıcı Tercihleri:</strong> Para birimi, dil tercihi ve aylık bütçe limitiniz.</li>
+                    <li><strong>Satın Alma Durumu:</strong> Artokulo Pro abonelik yetkisi Google Play Billing / Apple App Store üzerinden doğrulanır; kredi kartı veya ödeme bilgileriniz Artokulo tarafından asla görülmez ve saklanmaz.</li>
                 </ul>
             </section>
 
             <section>
                 <h2>2. Kamera ve Fotoğraf İzinleri</h2>
-                <p>Uygulama, yalnızca sizin onayınızla ve fiş tarama butonuna bastığınızda kamera ve fotoğraf kitaplığına erişir. Bu izinler arka planda gizlice fotoğraf çekmek veya galerinizdeki diğer fotoğrafları taramak için asla kullanılmaz.</p>
+                <p>Uygulama, yalnızca sizin onayınızla ve fiş tarama butonuna bastığınızda kamera (<code>android.permission.CAMERA</code>) ve fotoğraf seçicisine erişir. Bu izinler arka planda fotoğraf çekmek veya galerinizdeki diğer fotoğrafları taramak için asla kullanılmaz.</p>
             </section>
 
             <section>
-                <h2>3. Çok Modlu Yapay Zekâ (Multimodal Vision AI)</h2>
-                <p>Uygulamada yerel OCR tarayıcı kullanılmamaktadır. Fiş analizleri, doğrudan çok modlu yapay zekâ görme modelleri (Google Gemini / OpenAI Vision) aracılığıyla şifreli HTTPS bağlantısı üzerinden gerçekleştirilir. Fiş görseli yalnızca JSON verisi üretmek amacıyla tek seferlik işlenir ve yapay zekâ modellerinin genel eğitimi için saklanmaz.</p>
+                <h2>3. Çok Modlu Yapay Zekâ (Multimodal Vision AI) ve Aktarım Güvenliği</h2>
+                <p>Fiş analizleri, şifreli HTTPS (TLS 1.3) bağlantısı üzerinden çok modlu yapay zekâ görme modelleri aracılığıyla gerçekleştirilir. Fiş görseli yalnızca yapılandırılmış JSON harcama verisi üretmek amacıyla anlık işlenir; sunucularda kalıcı olarak arşivlenmez ve yapay zekâ modellerinin genel eğitimi için kullanılmaz.</p>
             </section>
 
             <section>
-                <h2>4. Veri Saklama ve Güvenlik</h2>
-                <p>Tüm harcama geçmişiniz cihazınızın güvenli koruma alanında (App Sandbox) saklanır. Harici API anahtarlarınız Apple iOS Keychain üzerinde donanımsal düzeyde şifrelenerek korunur.</p>
+                <h2>4. Cihaz İçi Veri Saklama ve Güvenlik</h2>
+                <p>Tüm harcama geçmişiniz cihazınızın izole uygulama koruma alanında (Android Application Sandbox &amp; DataStore / iOS App Sandbox) yerel olarak saklanır. Hassas anahtarlar ve biyometrik kilit doğrulaması donanım destekli <strong>Android Keystore</strong> ve <strong>Apple iOS Keychain</strong> altyapısıyla korunur.</p>
             </section>
 
             <section>
                 <h2>5. Veri Silme ve Kullanıcı Hakları</h2>
-                <p>Dilediğiniz zaman uygulama içindeki <em>Profil &gt; Verileri ve Önbelleği Sıfırla</em> seçeneğini kullanarak tüm harcama geçmişinizi kalıcı olarak silebilirsiniz. Uygulama cihazdan kaldırıldığında tüm yerel veriler otomatik olarak imha edilir.</p>
+                <p>Dilediğiniz zaman uygulama içindeki <em>Profil &gt; Tüm Verileri Sıfırla</em> seçeneğini kullanarak tüm harcama geçmişinizi ve yerel kayıtlarınızı anında ve kalıcı olarak silebilirsiniz. Uygulama cihazdan kaldırıldığında tüm yerel veritabanı otomatik olarak imha edilir. Harici veri silme talepleri için <a href="deletion.html?lang=tr">Veri Silme Prosedürü</a> sayfamızı ziyaret edebilirsiniz.</p>
             </section>
 
             <section>
                 <h2>6. İletişim</h2>
-                <p>Gizlilik politikamız ile ilgili her türlü soru için:</p>
-                <p><strong>E-posta:</strong> support@artokulo.com</p>
+                <p>Gizlilik politikamız veya KVKK / GDPR kapsamındaki haklarınız ile ilgili her türlü soru için:</p>
+                <p><strong>E-posta:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
             </section>
         </div>
 
         <!-- ================= ENGLISH CONTENT ================= -->
         <div class="lang-content" id="content-en">
             <header>
-                <span class="badge">Artokulo Legal</span>
+                <span class="badge">Google Play Data Safety &amp; GDPR Compliant</span>
                 <h1>Privacy Policy</h1>
-                <p class="date">Last Updated: October 17, 2026 • Version 1.0.0</p>
+                <p class="date">Last Updated: November 15, 2026 • Version 1.1.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Privacy Commitment:</strong> Artokulo is built with a privacy-first architecture. Your receipt and expense records are stored locally on your device. We do not sell or monetize your personal financial data to third-party advertisers.
+                <strong>Privacy Commitment:</strong> Artokulo is built with a privacy-first, local-storage architecture. Your receipt and expense records are stored locally on your device. We never sell or share your personal financial data with third-party advertisers, and the app contains zero advertising SDKs.
             </div>
 
             <section>
-                <h2>1. Information Collected and Purpose</h2>
-                <p>Artokulo processes only the minimum data required to deliver expense tracking and budget intelligence:</p>
+                <h2>1. Information Processed and Purpose</h2>
+                <p>Artokulo processes only the minimum data required to deliver expense tracking and inflation intelligence:</p>
                 <ul>
-                    <li><strong>Receipt Images:</strong> Images captured via camera or selected from photo library are processed to extract merchant, date, and line-item details.</li>
-                    <li><strong>Expense Records:</strong> Store names, dates, amounts, categories, and itemized lines stored locally on your device.</li>
-                    <li><strong>User Preferences:</strong> Default currency, language, and monthly budget limits.</li>
+                    <li><strong>Receipt Images (Optional):</strong> Images captured via camera or selected from your photo picker are processed solely to extract merchant, date, and line-item details.</li>
+                    <li><strong>Expense Records:</strong> Store names, dates, amounts, categories, and itemized lines are stored locally on your device.</li>
+                    <li><strong>Subscription Status:</strong> Artokulo Pro entitlements are verified via Google Play Billing or Apple In-App Purchase; Artokulo never accesses or stores your credit card details.</li>
                 </ul>
             </section>
 
             <section>
-                <h2>2. Camera and Photo Library Access</h2>
-                <p>Camera and photo permissions are requested solely when you trigger receipt scanning. The app never captures background photos or scans unauthorized images from your photo library.</p>
+                <h2>2. Camera and Photo Access</h2>
+                <p>Camera (<code>android.permission.CAMERA</code>) and photo picker access are requested solely when you initiate receipt scanning. The app never captures background photos or accesses unauthorized files.</p>
             </section>
 
             <section>
-                <h2>3. Multimodal Vision AI Processing</h2>
-                <p>Artokulo does not use local OCR software. Receipt parsing is powered by secure multimodal vision AI models (Google Gemini / OpenAI Vision) over encrypted HTTPS. Images are processed ephemerally to produce JSON expense data and are not retained to train public AI models.</p>
+                <h2>3. Multimodal Vision AI &amp; Encryption in Transit</h2>
+                <p>Receipt parsing is powered by multimodal vision AI models over encrypted HTTPS (TLS 1.3). Images are processed ephemerally to return structured JSON expense data; they are not archived on central servers and are never used to train public AI models.</p>
             </section>
 
             <section>
-                <h2>4. Data Storage and Device Security</h2>
-                <p>Your financial ledger is housed entirely within your local iOS Application Sandbox. Custom AI API credentials are protected using Apple's hardware-backed Keychain.</p>
+                <h2>4. On-Device Data Storage &amp; Security</h2>
+                <p>Your financial ledger is housed entirely within your device's isolated application sandbox (Android Application Sandbox &amp; DataStore on Android; iOS Application Sandbox on iOS). Biometric authentication and cryptographic keys are protected using hardware-backed <strong>Android Keystore</strong> and <strong>Apple Keychain</strong>.</p>
             </section>
 
             <section>
                 <h2>5. Data Deletion and Your Rights</h2>
-                <p>You can permanently delete your entire expense ledger at any time via <em>Profile &gt; Clear All Data &amp; Cache</em>. Deleting the application removes all locally stored data immediately.</p>
+                <p>You can permanently delete your entire expense ledger at any time inside the app via <em>Profile &gt; Reset All Data</em>. Uninstalling the application also permanently removes all locally stored data. For external deletion instructions, visit our <a href="deletion.html?lang=en">Data Deletion Request</a> page.</p>
             </section>
 
             <section>
                 <h2>6. Contact Us</h2>
                 <p>For questions or requests regarding your privacy rights:</p>
-                <p><strong>Email:</strong> support@artokulo.com</p>
+                <p><strong>Email:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
+            </section>
+        </div>
+
+        <!-- ================= GERMAN CONTENT ================= -->
+        <div class="lang-content" id="content-de">
+            <header>
+                <span class="badge">Google Play Datensicherheit &amp; DSGVO-konform</span>
+                <h1>Datenschutzerklärung</h1>
+                <p class="date">Zuletzt aktualisiert: 15. November 2026 • Version 1.1.0</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Datenschutzversprechen:</strong> Artokulo basiert auf einer datenschutzfreundlichen lokalen Architektur. Ihre Beleg- und Ausgabendaten werden lokal auf Ihrem Gerät gespeichert. Wir verkaufen keine persönlichen Finanzdaten an Dritte und verwenden keine Werbe-SDKs.
+            </div>
+
+            <section>
+                <h2>1. Verarbeitete Daten und Verwendungszweck</h2>
+                <ul>
+                    <li><strong>Belegfotos (Optional):</strong> Mit der Kamera aufgenommene oder aus der Galerie ausgewählte Belege werden ausschließlich zur Erkennung von Händler, Datum und Einzelposten verarbeitet.</li>
+                    <li><strong>Ausgabeneinträge:</strong> Händlernamen, Beträge, Kategorien und Artikel werden lokal auf Ihrem Gerät gespeichert.</li>
+                    <li><strong>Abonnementstatus:</strong> Artokulo Pro-Berechtigungen werden über Google Play Billing bzw. Apple In-App-Käufe geprüft; Zahlungsdaten werden niemals von Artokulo gespeichert.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>2. Kamera- und Fotozugriff</h2>
+                <p>Die Kameraberechtigung (<code>android.permission.CAMERA</code>) wird ausschließlich beim aktiven Scannen eines Kassenbons angefordert. Es erfolgt keine Hintergrundaufnahme.</p>
+            </section>
+
+            <section>
+                <h2>3. KI-Beleganalyse &amp; Verschlüsselung</h2>
+                <p>Die Beleganalyse erfolgt über eine mittels TLS 1.3 (HTTPS) verschlüsselte Verbindung durch multimodale KI-Modelle. Bilder werden nur flüchtig zur Erstellung strukturierter JSON-Daten verarbeitet und nicht zum Training öffentlicher KI-Modelle gespeichert.</p>
+            </section>
+
+            <section>
+                <h2>4. Lokale Datenspeicherung &amp; Sicherheit</h2>
+                <p>Ihre Finanzdaten verbleiben lokal in der geschützten Anwendungsumgebung Ihres Geräts (Android Application Sandbox / iOS Sandbox) und werden durch den <strong>Android Keystore</strong> bzw. die <strong>Apple Keychain</strong> sowie biometrische Sperren geschützt.</p>
+            </section>
+
+            <section>
+                <h2>5. Datenlöschung und Nutzerrechte</h2>
+                <p>Sie können sämtliche Daten jederzeit direkt in der App unter <em>Profil &gt; Alle Daten zurücksetzen</em> unwiderruflich löschen. Weitere Informationen finden Sie auf unserer Seite zur <a href="deletion.html?lang=de">Datenlöschung</a>.</p>
+            </section>
+
+            <section>
+                <h2>6. Kontakt</h2>
+                <p>Bei Fragen zum Datenschutz erreichen Sie uns unter:</p>
+                <p><strong>E-Mail:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
             </section>
         </div>
 
         <!-- ================= INDONESIAN CONTENT ================= -->
         <div class="lang-content" id="content-id">
             <header>
-                <span class="badge">Legal Artokulo</span>
+                <span class="badge">Kepatuhan Keamanan Data Google Play</span>
                 <h1>Kebijakan Privasi</h1>
-                <p class="date">Terakhir Diperbarui: 17 Oktober 2026 • Versi 1.0.0</p>
+                <p class="date">Terakhir Diperbarui: 15 November 2026 • Versi 1.1.0</p>
             </header>
 
             <div class="summary-card">
@@ -261,50 +313,49 @@
             </div>
 
             <section>
-                <h2>1. Data yang Dikumpulkan dan Tujuannya</h2>
-                <p>Aplikasi Artokulo hanya memproses data yang diperlukan untuk pengelolaan anggaran dan pengeluaran pribadi:</p>
+                <h2>1. Data yang Diproses dan Tujuannya</h2>
                 <ul>
-                    <li><strong>Foto Struk Belanja:</strong> Foto yang diambil dengan kamera atau galeri diproses untuk mengekstrak nama toko, tanggal, dan rincian barang.</li>
-                    <li><strong>Catatan Pengeluaran:</strong> Nominal, mata uang, kategori, dan barang yang disimpan di penyimpanan lokal perangkat.</li>
-                    <li><strong>Preferensi Pengguna:</strong> Mata uang pilihan, bahasa, dan batas anggaran bulanan.</li>
+                    <li><strong>Foto Struk Belanja (Opsional):</strong> Foto yang diambil melalui kamera atau galeri diproses semata-mata untuk mengekstrak nama toko, tanggal, dan rincian barang.</li>
+                    <li><strong>Catatan Pengeluaran:</strong> Nominal, mata uang, kategori, dan daftar barang disimpan di penyimpanan lokal perangkat Anda.</li>
+                    <li><strong>Status Langganan:</strong> Status Pro diverifikasi melalui Google Play Billing atau Apple In-App Purchase tanpa menyimpan informasi kartu kredit Anda.</li>
                 </ul>
             </section>
 
             <section>
                 <h2>2. Izin Kamera dan Galeri Foto</h2>
-                <p>Akses kamera dan galeri hanya diminta atas persetujuan Anda saat memindai struk. Aplikasi tidak pernah mengambil foto di latar belakang atau mengakses foto lain tanpa izin Anda.</p>
+                <p>Akses kamera (<code>android.permission.CAMERA</code>) dan galeri hanya diminta atas persetujuan Anda saat memindai struk belanja.</p>
             </section>
 
             <section>
-                <h2>3. Pemrosesan Multimodal Vision AI</h2>
-                <p>Aplikasi ini tidak menggunakan OCR lokal. Pemindaian struk dilakukan langsung menggunakan model kecerdasan buatan visual mutakhir (Google Gemini / OpenAI Vision) melalui koneksi terenkripsi HTTPS. Foto hanya dianalisis satu kali untuk menghasilkan data JSON dan tidak digunakan untuk melatih model AI umum.</p>
+                <h2>3. Pemrosesan Vision AI &amp; Enkripsi</h2>
+                <p>Pemindaian struk dilakukan menggunakan model kecerdasan buatan visual melalui koneksi terenkripsi HTTPS (TLS 1.3). Foto hanya dianalisis satu kali untuk menghasilkan data JSON dan tidak digunakan untuk melatih model AI publik.</p>
             </section>
 
             <section>
-                <h2>4. Keamanan dan Penyimpanan Data</h2>
-                <p>Semua riwayat pengeluaran Anda disimpan di lingkungan aman perangkat (iOS Sandbox). Kunci API eksternal dilindungi menggunakan enkripsi perangkat keras Apple Keychain.</p>
+                <h2>4. Keamanan dan Penyimpanan Data Perangkat</h2>
+                <p>Seluruh riwayat pengeluaran Anda disimpan di lingkungan aman perangkat (Android Application Sandbox &amp; DataStore / iOS Sandbox) serta dilindungi oleh enkripsi perangkat keras <strong>Android Keystore</strong> dan <strong>Apple Keychain</strong>.</p>
             </section>
 
             <section>
                 <h2>5. Penghapusan Data dan Hak Pengguna</h2>
-                <p>Anda dapat menghapus seluruh riwayat pengeluaran kapan saja melalui menu <em>Profil &gt; Hapus Cache &amp; Data</em>. Menghapus aplikasi dari perangkat akan langsung memusnahkan seluruh data lokal.</p>
+                <p>Anda dapat menghapus seluruh riwayat pengeluaran secara permanen kapan saja melalui menu <em>Profil &gt; Reset Semua Data</em>, atau mempelajari prosedur lengkap di halaman <a href="deletion.html?lang=id">Permintaan Penghapusan Data</a>.</p>
             </section>
 
             <section>
                 <h2>6. Kontak Kami</h2>
                 <p>Jika ada pertanyaan terkait kebijakan privasi ini:</p>
-                <p><strong>Email:</strong> support@artokulo.com</p>
+                <p><strong>Email:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
             </section>
         </div>
 
         <footer>
-            &copy; 2026 Artokulo Inc. All rights reserved.
+            &copy; 2026 Artokulo. All rights reserved. • <a href="privacy.html">Privacy Policy</a> • <a href="terms.html">Terms of Service</a> • <a href="deletion.html">Data Deletion</a>
         </footer>
     </div>
 
     <script>
         function setLanguage(lang) {
-            var validLangs = ['tr', 'en', 'id'];
+            var validLangs = ['tr', 'en', 'de', 'id'];
             if (!validLangs.includes(lang)) { lang = 'en'; }
             
             document.querySelectorAll('.lang-content').forEach(function(el) {
@@ -326,12 +377,11 @@
             } catch(e) {}
         }
         
-        // Read URL param or navigator language
         var params = new URLSearchParams(window.location.search);
         var initialLang = params.get('lang');
         if (!initialLang) {
             var browserLang = (navigator.language || 'en').substring(0, 2).toLowerCase();
-            initialLang = (browserLang === 'tr' || browserLang === 'id') ? browserLang : 'en';
+            initialLang = (browserLang === 'tr' || browserLang === 'de' || browserLang === 'id') ? browserLang : 'en';
         }
         setLanguage(initialLang);
     </script>
