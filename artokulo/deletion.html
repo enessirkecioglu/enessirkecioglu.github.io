@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Artokulo - Veri Silme Talebi / Data Deletion Request</title>
+    <title>Artokulo - Veri Silme Prosedürü / Data Deletion Procedure</title>
     <style>
         :root {
             --bg-color: #0b0f17;
             --surface-color: #131a26;
+            --surface-card: #1c2536;
             --primary: #00c29f;
             --primary-glow: rgba(0, 194, 159, 0.15);
             --text-main: #f0f4fc;
@@ -18,6 +19,7 @@
             :root {
                 --bg-color: #f8fafc;
                 --surface-color: #ffffff;
+                --surface-card: #f1f5f9;
                 --primary: #008f75;
                 --primary-glow: rgba(0, 143, 117, 0.12);
                 --text-main: #0f172a;
@@ -68,6 +70,17 @@
             margin-bottom: 10px;
         }
         h1 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+        .date { font-size: 13px; color: var(--text-muted); }
+        .summary-card {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--primary);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 24px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
         section {
             background: var(--surface-color);
             border: 1px solid var(--border-color);
@@ -77,8 +90,21 @@
         }
         h2 { font-size: 17px; font-weight: 700; color: var(--primary); margin-bottom: 10px; }
         p, li { font-size: 14px; color: var(--text-muted); margin-bottom: 8px; }
+        p:last-child, li:last-child { margin-bottom: 0; }
         ol, ul { margin-left: 20px; margin-bottom: 10px; }
         a { color: var(--primary); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .table-wrap { overflow-x: auto; margin-top: 8px; }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        th, td {
+            text-align: left;
+            padding: 9px 10px;
+            border-bottom: 1px solid var(--border-color);
+            vertical-align: top;
+            color: var(--text-muted);
+        }
+        th { color: var(--text-main); font-weight: 700; background: var(--surface-card); }
+        tr:last-child td { border-bottom: none; }
         .lang-content { display: none; }
         .lang-content.active { display: block; }
         footer {
@@ -100,79 +126,327 @@
             <button class="lang-btn" onclick="setLanguage('id')" id="btn-id">🇮🇩 Indonesia</button>
         </div>
 
+        <!-- ================= TURKISH CONTENT ================= -->
         <div class="lang-content" id="content-tr">
             <header>
                 <span class="badge">Google Play Veri Silme Politikası Uyumluluğu</span>
-                <h1>Veri ve Hesap Silme Prosedürü</h1>
+                <h1>Veri Silme Prosedürü</h1>
+                <p class="date">Son Güncelleme: 17 Kasım 2026 • Sürüm 1.2.0</p>
             </header>
+
+            <div class="summary-card">
+                <strong>Özet:</strong> Artokulo'da kullanıcı hesabı yoktur ve merkezi bir sunucuda harcama geçmişiniz tutulmaz. Verileriniz cihazınızdadır; bu nedenle silme işlemini büyük ölçüde cihazınızdan yaparsınız. Artokulo Pro aboneliğinin iptali ayrı bir işlemdir ve Google Play üzerinden yapılır.
+            </div>
+
             <section>
-                <h2>1. Uygulama İçinden Anında Kalıcı Silme</h2>
+                <h2>1. Uygulama İçinden Harcama Verilerini Silme</h2>
                 <ol>
-                    <li>Artokulo uygulamasını açın ve alt menüden <strong>Profil</strong> sekmesine gidin.</li>
+                    <li>Artokulo uygulamasını açın ve <strong>Profil</strong> sekmesine gidin.</li>
                     <li><strong>Tüm Verileri Sıfırla</strong> seçeneğine dokunun ve onaylayın.</li>
-                    <li>Cihazınızdaki tüm harcama kayıtları, bütçe ayarları ve şifreleme anahtarları anında kalıcı olarak silinir.</li>
                 </ol>
+                <p>Bu işlem, cihazınızdaki <strong>tüm harcama kayıtlarını ve bunlara bağlı ürün kalemlerini</strong> kalıcı olarak siler ve <strong>aylık bütçe limitinizi sıfırlar</strong>. İşlem geri alınamaz.</p>
+                <p>Bu seçenek <strong>yalnızca harcama verilerini</strong> temizler; ülke/para birimi/dil tercihleriniz, uygulama kilidi ayarı, Pro durumu, aboneliğiniz, enflasyon önbelleği ve Google yedeğiniz etkilenmez (aşağıdaki tabloya bakın).</p>
             </section>
+
             <section>
-                <h2>2. Uygulama Kaldırıldığında veya E-posta İle Talep</h2>
-                <p>Artokulo merkezi bir sunucuda kullanıcı hesabı veya harcama geçmişi tutmaz; uygulamayı cihazınızdan sildiğinizde tüm yerel veriler otomatik olarak yok edilir. Ek destek veya silme teyidi için <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> adresine e-posta gönderebilirsiniz.</p>
+                <h2>2. Cihazdaki Tüm Uygulama Verilerini Silme</h2>
+                <p>Profil ayarları dâhil her şeyi kaldırmak için:</p>
+                <ol>
+                    <li>Android <strong>Ayarlar &gt; Uygulamalar &gt; Artokulo &gt; Depolama</strong> bölümüne gidin.</li>
+                    <li><strong>Önbelleği temizle</strong> yerine <strong>Verileri temizle / Depolamayı temizle</strong> seçeneğine dokunun. Bu işlem veritabanı, tercihler ve uygulama dosyaları dâhil tüm yerel verileri siler.</li>
+                    <li>Alternatif olarak uygulamayı kaldırabilirsiniz; kaldırma işlemi uygulamanın yerel verilerini de kaldırır.</li>
+                </ol>
+                <p>Verileri temizledikten veya uygulamayı kaldırdıktan sonra Pro erişiminizi geri getirmek için uygulamayı yeniden yükleyip <strong>Satın Alımları Geri Yükle</strong> seçeneğini kullanabilirsiniz; aboneliğiniz devam ediyorsa erişim geri yüklenir.</p>
+            </section>
+
+            <section>
+                <h2>3. Neler Silinir, Neler Silinmez?</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Veri / Öğe</th>
+                                <th>Uygulama içi sıfırlama</th>
+                                <th>Verileri temizleme / kaldırma</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Harcama kayıtları ve ürün kalemleri</td><td>Silinir</td><td>Silinir</td></tr>
+                            <tr><td>Aylık bütçe limiti</td><td>0'a sıfırlanır</td><td>Silinir (varsayılan)</td></tr>
+                            <tr><td>Ülke, para birimi, dil, bütçe uyarısı</td><td>Korunur</td><td>Silinir</td></tr>
+                            <tr><td>Uygulama kilidi ve Pro durumu</td><td>Korunur</td><td>Silinir</td></tr>
+                            <tr><td>Enflasyon önbelleği ve proxy ayarı</td><td>Korunur</td><td>Silinir</td></tr>
+                            <tr><td>Google Play aboneliği</td><td>Etkilenmez</td><td>Etkilenmez</td></tr>
+                            <tr><td>Google Otomatik Yedeği</td><td>Etkilenmez</td><td>Ayrıca silinmesi gerekir (bkz. bölüm 4)</td></tr>
+                            <tr><td>Sunucu tarafı hesap / harcama geçmişi</td><td>Yok</td><td>Yok</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section>
+                <h2>4. Android Otomatik Yedeği</h2>
+                <p>Android Otomatik Yedekleme açıksa işletim sistemi uygulamanın veritabanını ve tercihlerini Google hesabınıza yedekleyebilir. Uygulama içi sıfırlama veya kaldırma, Google hesabınızdaki bu yedeği otomatik olarak silmez; uygulamayı yeniden yüklediğinizde veriler geri yüklenebilir.</p>
+                <p>Yedeği kaldırmak için cihazınızın <strong>Ayarlar &gt; Google &gt; Yedekleme</strong> bölümünden yedeklemeyi kapatın veya Google Drive &gt; Yedekler bölümünden ilgili uygulama yedeğini silin. Yedekleme ayarları ve saklama süreleri Google tarafından yönetilir.</p>
+            </section>
+
+            <section>
+                <h2>5. Aboneliği İptal Etme</h2>
+                <p>Veri silme işlemi aboneliği iptal etmez. Artokulo Pro'yu iptal etmek için <strong>Google Play Store &gt; Ödemeler ve abonelikler &gt; Abonelikler</strong> bölümünden aboneliğinizi seçip iptal edin. İptal, içinde bulunulan dönemin sonunda geçerli olur; iadeler Google Play politikasına tabidir.</p>
+            </section>
+
+            <section>
+                <h2>6. E-posta ile Talep</h2>
+                <p>Artokulo sunucularında kullanıcı hesabınız veya harcama geçmişiniz bulunmadığından, e-posta yoluyla cihazınızdaki verileri uzaktan silemeyiz. Ancak silme adımları, gizlilik haklarınız ve sunucuda veri tutulup tutulmadığı konusunda yardımcı olabiliriz.</p>
+                <p>Talep için <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a> adresine yazabilirsiniz. Talebinize konu olarak "<strong>Artokulo Veri Silme Talebi</strong>" yazmanız ve uygulama sürümünüzü belirtmeniz yeterlidir. <strong>Fiş görseli, kart bilgisi veya başka hassas veri göndermeyin.</strong> Talepleri en geç 30 gün içinde yanıtlarız.</p>
+            </section>
+
+            <section>
+                <h2>7. İlgili Sayfalar</h2>
+                <p>Verilerin işlenme biçimi hakkında <a href="privacy.html?lang=tr">Gizlilik Politikası</a> sayfasına, hizmet koşulları için <a href="terms.html?lang=tr">Kullanım Koşulları</a> sayfasına bakabilirsiniz.</p>
             </section>
         </div>
 
+        <!-- ================= ENGLISH CONTENT ================= -->
         <div class="lang-content" id="content-en">
             <header>
                 <span class="badge">Google Play Data Deletion Policy</span>
-                <h1>Data &amp; Account Deletion Procedure</h1>
+                <h1>Data Deletion Procedure</h1>
+                <p class="date">Last Updated: November 17, 2026 • Version 1.2.0</p>
             </header>
+
+            <div class="summary-card">
+                <strong>Summary:</strong> Artokulo has no user accounts and does not keep an expense history on a central server. Your data lives on your device, so deletion is performed mainly on the device. Canceling an Artokulo Pro subscription is a separate step handled through Google Play.
+            </div>
+
             <section>
-                <h2>1. Instant In-App Data Deletion</h2>
+                <h2>1. Deleting Expense Data Inside the App</h2>
                 <ol>
-                    <li>Open the Artokulo app and navigate to the <strong>Profile</strong> tab.</li>
+                    <li>Open Artokulo and go to the <strong>Profile</strong> tab.</li>
                     <li>Tap <strong>Reset All Data</strong> and confirm.</li>
-                    <li>All local expense records, budgets, and cryptographic keys on your device are permanently erased immediately.</li>
                 </ol>
+                <p>This permanently deletes <strong>all expense records and their line items</strong> on your device and <strong>resets your monthly budget cap</strong>. The action cannot be undone.</p>
+                <p>This option clears <strong>expense data only</strong>; your country/currency/language preferences, app-lock setting, Pro status, subscription, inflation cache and Google backup are not affected (see the table below).</p>
             </section>
+
             <section>
-                <h2>2. Uninstalling or Requesting Support via Email</h2>
-                <p>Artokulo does not store personal user accounts or expense histories on central servers; uninstalling the app automatically purges all local data. For any inquiries or deletion confirmation, contact us at <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a>.</p>
+                <h2>2. Deleting All App Data on the Device</h2>
+                <p>To remove everything including profile settings:</p>
+                <ol>
+                    <li>Go to Android <strong>Settings &gt; Apps &gt; Artokulo &gt; Storage</strong>.</li>
+                    <li>Tap <strong>Clear data / Manage storage &gt; Clear storage</strong> (not just "Clear cache"). This deletes the database, preferences and app files.</li>
+                    <li>Alternatively, uninstall the app; uninstalling removes the app's local data as well.</li>
+                </ol>
+                <p>To restore Pro access after clearing data or reinstalling, open the app and use <strong>Restore Purchases</strong>. If your subscription is still active, access is restored.</p>
+            </section>
+
+            <section>
+                <h2>3. What Is Deleted and What Is Not</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Data / Item</th>
+                                <th>In-app reset</th>
+                                <th>Clear data / uninstall</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Expense records and line items</td><td>Deleted</td><td>Deleted</td></tr>
+                            <tr><td>Monthly budget cap</td><td>Reset to 0</td><td>Deleted (default)</td></tr>
+                            <tr><td>Country, currency, language, budget warning</td><td>Kept</td><td>Deleted</td></tr>
+                            <tr><td>App lock and Pro status</td><td>Kept</td><td>Deleted</td></tr>
+                            <tr><td>Inflation cache and proxy setting</td><td>Kept</td><td>Deleted</td></tr>
+                            <tr><td>Google Play subscription</td><td>Unaffected</td><td>Unaffected</td></tr>
+                            <tr><td>Google Auto Backup</td><td>Unaffected</td><td>Must be deleted separately (see section 4)</td></tr>
+                            <tr><td>Server-side account / expense history</td><td>None</td><td>None</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section>
+                <h2>4. Android Auto Backup</h2>
+                <p>If Android Auto Backup is enabled, the operating system may back up the app's database and preferences to your Google account. An in-app reset or uninstall does not automatically delete that backup; data may be restored when you reinstall the app.</p>
+                <p>To remove the backup, turn off backup in your device's <strong>Settings &gt; Google &gt; Backup</strong> or delete the relevant app backup under Google Drive &gt; Backups. Backup settings and retention periods are managed by Google.</p>
+            </section>
+
+            <section>
+                <h2>5. Canceling Your Subscription</h2>
+                <p>Deleting data does not cancel your subscription. To cancel Artokulo Pro, go to <strong>Google Play Store &gt; Payments &amp; subscriptions &gt; Subscriptions</strong>, select your subscription and cancel it. Cancellation takes effect at the end of the current period; refunds are subject to Google Play's policy.</p>
+            </section>
+
+            <section>
+                <h2>6. Requesting by Email</h2>
+                <p>Because Artokulo has no user accounts or expense history on its servers, we cannot remotely delete data from your device. We can, however, help you with the deletion steps, your privacy rights and confirming whether any server-side data is held.</p>
+                <p>You can write to <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a>. Use the subject "<strong>Artokulo Data Deletion Request</strong>" and include your app version. <strong>Do not send receipt images, card details or other sensitive data.</strong> We respond within 30 days at the latest.</p>
+            </section>
+
+            <section>
+                <h2>7. Related Pages</h2>
+                <p>For how data is processed, see the <a href="privacy.html?lang=en">Privacy Policy</a>; for service terms, see the <a href="terms.html?lang=en">Terms of Service</a>.</p>
             </section>
         </div>
 
+        <!-- ================= GERMAN CONTENT ================= -->
         <div class="lang-content" id="content-de">
             <header>
                 <span class="badge">Google Play-Richtlinie zur Datenlöschung</span>
                 <h1>Verfahren zur Datenlöschung</h1>
+                <p class="date">Zuletzt aktualisiert: 17. November 2026 • Version 1.2.0</p>
             </header>
+
+            <div class="summary-card">
+                <strong>Zusammenfassung:</strong> Artokulo hat keine Benutzerkonten und führt keinen Ausgabenverlauf auf einem zentralen Server. Ihre Daten liegen auf Ihrem Gerät; die Löschung erfolgt daher überwiegend dort. Die Kündigung eines Artokulo Pro-Abonnements ist ein separater Schritt über Google Play.
+            </div>
+
             <section>
-                <h2>1. Sofortige Löschung in der App</h2>
+                <h2>1. Löschung von Ausgabendaten in der App</h2>
                 <ol>
                     <li>Öffnen Sie Artokulo und wechseln Sie zum Reiter <strong>Profil</strong>.</li>
                     <li>Tippen Sie auf <strong>Alle Daten zurücksetzen</strong> und bestätigen Sie.</li>
-                    <li>Alle lokalen Ausgaben, Budgets und Schlüssel werden sofort unwiderruflich gelöscht.</li>
                 </ol>
+                <p>Dadurch werden <strong>alle Ausgabeneinträge und ihre Positionen</strong> dauerhaft gelöscht und <strong>Ihr monatliches Budgetlimit zurückgesetzt</strong>. Die Aktion kann nicht rückgängig gemacht werden.</p>
+                <p>Diese Option löscht <strong>nur Ausgabendaten</strong>; Ihre Einstellungen für Land/Währung/Sprache, die App-Sperre, der Pro-Status, das Abonnement, der Inflations-Cache und das Google-Backup bleiben erhalten (siehe Tabelle unten).</p>
             </section>
+
             <section>
-                <h2>2. Deinstallation oder Anfrage per E-Mail</h2>
-                <p>Artokulo speichert keine Nutzerkonten auf zentralen Servern. Durch das Deinstallieren der App werden alle lokalen Daten automatisch entfernt. Kontakt: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a>.</p>
+                <h2>2. Löschen aller App-Daten auf dem Gerät</h2>
+                <p>Um alles einschließlich der Profileinstellungen zu entfernen:</p>
+                <ol>
+                    <li>Gehen Sie zu Android <strong>Einstellungen &gt; Apps &gt; Artokulo &gt; Speicher</strong>.</li>
+                    <li>Tippen Sie auf <strong>Daten löschen / Speicher verwalten &gt; Speicher bereinigen</strong> (nicht nur „Cache löschen“). Damit werden Datenbank, Einstellungen und App-Dateien gelöscht.</li>
+                    <li>Alternativ können Sie die App deinstallieren; dabei werden die lokalen Daten ebenfalls entfernt.</li>
+                </ol>
+                <p>Um den Pro-Zugang nach dem Löschen oder Neuinstallieren wiederherzustellen, öffnen Sie die App und wählen Sie <strong>Käufe wiederherstellen</strong>. Bei aktivem Abonnement wird der Zugang wiederhergestellt.</p>
+            </section>
+
+            <section>
+                <h2>3. Was wird gelöscht, was nicht?</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Daten / Element</th>
+                                <th>Zurücksetzen in der App</th>
+                                <th>Daten löschen / Deinstallation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Ausgabeneinträge und Positionen</td><td>Gelöscht</td><td>Gelöscht</td></tr>
+                            <tr><td>Monatliches Budgetlimit</td><td>Auf 0 zurückgesetzt</td><td>Gelöscht (Standard)</td></tr>
+                            <tr><td>Land, Währung, Sprache, Budgetwarnung</td><td>Behalten</td><td>Gelöscht</td></tr>
+                            <tr><td>App-Sperre und Pro-Status</td><td>Behalten</td><td>Gelöscht</td></tr>
+                            <tr><td>Inflations-Cache und Proxy-Einstellung</td><td>Behalten</td><td>Gelöscht</td></tr>
+                            <tr><td>Google-Play-Abonnement</td><td>Nicht betroffen</td><td>Nicht betroffen</td></tr>
+                            <tr><td>Android Auto-Backup</td><td>Nicht betroffen</td><td>Muss separat gelöscht werden (siehe Abschnitt 4)</td></tr>
+                            <tr><td>Serverseitiges Konto / Ausgabenverlauf</td><td>Keine</td><td>Keine</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section>
+                <h2>4. Android Auto-Backup</h2>
+                <p>Wenn Android Auto-Backup aktiviert ist, kann das Betriebssystem die Datenbank und Einstellungen der App mit Ihrem Google-Konto sichern. Ein Zurücksetzen in der App oder eine Deinstallation löscht dieses Backup nicht automatisch; bei der Neuinstallation können die Daten wiederhergestellt werden.</p>
+                <p>Um das Backup zu entfernen, deaktivieren Sie die Sicherung unter <strong>Einstellungen &gt; Google &gt; Sichern</strong> oder löschen Sie das entsprechende App-Backup unter Google Drive &gt; Sicherungen. Backup-Einstellungen und Aufbewahrungsfristen werden von Google verwaltet.</p>
+            </section>
+
+            <section>
+                <h2>5. Abonnement kündigen</h2>
+                <p>Das Löschen von Daten kündigt nicht Ihr Abonnement. Um Artokulo Pro zu kündigen, gehen Sie zu <strong>Google Play Store &gt; Zahlungen &amp; Abos &gt; Abos</strong>, wählen Sie Ihr Abonnement und kündigen Sie es. Die Kündigung wird zum Ende des aktuellen Zeitraums wirksam; Rückerstattungen unterliegen der Google-Play-Richtlinie.</p>
+            </section>
+
+            <section>
+                <h2>6. Anfrage per E-Mail</h2>
+                <p>Da Artokulo keine Benutzerkonten oder Ausgabenverläufe auf seinen Servern hat, können wir Daten nicht aus der Ferne von Ihrem Gerät löschen. Wir können Sie jedoch bei den Löschschritten und Ihren Datenschutzrechten unterstützen und bestätigen, ob serverseitig Daten vorhanden sind.</p>
+                <p>Schreiben Sie an <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a>. Verwenden Sie den Betreff „<strong>Artokulo Datenlöschungsanfrage</strong>“ und geben Sie Ihre App-Version an. <strong>Senden Sie keine Belegbilder, Kartendaten oder andere sensible Daten.</strong> Wir antworten spätestens innerhalb von 30 Tagen.</p>
+            </section>
+
+            <section>
+                <h2>7. Verwandte Seiten</h2>
+                <p>Zur Datenverarbeitung siehe <a href="privacy.html?lang=de">Datenschutzerklärung</a>, zu den Nutzungsbedingungen <a href="terms.html?lang=de">Nutzungsbedingungen</a>.</p>
             </section>
         </div>
 
+        <!-- ================= INDONESIAN CONTENT ================= -->
         <div class="lang-content" id="content-id">
             <header>
                 <span class="badge">Kebijakan Penghapusan Data Google Play</span>
                 <h1>Prosedur Penghapusan Data</h1>
+                <p class="date">Terakhir Diperbarui: 17 November 2026 • Versi 1.2.0</p>
             </header>
+
+            <div class="summary-card">
+                <strong>Ringkasan:</strong> Artokulo tidak memiliki akun pengguna dan tidak menyimpan riwayat pengeluaran di server pusat. Data Anda berada di perangkat, sehingga penghapusan terutama dilakukan di perangkat. Membatalkan langganan Artokulo Pro adalah langkah terpisah melalui Google Play.
+            </div>
+
             <section>
-                <h2>1. Penghapusan Langsung dari Dalam Aplikasi</h2>
+                <h2>1. Menghapus Data Pengeluaran dari Dalam Aplikasi</h2>
                 <ol>
-                    <li>Buka aplikasi Artokulo dan buka tab <strong>Profil</strong>.</li>
+                    <li>Buka Artokulo dan buka tab <strong>Profil</strong>.</li>
                     <li>Ketuk <strong>Reset Semua Data</strong> lalu konfirmasi.</li>
-                    <li>Seluruh catatan pengeluaran dan anggaran lokal di perangkat Anda akan langsung dihapus secara permanen.</li>
                 </ol>
+                <p>Ini menghapus <strong>semua catatan pengeluaran dan itemnya</strong> secara permanen di perangkat Anda serta <strong>mengatur ulang batas anggaran bulanan</strong>. Tindakan ini tidak dapat dibatalkan.</p>
+                <p>Opsi ini hanya membersihkan <strong>data pengeluaran</strong>; preferensi negara/mata uang/bahasa, pengaturan kunci aplikasi, status Pro, langganan, cache inflasi, dan cadangan Google tidak terpengaruh (lihat tabel di bawah).</p>
             </section>
+
             <section>
-                <h2>2. Mencopot Aplikasi atau Permintaan melalui Email</h2>
-                <p>Artokulo tidak menyimpan akun pengguna di server pusat; mencopot pemasangan aplikasi akan otomatis menghapus seluruh data lokal. Hubungi kami di <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a>.</p>
+                <h2>2. Menghapus Semua Data Aplikasi di Perangkat</h2>
+                <p>Untuk menghapus semuanya termasuk pengaturan profil:</p>
+                <ol>
+                    <li>Buka <strong>Pengaturan &gt; Aplikasi &gt; Artokulo &gt; Penyimpanan</strong> di Android.</li>
+                    <li>Ketuk <strong>Hapus data / Kelola penyimpanan &gt; Hapus penyimpanan</strong> (bukan hanya "Hapus cache"). Ini menghapus database, preferensi, dan file aplikasi.</li>
+                    <li>Alternatifnya, copot aplikasi; pencopotan juga menghapus data lokal aplikasi.</li>
+                </ol>
+                <p>Untuk memulihkan akses Pro setelah menghapus data atau memasang ulang, buka aplikasi dan gunakan <strong>Pulihkan Pembelian</strong>. Jika langganan masih aktif, akses akan dipulihkan.</p>
+            </section>
+
+            <section>
+                <h2>3. Apa yang Dihapus dan Apa yang Tidak</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Data / Item</th>
+                                <th>Reset dalam aplikasi</th>
+                                <th>Hapus data / copot aplikasi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Catatan pengeluaran dan item</td><td>Dihapus</td><td>Dihapus</td></tr>
+                            <tr><td>Batas anggaran bulanan</td><td>Diatur ke 0</td><td>Dihapus (default)</td></tr>
+                            <tr><td>Negara, mata uang, bahasa, peringatan anggaran</td><td>Dipertahankan</td><td>Dihapus</td></tr>
+                            <tr><td>Kunci aplikasi dan status Pro</td><td>Dipertahankan</td><td>Dihapus</td></tr>
+                            <tr><td>Cache inflasi dan pengaturan proxy</td><td>Dipertahankan</td><td>Dihapus</td></tr>
+                            <tr><td>Langganan Google Play</td><td>Tidak terpengaruh</td><td>Tidak terpengaruh</td></tr>
+                            <tr><td>Android Auto Backup</td><td>Tidak terpengaruh</td><td>Harus dihapus terpisah (lihat bagian 4)</td></tr>
+                            <tr><td>Akun/riwayat pengeluaran di server</td><td>Tidak ada</td><td>Tidak ada</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section>
+                <h2>4. Android Auto Backup</h2>
+                <p>Jika Android Auto Backup diaktifkan, sistem operasi dapat mencadangkan database dan preferensi aplikasi ke akun Google Anda. Reset dalam aplikasi atau pencopotan tidak otomatis menghapus cadangan tersebut; data dapat dipulihkan saat aplikasi dipasang ulang.</p>
+                <p>Untuk menghapus cadangan, nonaktifkan pencadangan di <strong>Pengaturan &gt; Google &gt; Cadangkan</strong> atau hapus cadangan aplikasi yang relevan di Google Drive &gt; Cadangan. Pengaturan dan periode retensi cadangan dikelola oleh Google.</p>
+            </section>
+
+            <section>
+                <h2>5. Membatalkan Langganan</h2>
+                <p>Menghapus data tidak membatalkan langganan Anda. Untuk membatalkan Artokulo Pro, buka <strong>Google Play Store &gt; Pembayaran &amp; langganan &gt; Langganan</strong>, pilih langganan Anda, lalu batalkan. Pembatalan berlaku pada akhir periode berjalan; pengembalian dana tunduk pada kebijakan Google Play.</p>
+            </section>
+
+            <section>
+                <h2>6. Permintaan melalui Email</h2>
+                <p>Karena Artokulo tidak memiliki akun pengguna atau riwayat pengeluaran di server, kami tidak dapat menghapus data dari perangkat Anda dari jarak jauh. Namun, kami dapat membantu langkah penghapusan, hak privasi Anda, dan memastikan apakah data disimpan di server.</p>
+                <p>Anda dapat menulis ke <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a>. Gunakan subjek "<strong>Permintaan Penghapusan Data Artokulo</strong>" dan sertakan versi aplikasi Anda. <strong>Jangan kirim gambar struk, data kartu, atau data sensitif lainnya.</strong> Kami merespons paling lambat dalam 30 hari.</p>
+            </section>
+
+            <section>
+                <h2>7. Halaman Terkait</h2>
+                <p>Untuk cara data diproses, lihat <a href="privacy.html?lang=id">Kebijakan Privasi</a>; untuk ketentuan layanan, lihat <a href="terms.html?lang=id">Ketentuan Layanan</a>.</p>
             </section>
         </div>
 

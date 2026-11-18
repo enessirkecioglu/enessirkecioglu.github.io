@@ -37,10 +37,7 @@
             line-height: 1.65;
             padding: 24px 16px;
         }
-        .container {
-            max-width: 760px;
-            margin: 0 auto;
-        }
+        .container { max-width: 760px; margin: 0 auto; }
         .lang-switcher {
             display: flex;
             flex-wrap: wrap;
@@ -63,10 +60,7 @@
             cursor: pointer;
             transition: all 0.2s ease;
         }
-        .lang-btn.active {
-            background: var(--primary);
-            color: #ffffff;
-        }
+        .lang-btn.active { background: var(--primary); color: #ffffff; }
         header {
             margin-bottom: 28px;
             padding-bottom: 20px;
@@ -85,16 +79,8 @@
             margin-bottom: 12px;
             border: 1px solid var(--border-color);
         }
-        h1 {
-            font-size: 28px;
-            font-weight: 800;
-            letter-spacing: -0.5px;
-            margin-bottom: 8px;
-        }
-        .date {
-            font-size: 13px;
-            color: var(--text-muted);
-        }
+        h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px; }
+        .date { font-size: 13px; color: var(--text-muted); }
         .summary-card {
             background: var(--surface-color);
             border: 1px solid var(--border-color);
@@ -111,24 +97,10 @@
             padding: 20px 24px;
             margin-bottom: 16px;
         }
-        h2 {
-            font-size: 17px;
-            font-weight: 700;
-            color: var(--primary);
-            margin-bottom: 10px;
-        }
-        p {
-            font-size: 14px;
-            color: var(--text-muted);
-            margin-bottom: 10px;
-        }
+        h2 { font-size: 17px; font-weight: 700; color: var(--primary); margin-bottom: 10px; }
+        p { font-size: 14px; color: var(--text-muted); margin-bottom: 10px; }
         p:last-child { margin-bottom: 0; }
-        ul {
-            margin-left: 20px;
-            margin-bottom: 10px;
-            color: var(--text-muted);
-            font-size: 14px;
-        }
+        ul { margin-left: 20px; margin-bottom: 10px; color: var(--text-muted); font-size: 14px; }
         li { margin-bottom: 6px; }
         a { color: var(--primary); text-decoration: none; }
         a:hover { text-decoration: underline; }
@@ -146,7 +118,6 @@
 </head>
 <body>
     <div class="container">
-        <!-- Language Switcher -->
         <div class="lang-switcher">
             <button class="lang-btn" onclick="setLanguage('tr')" id="btn-tr">🇹🇷 Türkçe</button>
             <button class="lang-btn" onclick="setLanguage('en')" id="btn-en">🇬🇧 English</button>
@@ -158,44 +129,105 @@
         <div class="lang-content" id="content-tr">
             <header>
                 <span class="badge">Artokulo Yasal</span>
-                <h1>Kullanım Koşulları (Terms of Service)</h1>
-                <p class="date">Son Güncelleme: 15 Kasım 2026 • Sürüm 1.1.0</p>
+                <h1>Kullanım Koşulları</h1>
+                <p class="date">Son Güncelleme: 17 Kasım 2026 • Sürüm 1.2.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Kullanım Şartları Özeti:</strong> Artokulo uygulamasını indirerek veya kullanarak bu sözleşmedeki şartları kabul etmiş olursunuz. Artokulo, kişisel finans ve bütçe yönetimi sağlayan bir yardımcı araçtır; resmi muhasebe, vergi danışmanlığı, bankacılık hizmeti veya lisanslı yatırım tavsiyesi sunmaz.
+                <strong>Özet:</strong> Artokulo'yu indirerek veya kullanarak bu koşulları kabul etmiş olursunuz. Artokulo, kişisel harcama ve bütçe farkındalığı sağlayan bir yardımcı araçtır; resmi muhasebe, vergi danışmanlığı, bankacılık hizmeti veya lisanslı yatırım tavsiyesi değildir.
             </div>
 
             <section>
                 <h2>1. Hizmetin Kapsamı</h2>
-                <p>Artokulo; fiş görseli ayrıştırma, harcama gruplama, aylık bütçe kotası ve ürün bazlı fiyat/gramaj sapması (shrinkflation / gizli zam) analitiği sağlar. Uygulama yalnızca kişisel bütçe farkındalığı oluşturmak amacıyla geliştirilmiştir.</p>
+                <p>Artokulo; fiş görseli analizi, harcama kaydı, bütçe takibi, ürün bazlı fiyat/gramaj değişimi tespiti ve kişisel harcama analizi sunar. Hizmet yalnızca kişisel kullanım ve finansal farkındalık amacıyla geliştirilmiştir.</p>
             </section>
 
             <section>
-                <h2>2. Yapay Zekâ Doğruluğu ve Kullanıcı Sorumluluğu</h2>
-                <p>Uygulama, fiş üzerindeki harcama kalemlerini çok modlu yapay zekâ görme modelleri ile çözümler. Buruşuk, silik veya kötü aydınlatılmış fişlerde nadiren de olsa hatalı okuma yapılabilir. Kullanıcılar, fiş tarandıktan sonra açılan inceleme ekranında harcama tutarlarını ve ürünleri doğrulamakla sorumludur.</p>
+                <h2>2. Uygunluk ve Yaş</h2>
+                <p>Artokulo 18 yaşını doldurmuş kullanıcılara yöneliktir. Bulunduğunuz ülkede reşit değilseniz, yasal velinizin onayı olmadan uygulamayı kullanamazsınız. Uygulama çocuklara yönelik değildir.</p>
             </section>
 
             <section>
-                <h2>3. Abonelik ve Ücretlendirme (Artokulo Pro)</h2>
-                <p>Standart kullanıcılar aylık 10 adet ücretsiz fiş tarama hakkına ve yeni kurulumda 7 günlük ücretsiz Pro deneme süresine sahiptir. Sınırsız akıllı fiş taraması, kişisel sepet enflasyonu analitiği, Shrinkflation Müzesi ve CSV dışa aktarma özellikleri için aylık veya yıllık <strong>Artokulo Pro</strong> aboneliği sunulur.</p>
-                <p>Abonelik ödemeleri ve faturalandırma işlemleri, kullandığınız cihaza bağlı olarak doğrudan <strong>Google Play Store (Google Play Faturalandırma)</strong> veya <strong>Apple App Store (In-App Purchase)</strong> hesabınız üzerinden güvenli bir şekilde yürütülür. Mevcut abonelik döneminin bitiminden en az 24 saat önce iptal edilmediği sürece abonelikler otomatik olarak yenilenir. Aboneliğinizi dilediğiniz zaman <strong>Google Play Store &gt; Ödemeler ve Abonelikler &gt; Abonelikler</strong> veya <strong>Apple App Store &gt; Abonelikler</strong> menüsünden yönetebilir ya da ücretsiz iptal edebilirsiniz.</p>
+                <h2>3. Abonelik, Ödeme ve Google Play</h2>
+                <p>Artokulo Pro, Google Play Store üzerinden aylık veya yıllık abonelik olarak sunulur. Geçerli fiyat, para birimi, vergi ve fatura dönemi satın alma sırasında Google Play ekranında gösterilir; uygulama içinde gösterilen fiyatlar bilgilendirme amaçlıdır.</p>
+                <p>Ödeme ve faturalandırma Google Play Billing tarafından yürütülür. Satın alma sözleşmesi sizinle Google arasında kurulur; Artokulo satıcı veya ödeme aracısı değildir. Abonelik, mevcut dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik yenilenir.</p>
+                <p>Aboneliğinizi <strong>Google Play Store &gt; Ödemeler ve abonelikler &gt; Abonelikler</strong> menüsünden yönetebilir veya iptal edebilirsiniz. İptal, içinde bulunulan dönem için ücret iadesi sağlamaz; iadeler Google Play iade politikasına tabidir.</p>
+                <p>Abonelik Google hesabınıza bağlıdır. Uygulamayı kaldırmak, verileri sıfırlamak veya cihaz değiştirmek aboneliği iptal etmez. Aktif aboneliğinizi uygulamadaki <strong>Satın Alımları Geri Yükle</strong> seçeneğiyle geri yükleyebilirsiniz. Google Play'de tanımlı bir ücretsiz deneme varsa, deneme süresi ve ücretlendirme koşulları satın alma ekranında gösterilir.</p>
             </section>
 
             <section>
-                <h2>4. Cihaz Güvenliği ve Fikri Mülkiyet Hakları</h2>
-                <p>Cihazınızın biyometrik güvenliğini ve PIN kilidini korumak kullanıcının sorumluluğundadır. Artokulo logosu, kullanıcı arayüzü tasarımı, algoritmaları ve kaynak kodu fikri mülkiyet yasaları ile korunmaktadır; kopyalanamaz, çoğaltılamaz veya tersine mühendisliğe tabi tutulamaz.</p>
+                <h2>4. Ücretsiz Plan, Deneme ve Kota</h2>
+                <p>Ücretsiz planda ayda 10 yapay zekâ fiş taraması yapılabilir. Kota, cihazınızdaki başarılı yapay zekâ tarama kayıtlarına göre hesaplanır; manuel veya kalemsiz harcama kayıtları bu sayıya dahil değildir.</p>
+                <p>Yeni kullanıcılar ilk kullanımdan itibaren 7 gün boyunca Pro özelliklerini ücretsiz kullanabilir. Bu erişim uygulama tarafından sağlanır; ödeme yöntemi gerektirmez ve otomatik ücretlendirmeye dönüşmez. Süre sonunda Pro'ya devam etmek için Google Play üzerinden abonelik başlatmanız gerekir.</p>
+                <p>Pro plan; sınırsız yapay zekâ fiş taraması, fiyat/gramaj dedektifi, kişisel enflasyon analizi ve CSV paylaşımı sunar. "Sınırsız" kullanım makul kullanım ilkesine tabidir; bot, otomatik veya toplu kullanım yasaktır ve aşırı kullanımda hız sınırı uygulanabilir.</p>
+                <p>Ücretsiz plan özellikleri ve limitleri, önemli değişikliklerde makul süre önceden bildirilmek kaydıyla güncellenebilir.</p>
             </section>
 
             <section>
-                <h2>5. Sorumluluğun Sınırlandırılması</h2>
-                <p>Artokulo, uygulamanın kullanımından kaynaklanabilecek doğrudan veya dolaylı maddi ya da manevi kayıplardan sorumlu tutulamaz. Yazılım "olduğu gibi" (as-is) sunulur.</p>
+                <h2>5. Yapay Zekâ Doğruluğu ve Kullanıcı Sorumluluğu</h2>
+                <p>Fiş kalemleri çok modlu yapay zekâ görme modelleriyle çözümlenir. Buruşmuş, silik veya kötü aydınlatılmış fişlerde hatalı okuma olabilir. Kullanıcı, inceleme ekranında tutarları ve ürünleri doğrulamakla sorumludur.</p>
+                <p>Yapay zekâ çıktıları garanti edilmez; mağaza adı, tarih, tutar, vergi, indirim ve ürün kalemleri hatalı veya eksik olabilir.</p>
             </section>
 
             <section>
-                <h2>6. Değişiklikler ve İletişim</h2>
-                <p>Kullanım koşulları zaman zaman güncellenebilir. Gizlilik ve veri silme detayları için <a href="privacy.html?lang=tr">Gizlilik Politikası</a> ve <a href="deletion.html?lang=tr">Veri Silme Talebi</a> sayfalarımızı inceleyebilirsiniz. Herhangi bir sorunuz için:</p>
-                <p><strong>E-posta:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
+                <h2>6. Fiyat/Gramaj Tespitleri ve Resmi Veri Uyarısı</h2>
+                <p>Fiyat Dedektifi ve Gramaj Hilesi Müzesi'ndeki tespitler, yalnızca kullanıcının kendi fişlerindeki verilerden üretilen algoritmik tahminlerdir. Bu tespitler satıcının kasıtlı bir eylemini tespit etmez, resmi bir fiyat denetimi değildir ve hatalı olabilir. Kullanıcı, bu tespitleri üçüncü kişilerle paylaşırken kendi sorumluluğundadır.</p>
+                <p>Uygulamada gösterilen resmi enflasyon göstergeleri üçüncü taraf ve/veya yapay zekâ destekli kaynaklardan alınır; TÜİK, BLS, Eurostat, Destatis, ONS veya BPS ile bağlantılı değildir, gecikmeli veya hatalı olabilir. Kesin veri için ilgili resmi kurumun yayınlarına başvurulmalıdır.</p>
+                <p>Kişisel enflasyon göstergesi, kullanıcının kendi fişlerindeki eşleşen ürünlerin birim fiyat değişimine dayalı bir tahmindir; resmi TÜFE/CPI verisi değildir.</p>
+            </section>
+
+            <section>
+                <h2>7. Fişlerin Niteliği</h2>
+                <p>Uygulamadaki kayıtlar resmi fiş, fatura, e-arşiv belgesi veya mali belge yerine geçmez. Yasal saklama, garanti, vergi ve muhasebe işlemleri için orijinal fişinizi saklamak kullanıcının sorumluluğundadır.</p>
+            </section>
+
+            <section>
+                <h2>8. Kabul Edilebilir Kullanım</h2>
+                <p>Hizmeti yalnızca hukuka uygun ve kişisel amaçla kullanmalısınız. Aşağıdaki davranışlar yasaktır:</p>
+                <ul>
+                    <li>Yasadışı, aldatıcı veya üçüncü kişi haklarını ihlal eden kullanım</li>
+                    <li>Bot, otomatik araç veya toplu tarama ile hizmeti aşırı yükleme</li>
+                    <li>Güvenlik önlemlerini atlatma, tersine mühendislik veya izinsiz kopyalama</li>
+                    <li>Başkalarına ait fişleri izinsiz tarama veya üçüncü kişilerin gereksiz kişisel verilerini işleme</li>
+                </ul>
+                <p>Bir fişi tarama hakkına sahip olduğunuzu ve fişte üçüncü kişilere ait gereksiz kişisel veri bulunmadığını beyan edersiniz.</p>
+            </section>
+
+            <section>
+                <h2>9. Fikri Mülkiyet ve Lisans</h2>
+                <p>Artokulo logosu, kullanıcı arayüzü, algoritmaları ve kaynak kodu fikri mülkiyet yasalarıyla korunur. Size yalnızca sınırlı, münhasır olmayan, devredilemez ve geri alınabilir bir kullanım lisansı verilir. Açık kaynak bileşenler kendi lisanslarına tabidir.</p>
+            </section>
+
+            <section>
+                <h2>10. Veri ve Gizlilik</h2>
+                <p>Verilerinizin nasıl işlendiğini <a href="privacy.html?lang=tr">Gizlilik Politikası</a> açıklar. Fiş görselleri yalnızca analiz amacıyla işlenir; harcama kayıtlarınız cihazınızda tutulur. Veri silme adımları için <a href="deletion.html?lang=tr">Veri Silme Prosedürü</a> sayfasına bakabilirsiniz.</p>
+            </section>
+
+            <section>
+                <h2>11. Sorumluluğun Sınırlandırılması</h2>
+                <p>Hizmet "olduğu gibi" ve "mevcut olduğu şekilde" sunulur. Yasaların izin verdiği azami ölçüde Artokulo, hizmetin kullanımından doğan doğrudan veya dolaylı maddi/manevi kayıplardan sorumlu tutulamaz.</p>
+                <p>Bu sınırlama; tüketici mevzuatından doğan zorunlu haklarınızı, kasıt veya ağır ihmalden doğan sorumluluğu, ölüm/yaralanma ile kişisel veri ihlallerinden doğan sorumluluğu ve yasal olarak sınırlandırılamayan diğer sorumlulukları kaldırmaz.</p>
+            </section>
+
+            <section>
+                <h2>12. Hizmet Değişiklikleri ve Fesih</h2>
+                <p>Özellikleri değiştirebilir, askıya alabilir veya sonlandırabiliriz. Ücretli özelliklerdeki önemli değişiklikleri bu sayfada güncelleyerek makul süre önceden duyururuz. Kötüye kullanım, güvenlik ihlali veya yasal zorunluluk halinde erişimi askıya alabiliriz.</p>
+            </section>
+
+            <section>
+                <h2>13. Uygulanacak Hukuk ve Uyuşmazlık</h2>
+                <p>Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir. Tüketici uyuşmazlıklarında Tüketici Hakem Heyetleri ve tüketici mahkemeleri yetkilidir. Avrupa Birliği/AEA'da yerleşik tüketicilerin zorunlu yerel hakları saklıdır.</p>
+            </section>
+
+            <section>
+                <h2>14. Genel Hükümler</h2>
+                <p>Hükümlerden biri geçersiz veya uygulanamaz sayılırsa diğer hükümler geçerliliğini korur. Haklarımızı kullanmamak feragat sayılmaz. Bu koşullar, Gizlilik Politikası ve ilgili sayfalarla birlikte taraflar arasındaki tam anlaşmayı oluşturur. Türkçe sürüm, diğer dil sürümlerinden önceliklidir.</p>
+            </section>
+
+            <section>
+                <h2>15. İletişim</h2>
+                <p>Sorularınız için:</p>
+                <p><strong>E-posta:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></p>
             </section>
         </div>
 
@@ -204,43 +236,104 @@
             <header>
                 <span class="badge">Artokulo Legal</span>
                 <h1>Terms of Service</h1>
-                <p class="date">Last Updated: November 15, 2026 • Version 1.1.0</p>
+                <p class="date">Last Updated: November 17, 2026 • Version 1.2.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Terms Summary:</strong> By downloading and using Artokulo, you agree to these Terms. Artokulo is an intelligent personal expense and budget assistant; it does not provide certified accounting, tax audit, banking services, or licensed financial investment advice.
+                <strong>Summary:</strong> By downloading or using Artokulo, you agree to these Terms. Artokulo is a personal expense and budget awareness tool; it is not certified accounting, tax advice, banking, or licensed investment advice.
             </div>
 
             <section>
                 <h2>1. Scope of Service</h2>
-                <p>Artokulo provides automated receipt line-item parsing, monthly budget management, and personal basket price drift (shrinkflation / hidden price hike) detection. The service is strictly intended for personal financial awareness.</p>
+                <p>Artokulo provides receipt image analysis, expense recording, budget tracking, product-level price/size change detection, and personal spending analytics. The service is intended solely for personal use and financial awareness.</p>
             </section>
 
             <section>
-                <h2>2. AI Vision Accuracy &amp; Verification</h2>
-                <p>Receipt data extraction is powered by multimodal artificial intelligence vision models. Due to thermal paper fading, folds, or low lighting, occasional misreadings can occur. Users are responsible for inspecting and verifying all amounts and items on the review screen before finalizing a transaction.</p>
+                <h2>2. Eligibility and Age</h2>
+                <p>Artokulo is intended for users aged 18 or older. If you are not of legal age in your country, you may not use the app without the consent of your legal guardian. The app is not directed to children.</p>
             </section>
 
             <section>
-                <h2>3. Subscriptions &amp; Purchases (Artokulo Pro)</h2>
-                <p>Standard users receive a monthly allowance of 10 free receipt scans along with a 7-day complimentary Pro trial upon initial installation. <strong>Artokulo Pro</strong> (available as Monthly or Yearly plans) unlocks unlimited smart receipt scanning, personal basket inflation analytics, the Shrinkflation Museum, and spreadsheet-compatible CSV exports.</p>
-                <p>Payments and subscriptions are processed securely through <strong>Google Play Store (Google Play Billing)</strong> on Android devices or <strong>Apple App Store (In-App Purchase)</strong> on iOS devices. Subscriptions automatically renew unless canceled at least 24 hours before the end of the current billing period. You can manage or cancel your subscription at any time via <strong>Google Play Store &gt; Payments &amp; subscriptions &gt; Subscriptions</strong> or <strong>Apple App Store &gt; Subscriptions</strong>.</p>
+                <h2>3. Subscription, Payment and Google Play</h2>
+                <p>Artokulo Pro is offered as a monthly or yearly subscription through Google Play Store. The applicable price, currency, tax and billing period are shown on the Google Play purchase screen; prices shown inside the app are for information only.</p>
+                <p>Payments and billing are processed by Google Play Billing. The purchase contract is between you and Google; Artokulo is not the seller or payment intermediary. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period.</p>
+                <p>You can manage or cancel your subscription via <strong>Google Play Store &gt; Payments &amp; subscriptions &gt; Subscriptions</strong>. Cancellation does not provide a refund for the current period; refunds are subject to Google Play's refund policy.</p>
+                <p>Your subscription is tied to your Google account. Uninstalling the app, resetting data or changing devices does not cancel the subscription. You can restore an active subscription using <strong>Restore Purchases</strong> in the app. If Google Play offers a free trial, the trial period and billing terms are shown on the purchase screen.</p>
             </section>
 
             <section>
-                <h2>4. Device Security &amp; Intellectual Property</h2>
-                <p>Users are responsible for maintaining their device's biometric and PIN security. The Artokulo application, logos, UI designs, algorithms, and source code are protected by international intellectual property laws. Reverse engineering, redistribution, or unauthorized duplication is strictly prohibited.</p>
+                <h2>4. Free Plan, Trial and Quota</h2>
+                <p>The free plan allows 10 AI receipt scans per month. The quota is calculated from successful AI scan records on your device; manual or item-less expense records do not count toward this limit.</p>
+                <p>New users can use Pro features free for 7 days from first use. This access is provided by the app; it does not require a payment method and does not convert into an automatic charge. To continue with Pro after the period, you must start a subscription through Google Play.</p>
+                <p>Pro includes unlimited AI receipt scanning, the price/size detective, personal inflation analytics and CSV sharing. "Unlimited" is subject to fair use; bot, automated or bulk use is prohibited and rate limits may apply.</p>
+                <p>Free plan features and limits may be updated with reasonable prior notice for material changes.</p>
             </section>
 
             <section>
-                <h2>5. Limitation of Liability</h2>
-                <p>Artokulo is provided on an "as-is" and "as-available" basis without warranties of any kind. Artokulo shall not be liable for any direct, indirect, or incidental financial discrepancies.</p>
+                <h2>5. AI Accuracy and User Responsibility</h2>
+                <p>Receipt items are parsed by multimodal AI vision models. Folded, faded or poorly lit receipts may be misread. You are responsible for verifying amounts and items on the review screen.</p>
+                <p>AI outputs are not guaranteed; merchant name, date, amount, tax, discounts and line items may be inaccurate or incomplete.</p>
             </section>
 
             <section>
-                <h2>6. Changes &amp; Contact</h2>
-                <p>These terms may be revised periodically. Please also review our <a href="privacy.html?lang=en">Privacy Policy</a> and <a href="deletion.html?lang=en">Data Deletion Policy</a>. For inquiries:</p>
-                <p><strong>Email:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
+                <h2>6. Price/Size Detection and Official Data Disclaimer</h2>
+                <p>Findings in the Price Detective and Shrinkflation Museum are algorithmic estimates based solely on your own receipt data. They do not establish intentional conduct by a merchant, are not an official price audit, and may be wrong. You are responsible for how you share these findings with third parties.</p>
+                <p>Official inflation indicators shown in the app are obtained from third-party and/or AI-assisted sources; they are not affiliated with TÜİK, BLS, Eurostat, Destatis, ONS or BPS and may be delayed or inaccurate. For definitive data, consult the relevant official authority.</p>
+                <p>The personal inflation indicator is an estimate based on unit price changes of matched products in your own receipts; it is not official CPI data.</p>
+            </section>
+
+            <section>
+                <h2>7. Nature of Receipts</h2>
+                <p>Records in the app are not official receipts, invoices, e-archive documents or fiscal documents. You are responsible for keeping the original receipt for legal retention, warranty, tax and accounting purposes.</p>
+            </section>
+
+            <section>
+                <h2>8. Acceptable Use</h2>
+                <p>You must use the service only for lawful, personal purposes. The following are prohibited:</p>
+                <ul>
+                    <li>Unlawful, deceptive or rights-infringing use</li>
+                    <li>Overloading the service with bots, automated tools or bulk scanning</li>
+                    <li>Bypassing security measures, reverse engineering or unauthorized copying</li>
+                    <li>Scanning receipts you do not have the right to scan, or processing unnecessary third-party personal data</li>
+                </ul>
+                <p>You represent that you have the right to scan any receipt you submit and that it does not contain unnecessary personal data of third parties.</p>
+            </section>
+
+            <section>
+                <h2>9. Intellectual Property and License</h2>
+                <p>The Artokulo logo, user interface, algorithms and source code are protected by intellectual property laws. You receive a limited, non-exclusive, non-transferable and revocable license to use the app. Open-source components are subject to their own licenses.</p>
+            </section>
+
+            <section>
+                <h2>10. Data and Privacy</h2>
+                <p>Our <a href="privacy.html?lang=en">Privacy Policy</a> explains how your data is processed. Receipt images are processed only for analysis; your expense records are stored on your device. See the <a href="deletion.html?lang=en">Data Deletion Procedure</a> for deletion steps.</p>
+            </section>
+
+            <section>
+                <h2>11. Limitation of Liability</h2>
+                <p>The service is provided "as is" and "as available". To the maximum extent permitted by law, Artokulo is not liable for direct or indirect financial or non-financial losses arising from use of the service.</p>
+                <p>This limitation does not exclude mandatory consumer rights, liability for intent or gross negligence, death/personal injury, liability for personal data breaches, or other liability that cannot be limited by law.</p>
+            </section>
+
+            <section>
+                <h2>12. Service Changes and Termination</h2>
+                <p>We may change, suspend or discontinue features. We will give reasonable prior notice of material changes to paid features by updating this page. We may suspend access in cases of abuse, security breach or legal requirement.</p>
+            </section>
+
+            <section>
+                <h2>13. Governing Law and Disputes</h2>
+                <p>These Terms are governed by the laws of the Republic of Türkiye. Consumer disputes are subject to Consumer Arbitration Committees and consumer courts. Mandatory local rights of consumers resident in the EU/EEA remain unaffected.</p>
+            </section>
+
+            <section>
+                <h2>14. General Provisions</h2>
+                <p>If any provision is held invalid or unenforceable, the remaining provisions remain in effect. Failure to exercise a right is not a waiver. These Terms, together with the Privacy Policy and related pages, constitute the entire agreement. The Turkish version prevails over translations.</p>
+            </section>
+
+            <section>
+                <h2>15. Contact</h2>
+                <p>For questions:</p>
+                <p><strong>Email:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></p>
             </section>
         </div>
 
@@ -249,43 +342,104 @@
             <header>
                 <span class="badge">Artokulo Rechtliches</span>
                 <h1>Nutzungsbedingungen</h1>
-                <p class="date">Zuletzt aktualisiert: 15. November 2026 • Version 1.1.0</p>
+                <p class="date">Zuletzt aktualisiert: 17. November 2026 • Version 1.2.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Zusammenfassung:</strong> Durch das Herunterladen und Verwenden von Artokulo stimmen Sie diesen Nutzungsbedingungen zu. Artokulo ist ein intelligenter Assistent für persönliche Ausgaben und Budgetplanung und bietet keine zertifizierte Buchhaltung, Steuerberatung oder lizenzierte Anlageberatung.
+                <strong>Zusammenfassung:</strong> Durch das Herunterladen oder Verwenden von Artokulo stimmen Sie diesen Bedingungen zu. Artokulo ist ein Werkzeug für persönliche Ausgaben und Budgetbewusstsein; es ist keine zertifizierte Buchhaltung, Steuerberatung, Bankdienstleistung oder lizenzierte Anlageberatung.
             </div>
 
             <section>
                 <h2>1. Leistungsumfang</h2>
-                <p>Artokulo bietet automatische Beleg- und Einzelpostenerkennung, monatliche Budgetverwaltung sowie die Erkennung versteckter Preiserhöhungen und Mogelpackungen (Shrinkflation) für den persönlichen Finanzüberblick.</p>
+                <p>Artokulo bietet Beleganalyse, Ausgabenerfassung, Budgetverfolgung, Erkennung von Preis-/Mengenänderungen auf Produktebene und persönliche Ausgabenanalysen. Der Dienst ist ausschließlich für die persönliche Nutzung und finanzielle Sensibilisierung bestimmt.</p>
             </section>
 
             <section>
-                <h2>2. KI-Genauigkeit &amp; Überprüfungspflicht</h2>
-                <p>Die Extraktion von Belegdaten erfolgt über multimodale KI-Bilderkennungsmodelle. Durch verblasstes Thermopapier, Knicke oder schwache Beleuchtung kann es vereinzelt zu Lesefehlern kommen. Nutzer sind dafür verantwortlich, alle Beträge und Positionen vor dem Speichern auf dem Überprüfungsbildschirm zu kontrollieren.</p>
+                <h2>2. Eignung und Alter</h2>
+                <p>Artokulo richtet sich an Nutzer ab 18 Jahren. Wenn Sie in Ihrem Land nicht volljährig sind, dürfen Sie die App nicht ohne Zustimmung Ihres gesetzlichen Vormunds nutzen. Die App richtet sich nicht an Kinder.</p>
             </section>
 
             <section>
-                <h2>3. Abonnements &amp; Zahlungen (Artokulo Pro)</h2>
-                <p>Standardnutzer erhalten monatlich 10 kostenlose Beleg-Scans sowie eine 7-tägige kostenlose Pro-Testphase. <strong>Artokulo Pro</strong> (als Monats- oder Jahresplan verfügbar) schaltet unbegrenzte Beleg-Scans, persönliche Warenkorb-Inflationsanalysen, das Shrinkflation-Museum und den CSV-Datenexport frei.</p>
-                <p>Zahlungen und Abonnements werden sicher über den <strong>Google Play Store (Google Play Billing)</strong> auf Android-Geräten bzw. den <strong>Apple App Store (In-App-Kauf)</strong> auf iOS-Geräten abgewickelt. Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ablauf des aktuellen Abrechnungszeitraums gekündigt werden. Sie können Ihr Abonnement jederzeit unter <strong>Google Play Store &gt; Zahlungen &amp; Abos &gt; Abos</strong> oder in den <strong>Apple App Store-Abonnements</strong> verwalten und kündigen.</p>
+                <h2>3. Abonnement, Zahlung und Google Play</h2>
+                <p>Artokulo Pro wird als Monats- oder Jahresabonnement über den Google Play Store angeboten. Der gültige Preis, die Währung, die Steuer und der Abrechnungszeitraum werden auf dem Google-Play-Kaufbildschirm angezeigt; in der App angezeigte Preise dienen nur der Information.</p>
+                <p>Zahlungen und Abrechnung erfolgen über Google Play Billing. Der Kaufvertrag kommt zwischen Ihnen und Google zustande; Artokulo ist weder Verkäufer noch Zahlungsmittler. Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt werden.</p>
+                <p>Sie können Ihr Abonnement unter <strong>Google Play Store &gt; Zahlungen &amp; Abos &gt; Abos</strong> verwalten oder kündigen. Eine Kündigung führt nicht zu einer Rückerstattung für den aktuellen Zeitraum; Rückerstattungen unterliegen der Rückerstattungsrichtlinie von Google Play.</p>
+                <p>Ihr Abonnement ist mit Ihrem Google-Konto verknüpft. Das Deinstallieren der App, das Zurücksetzen von Daten oder ein Gerätewechsel kündigt das Abonnement nicht. Ein aktives Abonnement können Sie über <strong>Käufe wiederherstellen</strong> in der App wiederherstellen. Falls Google Play eine kostenlose Testphase anbietet, werden Testdauer und Abrechnungsbedingungen auf dem Kaufbildschirm angezeigt.</p>
             </section>
 
             <section>
-                <h2>4. Geistiges Eigentum</h2>
-                <p>Die Anwendung Artokulo, Logos, Benutzeroberflächen, Algorithmen und der Quellcode sind urheberrechtlich geschützt. Reverse Engineering, Weiterverbreitung oder unbefugte Vervielfältigung sind untersagt.</p>
+                <h2>4. Kostenloser Plan, Testphase und Kontingent</h2>
+                <p>Im kostenlosen Plan sind 10 KI-Belegscans pro Monat möglich. Das Kontingent wird anhand erfolgreicher KI-Scan-Datensätze auf Ihrem Gerät berechnet; manuelle oder artikelose Ausgaben zählen nicht dazu.</p>
+                <p>Neue Nutzer können die Pro-Funktionen ab der ersten Nutzung 7 Tage lang kostenlos verwenden. Dieser Zugang wird von der App bereitgestellt; er erfordert keine Zahlungsmethode und wandelt sich nicht in eine automatische Abbuchung um. Um Pro danach fortzusetzen, müssen Sie über Google Play ein Abonnement abschließen.</p>
+                <p>Pro umfasst unbegrenzte KI-Belegscans, den Preis-/Mengendetektiv, persönliche Inflationsanalysen und CSV-Freigabe. "Unbegrenzt" unterliegt der fairen Nutzung; Bot-, automatisierte oder Massennutzung ist untersagt und es können Ratenbegrenzungen gelten.</p>
+                <p>Funktionen und Limits des kostenlosen Plans können bei wesentlichen Änderungen mit angemessener Vorankündigung aktualisiert werden.</p>
             </section>
 
             <section>
-                <h2>5. Haftungsbeschränkung</h2>
-                <p>Artokulo wird ohne Mängelgewähr („wie besehen“) bereitgestellt. Artokulo haftet nicht für direkte oder indirekte finanzielle Abweichungen.</p>
+                <h2>5. KI-Genauigkeit und Nutzerverantwortung</h2>
+                <p>Belegpositionen werden durch multimodale KI-Bildmodelle ausgewertet. Geknickte, verblasste oder schlecht beleuchtete Belege können falsch gelesen werden. Sie sind dafür verantwortlich, Beträge und Positionen auf dem Überprüfungsbildschirm zu kontrollieren.</p>
+                <p>KI-Ausgaben sind nicht garantiert; Händlername, Datum, Betrag, Steuer, Rabatte und Positionen können ungenau oder unvollständig sein.</p>
             </section>
 
             <section>
-                <h2>6. Änderungen &amp; Kontakt</h2>
-                <p>Weitere Informationen finden Sie in unserer <a href="privacy.html?lang=de">Datenschutzerklärung</a> und <a href="deletion.html?lang=de">Richtlinie zur Datenlöschung</a>. Bei Fragen erreichen Sie uns unter:</p>
-                <p><strong>E-Mail:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
+                <h2>6. Preis-/Mengenerkennung und Hinweis zu offiziellen Daten</h2>
+                <p>Ergebnisse im Preisdetektiv und im Mogelpackungs-Museum sind algorithmische Schätzungen, die ausschließlich auf Ihren eigenen Belegdaten basieren. Sie belegen kein absichtliches Verhalten eines Händlers, sind keine offizielle Preisprüfung und können falsch sein. Für die Weitergabe an Dritte sind Sie selbst verantwortlich.</p>
+                <p>In der App angezeigte offizielle Inflationsindikatoren stammen aus Dritt- und/oder KI-gestützten Quellen; sie stehen in keiner Verbindung zu TÜİK, BLS, Eurostat, Destatis, ONS oder BPS und können verzögert oder ungenau sein. Für verbindliche Daten konsultieren Sie die zuständige offizielle Stelle.</p>
+                <p>Der persönliche Inflationsindikator ist eine Schätzung auf Basis der Einheitspreisänderungen übereinstimmender Produkte in Ihren eigenen Belegen; er ist kein offizieller VPI.</p>
+            </section>
+
+            <section>
+                <h2>7. Charakter der Belege</h2>
+                <p>Einträge in der App sind keine offiziellen Belege, Rechnungen, E-Archiv- oder Finanzdokumente. Sie sind dafür verantwortlich, den Originalbeleg für gesetzliche Aufbewahrung, Garantie, Steuer und Buchhaltung aufzubewahren.</p>
+            </section>
+
+            <section>
+                <h2>8. Zulässige Nutzung</h2>
+                <p>Sie dürfen den Dienst nur rechtmäßig und für persönliche Zwecke nutzen. Untersagt sind:</p>
+                <ul>
+                    <li>Rechtswidrige, täuschende oder rechteverletzende Nutzung</li>
+                    <li>Überlastung des Dienstes durch Bots, automatisierte Tools oder Massenscans</li>
+                    <li>Umgehung von Sicherheitsmaßnahmen, Reverse Engineering oder unbefugtes Kopieren</li>
+                    <li>Scannen von Belegen ohne Berechtigung oder Verarbeitung unnötiger personenbezogener Daten Dritter</li>
+                </ul>
+                <p>Sie versichern, dass Sie zur Scan-Nutzung des eingereichten Belegs berechtigt sind und dass er keine unnötigen personenbezogenen Daten Dritter enthält.</p>
+            </section>
+
+            <section>
+                <h2>9. Geistiges Eigentum und Lizenz</h2>
+                <p>Logo, Benutzeroberfläche, Algorithmen und Quellcode von Artokulo sind urheberrechtlich geschützt. Sie erhalten eine begrenzte, nicht exklusive, nicht übertragbare und widerrufliche Lizenz zur Nutzung der App. Open-Source-Komponenten unterliegen ihren eigenen Lizenzen.</p>
+            </section>
+
+            <section>
+                <h2>10. Daten und Datenschutz</h2>
+                <p>Unsere <a href="privacy.html?lang=de">Datenschutzerklärung</a> erläutert die Verarbeitung Ihrer Daten. Belegbilder werden nur zur Analyse verarbeitet; Ihre Ausgabendaten werden auf Ihrem Gerät gespeichert. Löschschritte finden Sie unter <a href="deletion.html?lang=de">Datenlöschung</a>.</p>
+            </section>
+
+            <section>
+                <h2>11. Haftungsbeschränkung</h2>
+                <p>Der Dienst wird „wie besehen“ und „wie verfügbar“ bereitgestellt. Soweit gesetzlich zulässig, haftet Artokulo nicht für direkte oder indirekte finanzielle oder nicht finanzielle Schäden aus der Nutzung des Dienstes.</p>
+                <p>Diese Beschränkung schließt zwingende Verbraucherrechte, Haftung für Vorsatz oder grobe Fahrlässigkeit, Tod/Personenschäden, Haftung für Datenschutzverletzungen sowie sonstige gesetzlich nicht beschränkbare Haftung nicht aus.</p>
+            </section>
+
+            <section>
+                <h2>12. Änderungen und Beendigung</h2>
+                <p>Wir können Funktionen ändern, aussetzen oder einstellen. Wesentliche Änderungen kostenpflichtiger Funktionen kündigen wir mit angemessener Vorankündigung durch Aktualisierung dieser Seite an. Bei Missbrauch, Sicherheitsverstößen oder gesetzlichen Anforderungen können wir den Zugang aussetzen.</p>
+            </section>
+
+            <section>
+                <h2>13. Anwendbares Recht und Streitigkeiten</h2>
+                <p>Diese Bedingungen unterliegen dem Recht der Republik Türkiye. Für Verbraucherstreitigkeiten sind Verbraucherschiedsstellen und Verbrauchergerichte zuständig. Zwingende lokale Rechte von Verbrauchern mit Wohnsitz in der EU/EWR bleiben unberührt.</p>
+            </section>
+
+            <section>
+                <h2>14. Allgemeine Bestimmungen</h2>
+                <p>Sollte eine Bestimmung unwirksam oder undurchsetzbar sein, bleiben die übrigen Bestimmungen wirksam. Die Nichtausübung eines Rechts gilt nicht als Verzicht. Diese Bedingungen bilden zusammen mit der Datenschutzerklärung und den zugehörigen Seiten die gesamte Vereinbarung. Die türkische Fassung hat Vorrang vor Übersetzungen.</p>
+            </section>
+
+            <section>
+                <h2>15. Kontakt</h2>
+                <p>Bei Fragen:</p>
+                <p><strong>E-Mail:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></p>
             </section>
         </div>
 
@@ -294,43 +448,104 @@
             <header>
                 <span class="badge">Legal Artokulo</span>
                 <h1>Ketentuan Layanan</h1>
-                <p class="date">Terakhir Diperbarui: 15 November 2026 • Versi 1.1.0</p>
+                <p class="date">Terakhir Diperbarui: 17 November 2026 • Versi 1.2.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Ringkasan Ketentuan:</strong> Dengan mengunduh dan menggunakan Artokulo, Anda menyetujui ketentuan ini. Artokulo adalah asisten pengeluaran pribadi cerdas; aplikasi ini bukan layanan akuntansi resmi, penasihat pajak, layanan perbankan, atau konsultan keuangan berlisensi.
+                <strong>Ringkasan:</strong> Dengan mengunduh atau menggunakan Artokulo, Anda menyetujui Ketentuan ini. Artokulo adalah alat kesadaran pengeluaran dan anggaran pribadi; bukan akuntansi resmi, konsultasi pajak, layanan perbankan, atau saran investasi berlisensi.
             </div>
 
             <section>
                 <h2>1. Cakupan Layanan</h2>
-                <p>Artokulo menyediakan pemindaian struk berbasis item, pemantauan batas anggaran bulanan, dan deteksi lonjakan harga serta pengecilan kemasan (shrinkflation). Layanan ini ditujukan murni untuk pengelolaan keuangan pribadi.</p>
+                <p>Artokulo menyediakan analisis gambar struk, pencatatan pengeluaran, pelacakan anggaran, deteksi perubahan harga/ukuran produk, dan analitik pengeluaran pribadi. Layanan ini hanya untuk penggunaan pribadi dan kesadaran finansial.</p>
             </section>
 
             <section>
-                <h2>2. Akurasi Vision AI &amp; Tanggung Jawab Pengguna</h2>
-                <p>Pengekstrakan data struk dilakukan menggunakan model kecerdasan buatan visual mutakhir (Multimodal Vision AI). Kertas struk yang buram atau pencahayaan minim dapat memengaruhi hasil. Pengguna bertanggung jawab untuk memeriksa dan memastikan nominal pada layar peninjauan sebelum menyimpan transaksi.</p>
+                <h2>2. Kelayakan dan Usia</h2>
+                <p>Artokulo ditujukan untuk pengguna berusia 18 tahun atau lebih. Jika Anda belum dewasa menurut hukum di negara Anda, Anda tidak boleh menggunakan aplikasi tanpa persetujuan orang tua/wali yang sah. Aplikasi ini tidak ditujukan untuk anak-anak.</p>
             </section>
 
             <section>
-                <h2>3. Langganan &amp; Paket Pro (Artokulo Pro)</h2>
-                <p>Pengguna standar mendapatkan 10 kali pemindaian struk gratis setiap bulan serta uji coba gratis Pro selama 7 hari. Paket <strong>Artokulo Pro</strong> (Bulanan atau Tahunan) menawarkan pemindaian cerdas tanpa batas, analisis inflasi keranjang pribadi, Museum Shrinkflation, dan ekspor CSV.</p>
-                <p>Pembayaran dan langganan diproses dengan aman melalui <strong>Google Play Store (Google Play Billing)</strong> di perangkat Android atau <strong>Apple App Store (In-App Purchase)</strong> di perangkat iOS. Langganan diperpanjang secara otomatis kecuali dibatalkan setidaknya 24 jam sebelum akhir periode berjalan. Anda dapat mengelola atau membatalkan langganan kapan saja melalui menu <strong>Google Play Store &gt; Pembayaran &amp; langganan &gt; Langganan</strong> atau <strong>Apple App Store &gt; Langganan</strong>.</p>
+                <h2>3. Langganan, Pembayaran, dan Google Play</h2>
+                <p>Artokulo Pro ditawarkan sebagai langganan bulanan atau tahunan melalui Google Play Store. Harga, mata uang, pajak, dan periode penagihan yang berlaku ditampilkan pada layar pembelian Google Play; harga di dalam aplikasi hanya untuk informasi.</p>
+                <p>Pembayaran dan penagihan diproses oleh Google Play Billing. Kontrak pembelian adalah antara Anda dan Google; Artokulo bukan penjual atau perantara pembayaran. Langganan diperpanjang otomatis kecuali dibatalkan setidaknya 24 jam sebelum akhir periode berjalan.</p>
+                <p>Anda dapat mengelola atau membatalkan langganan melalui <strong>Google Play Store &gt; Pembayaran &amp; langganan &gt; Langganan</strong>. Pembatalan tidak memberikan pengembalian dana untuk periode berjalan; pengembalian dana mengikuti kebijakan Google Play.</p>
+                <p>Langganan terikat pada akun Google Anda. Menghapus aplikasi, mereset data, atau mengganti perangkat tidak membatalkan langganan. Anda dapat memulihkan langganan aktif melalui <strong>Pulihkan Pembelian</strong> di aplikasi. Jika Google Play menawarkan uji coba gratis, durasi dan ketentuan penagihan ditampilkan pada layar pembelian.</p>
             </section>
 
             <section>
-                <h2>4. Hak Kekayaan Intelektual</h2>
-                <p>Seluruh desain antarmuka, logo, algoritma, dan materi aplikasi Artokulo dilindungi oleh undang-undang hak cipta. Dilarang keras melakukan rekayasa balik atau menyalin materi tanpa izin tertulis.</p>
+                <h2>4. Paket Gratis, Uji Coba, dan Kuota</h2>
+                <p>Paket gratis memungkinkan 10 pemindaian struk AI per bulan. Kuota dihitung dari catatan pemindaian AI yang berhasil di perangkat Anda; catatan pengeluaran manual atau tanpa item tidak dihitung.</p>
+                <p>Pengguna baru dapat menggunakan fitur Pro secara gratis selama 7 hari sejak penggunaan pertama. Akses ini disediakan oleh aplikasi; tidak memerlukan metode pembayaran dan tidak berubah menjadi penagihan otomatis. Untuk melanjutkan Pro setelah periode tersebut, Anda harus memulai langganan melalui Google Play.</p>
+                <p>Pro mencakup pemindaian struk AI tanpa batas, detektif harga/ukuran, analitik inflasi pribadi, dan berbagi CSV. "Tanpa batas" tunduk pada penggunaan wajar; penggunaan bot, otomatis, atau massal dilarang dan pembatasan laju dapat berlaku.</p>
+                <p>Fitur dan batas paket gratis dapat diperbarui dengan pemberitahuan sebelumnya yang wajar untuk perubahan material.</p>
             </section>
 
             <section>
-                <h2>5. Batasan Tanggung Jawab</h2>
-                <p>Aplikasi ini disediakan "sebagaimana adanya". Artokulo tidak bertanggung jawab atas kerugian finansial langsung maupun tidak langsung yang timbul dari penggunaan aplikasi.</p>
+                <h2>5. Akurasi AI dan Tanggung Jawab Pengguna</h2>
+                <p>Item struk diurai oleh model visi AI multimodal. Struk yang terlipat, pudar, atau kurang cahaya dapat salah dibaca. Anda bertanggung jawab memverifikasi jumlah dan item pada layar peninjauan.</p>
+                <p>Keluaran AI tidak dijamin; nama merchant, tanggal, jumlah, pajak, diskon, dan item dapat tidak akurat atau tidak lengkap.</p>
             </section>
 
             <section>
-                <h2>6. Kontak Kami</h2>
-                <p>Lihat juga <a href="privacy.html?lang=id">Kebijakan Privasi</a> dan <a href="deletion.html?lang=id">Prosedur Penghapusan Data</a> kami. Untuk pertanyaan terkait ketentuan layanan ini:</p>
-                <p><strong>Email:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
+                <h2>6. Deteksi Harga/Ukuran dan Penafian Data Resmi</h2>
+                <p>Temuan di Detektif Harga dan Museum Shrinkflation adalah perkiraan algoritmik berdasarkan data struk Anda sendiri. Temuan ini tidak membuktikan niat merchant, bukan audit harga resmi, dan dapat salah. Anda bertanggung jawab atas cara membagikannya kepada pihak ketiga.</p>
+                <p>Indikator inflasi resmi yang ditampilkan diperoleh dari sumber pihak ketiga dan/atau berbantuan AI; tidak berafiliasi dengan TÜİK, BLS, Eurostat, Destatis, ONS, atau BPS dan dapat tertunda atau tidak akurat. Untuk data pasti, konsultasikan otoritas resmi terkait.</p>
+                <p>Indikator inflasi pribadi adalah perkiraan berdasarkan perubahan harga satuan produk yang cocok dalam struk Anda; bukan data CPI resmi.</p>
+            </section>
+
+            <section>
+                <h2>7. Sifat Struk</h2>
+                <p>Catatan dalam aplikasi bukan struk, faktur, dokumen e-arsip, atau dokumen fiskal resmi. Anda bertanggung jawab menyimpan struk asli untuk penyimpanan hukum, garansi, pajak, dan akuntansi.</p>
+            </section>
+
+            <section>
+                <h2>8. Penggunaan yang Dapat Diterima</h2>
+                <p>Anda harus menggunakan layanan hanya untuk tujuan yang sah dan pribadi. Berikut dilarang:</p>
+                <ul>
+                    <li>Penggunaan melanggar hukum, menyesatkan, atau melanggar hak pihak ketiga</li>
+                    <li>Membebani layanan dengan bot, alat otomatis, atau pemindaian massal</li>
+                    <li>Menghindari tindakan keamanan, rekayasa balik, atau penyalinan tanpa izin</li>
+                    <li>Memindai struk yang bukan hak Anda, atau memproses data pribadi pihak ketiga yang tidak perlu</li>
+                </ul>
+                <p>Anda menyatakan bahwa Anda berhak memindai struk yang dikirim dan bahwa struk tersebut tidak berisi data pribadi pihak ketiga yang tidak perlu.</p>
+            </section>
+
+            <section>
+                <h2>9. Kekayaan Intelektual dan Lisensi</h2>
+                <p>Logo, antarmuka, algoritma, dan kode sumber Artokulo dilindungi hukum kekayaan intelektual. Anda menerima lisensi terbatas, non-eksklusif, tidak dapat dialihkan, dan dapat dicabut untuk menggunakan aplikasi. Komponen open-source tunduk pada lisensinya masing-masing.</p>
+            </section>
+
+            <section>
+                <h2>10. Data dan Privasi</h2>
+                <p><a href="privacy.html?lang=id">Kebijakan Privasi</a> menjelaskan pemrosesan data Anda. Gambar struk hanya diproses untuk analisis; catatan pengeluaran disimpan di perangkat Anda. Langkah penghapusan ada di <a href="deletion.html?lang=id">Prosedur Penghapusan Data</a>.</p>
+            </section>
+
+            <section>
+                <h2>11. Batasan Tanggung Jawab</h2>
+                <p>Layanan disediakan "sebagaimana adanya" dan "sebagaimana tersedia". Sejauh diizinkan hukum, Artokulo tidak bertanggung jawab atas kerugian finansial atau non-finansial langsung maupun tidak langsung yang timbul dari penggunaan layanan.</p>
+                <p>Batasan ini tidak menghapus hak konsumen wajib, tanggung jawab atas kesengajaan atau kelalaian berat, kematian/cedera pribadi, tanggung jawab atas pelanggaran data pribadi, atau tanggung jawab lain yang tidak dapat dibatasi hukum.</p>
+            </section>
+
+            <section>
+                <h2>12. Perubahan dan Penghentian Layanan</h2>
+                <p>Kami dapat mengubah, menangguhkan, atau menghentikan fitur. Kami akan mengumumkan perubahan material pada fitur berbayar dengan pemberitahuan wajar sebelumnya melalui pembaruan halaman ini. Kami dapat menangguhkan akses jika terjadi penyalahgunaan, pelanggaran keamanan, atau kewajiban hukum.</p>
+            </section>
+
+            <section>
+                <h2>13. Hukum yang Berlaku dan Sengketa</h2>
+                <p>Ketentuan ini tunduk pada hukum Republik Türkiye. Sengketa konsumen tunduk pada Komite Arbitrase Konsumen dan pengadilan konsumen. Hak lokal wajib konsumen yang berdomisili di UE/EEA tetap berlaku.</p>
+            </section>
+
+            <section>
+                <h2>14. Ketentuan Umum</h2>
+                <p>Jika suatu ketentuan dinyatakan tidak sah atau tidak dapat dilaksanakan, ketentuan lainnya tetap berlaku. Tidak menggunakan suatu hak bukan berarti melepaskannya. Ketentuan ini, bersama Kebijakan Privasi dan halaman terkait, merupakan keseluruhan perjanjian. Versi bahasa Turki berlaku di atas terjemahan.</p>
+            </section>
+
+            <section>
+                <h2>15. Kontak</h2>
+                <p>Untuk pertanyaan:</p>
+                <p><strong>Email:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></p>
             </section>
         </div>
 
@@ -343,26 +558,26 @@
         function setLanguage(lang) {
             var validLangs = ['tr', 'en', 'de', 'id'];
             if (!validLangs.includes(lang)) { lang = 'en'; }
-            
+
             document.querySelectorAll('.lang-content').forEach(function(el) {
                 el.classList.remove('active');
             });
             document.querySelectorAll('.lang-btn').forEach(function(el) {
                 el.classList.remove('active');
             });
-            
+
             var targetContent = document.getElementById('content-' + lang);
             var targetBtn = document.getElementById('btn-' + lang);
             if (targetContent) targetContent.classList.add('active');
             if (targetBtn) targetBtn.classList.add('active');
-            
+
             try {
                 var url = new URL(window.location);
                 url.searchParams.set('lang', lang);
                 window.history.replaceState({}, '', url);
             } catch(e) {}
         }
-        
+
         var params = new URLSearchParams(window.location.search);
         var initialLang = params.get('lang');
         if (!initialLang) {

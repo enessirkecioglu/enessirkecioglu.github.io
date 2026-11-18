@@ -37,10 +37,7 @@
             line-height: 1.65;
             padding: 24px 16px;
         }
-        .container {
-            max-width: 760px;
-            margin: 0 auto;
-        }
+        .container { max-width: 760px; margin: 0 auto; }
         .lang-switcher {
             display: flex;
             flex-wrap: wrap;
@@ -63,10 +60,7 @@
             cursor: pointer;
             transition: all 0.2s ease;
         }
-        .lang-btn.active {
-            background: var(--primary);
-            color: #ffffff;
-        }
+        .lang-btn.active { background: var(--primary); color: #ffffff; }
         header {
             margin-bottom: 28px;
             padding-bottom: 20px;
@@ -85,16 +79,8 @@
             margin-bottom: 12px;
             border: 1px solid var(--border-color);
         }
-        h1 {
-            font-size: 28px;
-            font-weight: 800;
-            letter-spacing: -0.5px;
-            margin-bottom: 8px;
-        }
-        .date {
-            font-size: 13px;
-            color: var(--text-muted);
-        }
+        h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px; }
+        .date { font-size: 13px; color: var(--text-muted); }
         .summary-card {
             background: var(--surface-color);
             border: 1px solid var(--border-color);
@@ -111,27 +97,20 @@
             padding: 20px 24px;
             margin-bottom: 16px;
         }
-        h2 {
-            font-size: 17px;
-            font-weight: 700;
-            color: var(--primary);
-            margin-bottom: 10px;
-        }
-        p {
-            font-size: 14px;
-            color: var(--text-muted);
-            margin-bottom: 10px;
-        }
+        h2 { font-size: 17px; font-weight: 700; color: var(--primary); margin-bottom: 10px; }
+        p { font-size: 14px; color: var(--text-muted); margin-bottom: 10px; }
         p:last-child { margin-bottom: 0; }
-        ul {
-            margin-left: 20px;
-            margin-bottom: 10px;
-            color: var(--text-muted);
-            font-size: 14px;
-        }
+        ul { margin-left: 20px; margin-bottom: 10px; color: var(--text-muted); font-size: 14px; }
         li { margin-bottom: 6px; }
         a { color: var(--primary); text-decoration: none; }
         a:hover { text-decoration: underline; }
+        code {
+            background: var(--surface-card);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            padding: 1px 5px;
+            font-size: 12px;
+        }
         .lang-content { display: none; }
         .lang-content.active { display: block; }
         footer {
@@ -146,7 +125,6 @@
 </head>
 <body>
     <div class="container">
-        <!-- Language Switcher -->
         <div class="lang-switcher">
             <button class="lang-btn" onclick="setLanguage('tr')" id="btn-tr">🇹🇷 Türkçe</button>
             <button class="lang-btn" onclick="setLanguage('en')" id="btn-en">🇬🇧 English</button>
@@ -157,194 +135,512 @@
         <!-- ================= TURKISH CONTENT ================= -->
         <div class="lang-content" id="content-tr">
             <header>
-                <span class="badge">Google Play Data Safety &amp; KVKK / GDPR Uyumlu</span>
+                <span class="badge">KVKK &amp; GDPR Bilgilendirmesi</span>
                 <h1>Gizlilik Politikası</h1>
-                <p class="date">Son Güncelleme: 15 Kasım 2026 • Sürüm 1.1.0</p>
+                <p class="date">Son Güncelleme: 17 Kasım 2026 • Sürüm 1.2.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Gizlilik İlkemiz:</strong> Artokulo, sıfır-bilgi (zero-knowledge) yaklaşımıyla gizliliğinizi en üst düzeyde korur. Harcama ve fiş verileriniz cihazınızda yerel olarak saklanır. Kişisel veya finansal verileriniz hiçbir üçüncü tarafa ya da reklam ağlarına satılmaz; uygulamada reklam SDK'sı bulunmaz.
+                <strong>Özet:</strong> Artokulo hesap açmadan çalışır. Harcama kayıtlarınız ve uygulama ayarlarınız cihazınızda saklanır; merkezi bir sunucuda hesabınız veya harcama geçmişiniz tutulmaz. Fiş görseli yalnızca siz tarama başlattığınızda, yapılandırılmış harcama verisi çıkarmak için yapay zekâ servisine iletilir. Uygulamada reklam yoktur ve verileriniz satılmaz.
             </div>
 
             <section>
-                <h2>1. Toplanan Veriler ve Kullanım Amacı</h2>
-                <p>Artokulo uygulaması yalnızca kişisel bütçe ve harcama yönetimi işlevlerini sunmak amacıyla aşağıdaki verileri işler:</p>
+                <h2>1. Veri Sorumlusu ve İletişim</h2>
+                <p>Bu politikada açıklanan kişisel veriler bakımından veri sorumlusu:</p>
                 <ul>
-                    <li><strong>Fiş Görselleri (İsteğe Bağlı):</strong> Kamera veya fotoğraf galerisinden seçtiğiniz fişler, satır bazlı ürün, tarih ve harcama kalemlerini ayrıştırmak amacıyla işlenir.</li>
-                    <li><strong>Harcama Kayıtları:</strong> Mağaza adı, tarih, para birimi, kategori ve sepet ürünleri cihazınızın güvenli yerel depolama alanında tutulur.</li>
-                    <li><strong>Satın Alma Durumu:</strong> Artokulo Pro abonelik yetkisi Google Play Billing / Apple App Store üzerinden doğrulanır; kredi kartı veya ödeme bilgileriniz Artokulo tarafından asla görülmez ve saklanmaz.</li>
+                    <li><strong>Veri sorumlusu:</strong> Enes Sırkıcıoğlu (bireysel geliştirici)</li>
+                    <li><strong>Ülke:</strong> Türkiye</li>
+                    <li><strong>E-posta:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></li>
+                    <li><strong>Posta adresi:</strong> Talep üzerine e-posta ile paylaşılır.</li>
+                </ul>
+                <p>Uygulama: <strong>Artokulo</strong> (<code>com.artokulo.app</code>), yalnızca Android için yayımlanmaktadır.</p>
+            </section>
+
+            <section>
+                <h2>2. İşlenen Veriler</h2>
+                <p>Artokulo yalnızca uygulamanın çalışması için gereken verileri işler:</p>
+                <ul>
+                    <li><strong>Fiş görseli (isteğe bağlı):</strong> Kamera veya sistem fotoğraf seçicisiyle eklediğiniz fiş görseli, mağaza, tarih, tutar, vergi, indirim ve ürün kalemlerini çıkarmak için işlenir. Uygulama galerinizdeki diğer fotoğraflara erişmez.</li>
+                    <li><strong>Harcama kayıtları:</strong> Mağaza adı, tarih/saat, tutar, vergi, indirim, para birimi, kategori, alt kategori, ödeme yöntemi, not ve ürün kalemleri (ürün adı, fişteki ham metin, adet/miktar, birim ve birim fiyat).</li>
+                    <li><strong>Uygulama ayarları:</strong> Ülke, para birimi, dil, aylık bütçe limiti, bütçe uyarısı tercihi, enflasyon kaynağı, uygulama kilidi durumu, tanıtım ekranı görüldü bilgisi, Pro durumu ve isteğe bağlı proxy adresi.</li>
+                    <li><strong>Abonelik durumu:</strong> Pro erişim durumu cihazda saklanır. Ödeme ve kart bilgileri Google Play tarafından işlenir; Artokulo kart bilgilerinizi görmez ve saklamaz.</li>
+                    <li><strong>Tanılama verileri:</strong> Ekran/buton olayları ve yapay zekâ yanıt süreleri yalnızca bellekte, en fazla 150 olaylık geçici bir tamponda tutulur. Bu veriler sunucuya gönderilmez, diske yazılmaz ve uygulama kapandığında kaybolur.</li>
+                </ul>
+                <p>Artokulo adınızı, e-posta adresinizi, telefon numaranızı, kişilerinizi, konumunuzu, reklam kimliğinizi veya sağlık verilerinizi toplamaz. Uygulamada kullanıcı hesabı oluşturma özelliği yoktur.</p>
+            </section>
+
+            <section>
+                <h2>3. İşleme Amaçları ve Hukuki Sebepler</h2>
+                <ul>
+                    <li><strong>Hizmetin sunulması (sözleşmenin ifası):</strong> Fiş tarama, harcama kaydı, bütçe takibi, fiyat/gramaj analizi, kişisel enflasyon hesabı, CSV dışa aktarma ve uygulama kilidi.</li>
+                    <li><strong>Talebiniz üzerine yapay zekâ işlemesi:</strong> Fiş görselinin yapılandırılmış veriye dönüştürülmesi. Taramayı siz başlatırsınız; dilerseniz hiç tarama yapmadan uygulamayı manuel kullanabilirsiniz.</li>
+                    <li><strong>Abonelik yönetimi:</strong> Pro erişiminin Google Play üzerinden doğrulanması ve satın alımların geri yüklenmesi.</li>
+                    <li><strong>Güvenlik ve kötüye kullanımın önlenmesi (meşru menfaat):</strong> Hizmetin aşırı yüklenmesini engellemek, hataları gidermek ve güvenliği sağlamak.</li>
+                    <li><strong>Hukuki yükümlülükler:</strong> Yetkili makamların hukuka uygun taleplerine yanıt verilmesi.</li>
+                </ul>
+                <p>Verileriniz pazarlama, profilleme veya otomatik karar verme amacıyla kullanılmaz.</p>
+            </section>
+
+            <section>
+                <h2>4. Fiş Görselleri ve Yapay Zekâ Aktarımı</h2>
+                <p>Tarama başlattığınızda fiş görseli cihazda küçültülür (en uzun kenar yaklaşık 1600 piksel), JPEG olarak sıkıştırılır ve EXIF/konum bilgileri kaldırılır. Ardından görsel, metin istemi ve Pro durumu bilgisi HTTPS üzerinden Cloudflare üzerinde barındırılan Artokulo proxy'sine gönderilir; proxy isteği Google Gemini API'sine iletir.</p>
+                <p>İstekte hesap kimliği, oturum belirteci veya kullanıcı adı bulunmaz. Artokulo, fiş görsellerini kendi veritabanında saklamaz veya arşivlemez; görsel yalnızca yanıt üretmek için işlenir. Google'ın API koşulları ve saklama uygulamaları sağlayıcıya aittir. Bu nedenle üçüncü kişilere ait gereksiz kişisel veriler veya hassas nitelikli bilgiler içeren fişleri taramamanız önerilir.</p>
+                <p>Resmi enflasyon göstergesi sorgulandığında yalnızca ülke adı/kodu içeren bir metin istemi ve teknik amaçlı küçük bir görsel gönderilir; bu istekte kişisel veri yer almaz. Gelen oran cihazda önbelleğe alınır.</p>
+                <p>Tarama isteği başarısız olursa uygulama, görseli saklamadan düzenleyebileceğiniz boş bir taslak oluşturur.</p>
+            </section>
+
+            <section>
+                <h2>5. Alıcılar, Alt İşleyiciler ve Yurt Dışına Aktarım</h2>
+                <p>Verileriniz yalnızca hizmetin sunulması için gerekli sağlayıcılarla paylaşılır:</p>
+                <ul>
+                    <li><strong>Google:</strong> Gemini API (fiş/enflasyon analizi), Google Play Billing (ödeme ve abonelik) ve Android Otomatik Yedekleme (yedekleme açıksa).</li>
+                    <li><strong>Cloudflare:</strong> Yapay zekâ isteklerini ileten proxy altyapısı.</li>
+                    <li><strong>Proton:</strong> Destek e-postası hizmeti.</li>
+                </ul>
+                <p>Verileriniz satılmaz, reklam ağlarıyla paylaşılmaz ve veri simsarlarına aktarılmaz. Sağlayıcılar küresel altyapı kullandığı için veriler Türkiye ve Avrupa Ekonomik Alanı dışında işlenebilir. Bu aktarımlar, sağlayıcıların standart sözleşme hükümleri ve uygun güvenceleri ile hizmetin ifası için zorunlu olan hâllerde ve/veya taramayı başlatarak verdiğiniz açık rıza temelinde yapılır. Yurt dışına aktarımı istemiyorsanız fiş tarama özelliğini kullanmayabilirsiniz.</p>
+                <p>Hukuka uygun ve bağlayıcı bir talep gelmesi hâlinde, yasal olarak izin verilen ölçüde bilgi paylaşabilir ve (yasal olarak mümkünse) sizi bilgilendiririz.</p>
+            </section>
+
+            <section>
+                <h2>6. Cihazda Saklama ve Android Otomatik Yedekleme</h2>
+                <p>Harcama kayıtları cihazınızın uygulamaya özel korumalı alanında SQLite veritabanında (<code>artokulo_native.db</code>), ayarlar ise DataStore/SharedPreferences içinde saklanır. Uygulama fiş görsellerini galerinize kaydetmez ve sunucuda harcama geçmişi tutmaz.</p>
+                <p>Android'in Otomatik Yedekleme özelliği açıksa işletim sistemi; veritabanını, uygulama dosyalarını ve tercihleri Google hesabınıza bağlı yedekleme alanına yükleyebilir. Güvenlik kilidiyle ilgili tercih dosyaları ve <code>security/</code> klasörü yedekleme dışında bırakılmıştır. Android 12 ve üzerinde cihazdan cihaza aktarım da aynı kapsamı kullanabilir. Yedeğin şifrelenmesi, saklanması ve silinmesi Google'ın ve cihaz ayarlarınızın kontrolündedir; yedeklemeyi cihaz ayarlarından kapatabilirsiniz. Ayrıntılar için <a href="deletion.html?lang=tr">Veri Silme Prosedürü</a> sayfasına bakın.</p>
+            </section>
+
+            <section>
+                <h2>7. Güvenlik Önlemleri</h2>
+                <ul>
+                    <li>Tüm ağ trafiği HTTPS/TLS ile şifrelenir; uygulamada düz metin (cleartext) trafiğe izin verilmez.</li>
+                    <li>Veriler uygulama korumalı alanında tutulur; diğer uygulamalar normal koşullarda bu verilere erişemez. Cihazın işletim sistemi düzeyindeki şifreleme ve ekran kilidi koruması geçerlidir.</li>
+                    <li>Uygulama veritabanı ayrıca uygulama düzeyinde şifrelenmez; güvenlik, Android'in dosya tabanlı şifrelemesi ve cihaz kilidinize dayanır.</li>
+                    <li>İsteğe bağlı uygulama kilidi, Android BiometricPrompt ile biyometrik veya cihaz PIN'i/deseni/parolası üzerinden çalışır. Artokulo'ya özel ayrı bir PIN yoktur ve uygulama tarafında özel bir hatalı deneme sayacı tutulmaz.</li>
+                    <li>Uygulama kilidi açıkken <code>FLAG_SECURE</code> etkinleştirilir; ekran görüntüsü ve ekran kaydı engellenir, uygulama son kullanılanlar görünümünde gizlenir.</li>
+                    <li>Uygulamada reklam, analitik veya çökme raporlama SDK'sı bulunmaz.</li>
+                </ul>
+                <p>Hiçbir yöntem mutlak güvenlik sağlamaz. Cihazınızı güçlü bir ekran kilidiyle korumanız ve uygulamayı güncel tutmanız önerilir.</p>
+            </section>
+
+            <section>
+                <h2>8. Abonelik ve Ödeme</h2>
+                <p>Artokulo Pro abonelikleri Google Play Billing üzerinden satılır. Ödeme yöntemi, kart bilgileri ve faturalandırma Google tarafından işlenir; Artokulo yalnızca aboneliğin aktif olup olmadığı bilgisini alır ve bunu cihazda saklar. Aboneliği Google Play &gt; Ödemeler ve abonelikler &gt; Abonelikler menüsünden yönetebilirsiniz. Uygulamayı kaldırmak veya verileri sıfırlamak aboneliği iptal etmez.</p>
+            </section>
+
+            <section>
+                <h2>9. Saklama Süreleri</h2>
+                <ul>
+                    <li><strong>Cihazdaki veriler:</strong> Siz silene, uygulama verilerini temizleyene veya uygulamayı kaldırana kadar.</li>
+                    <li><strong>Otomatik yedek:</strong> Google hesabınızdaki yedekleme ayarlarına ve Google'ın saklama sürelerine göre.</li>
+                    <li><strong>Yapay zekâ istekleri:</strong> Artokulo tarafından saklanmaz; sağlayıcı tarafındaki süreler Google'ın API koşullarına tabidir.</li>
+                    <li><strong>E-posta yazışmaları:</strong> Talebiniz yanıtlanana kadar ve ardından makul bir süre boyunca; sonrasında silinir.</li>
+                    <li><strong>Sunucu tarafı hesap/harcama geçmişi:</strong> Tutulmaz.</li>
                 </ul>
             </section>
 
             <section>
-                <h2>2. Kamera ve Fotoğraf İzinleri</h2>
-                <p>Uygulama, yalnızca sizin onayınızla ve fiş tarama butonuna bastığınızda kamera (<code>android.permission.CAMERA</code>) ve fotoğraf seçicisine erişir. Bu izinler arka planda fotoğraf çekmek veya galerinizdeki diğer fotoğrafları taramak için asla kullanılmaz.</p>
+                <h2>10. Haklarınız ve Şikâyet</h2>
+                <p>KVKK ve GDPR kapsamında; verilerinize erişme, düzeltme, silme, işlemeyi kısıtlama, işlemeye itiraz etme, veri taşınabilirliği (CSV dışa aktarma) ve verdiğiniz rızayı geri çekme haklarına sahipsiniz.</p>
+                <p>Verileriniz büyük ölçüde cihazınızda olduğu için bu hakların çoğunu uygulama içinden kullanabilirsiniz: kayıtları düzenleyebilir, tek tek silebilir veya <em>Profil &gt; Tüm Verileri Sıfırla</em> ile silebilirsiniz. Diğer talepleriniz için <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a> adresine yazabilirsiniz. Talepleri en geç 30 gün içinde yanıtlarız.</p>
+                <p>KVKK kapsamında Kişisel Verileri Koruma Kurulu'na, GDPR kapsamında ise yerleşik olduğunuz ülkenin denetim otoritesine şikâyette bulunabilirsiniz.</p>
             </section>
 
             <section>
-                <h2>3. Çok Modlu Yapay Zekâ (Multimodal Vision AI) ve Aktarım Güvenliği</h2>
-                <p>Fiş analizleri, şifreli HTTPS (TLS 1.3) bağlantısı üzerinden çok modlu yapay zekâ görme modelleri aracılığıyla gerçekleştirilir. Fiş görseli yalnızca yapılandırılmış JSON harcama verisi üretmek amacıyla anlık işlenir; sunucularda kalıcı olarak arşivlenmez ve yapay zekâ modellerinin genel eğitimi için kullanılmaz.</p>
+                <h2>11. Çocuklar</h2>
+                <p>Artokulo 18 yaşını doldurmuş kullanıcılara yöneliktir ve çocuklara yönelik değildir. Bulunduğunuz ülkede reşit değilseniz uygulamayı yalnızca yasal velinizin onayıyla kullanabilirsiniz.</p>
             </section>
 
             <section>
-                <h2>4. Cihaz İçi Veri Saklama ve Güvenlik</h2>
-                <p>Tüm harcama geçmişiniz cihazınızın izole uygulama koruma alanında (Android Application Sandbox &amp; DataStore / iOS App Sandbox) yerel olarak saklanır. Hassas anahtarlar ve biyometrik kilit doğrulaması donanım destekli <strong>Android Keystore</strong> ve <strong>Apple iOS Keychain</strong> altyapısıyla korunur.</p>
+                <h2>12. Değişiklikler</h2>
+                <p>Bu politikayı güncelleyebiliriz. Önemli değişikliklerde sayfadaki tarihi güncelleriz. Güncel sürüm her zaman bu sayfada yayımlanır; değişikliklerden önce haberdar olmak için sayfayı düzenli olarak kontrol edebilirsiniz.</p>
             </section>
 
             <section>
-                <h2>5. Veri Silme ve Kullanıcı Hakları</h2>
-                <p>Dilediğiniz zaman uygulama içindeki <em>Profil &gt; Tüm Verileri Sıfırla</em> seçeneğini kullanarak tüm harcama geçmişinizi ve yerel kayıtlarınızı anında ve kalıcı olarak silebilirsiniz. Uygulama cihazdan kaldırıldığında tüm yerel veritabanı otomatik olarak imha edilir. Harici veri silme talepleri için <a href="deletion.html?lang=tr">Veri Silme Prosedürü</a> sayfamızı ziyaret edebilirsiniz.</p>
-            </section>
-
-            <section>
-                <h2>6. İletişim</h2>
-                <p>Gizlilik politikamız veya KVKK / GDPR kapsamındaki haklarınız ile ilgili her türlü soru için:</p>
-                <p><strong>E-posta:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
+                <h2>13. İletişim</h2>
+                <p>Gizlilikle ilgili soru ve talepleriniz için:</p>
+                <p><strong>E-posta:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></p>
             </section>
         </div>
 
         <!-- ================= ENGLISH CONTENT ================= -->
         <div class="lang-content" id="content-en">
             <header>
-                <span class="badge">Google Play Data Safety &amp; GDPR Compliant</span>
+                <span class="badge">GDPR &amp; KVKK Notice</span>
                 <h1>Privacy Policy</h1>
-                <p class="date">Last Updated: November 15, 2026 • Version 1.1.0</p>
+                <p class="date">Last Updated: November 17, 2026 • Version 1.2.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Privacy Commitment:</strong> Artokulo is built with a privacy-first, local-storage architecture. Your receipt and expense records are stored locally on your device. We never sell or share your personal financial data with third-party advertisers, and the app contains zero advertising SDKs.
+                <strong>Summary:</strong> Artokulo works without an account. Your expense records and app settings are stored on your device; we do not keep an account or expense history on a central server. A receipt image is sent to an AI service only when you start a scan, to extract structured expense data. There are no ads, and your data is not sold.
             </div>
 
             <section>
-                <h2>1. Information Processed and Purpose</h2>
-                <p>Artokulo processes only the minimum data required to deliver expense tracking and inflation intelligence:</p>
+                <h2>1. Data Controller and Contact</h2>
+                <p>The data controller for the personal data described in this policy is:</p>
                 <ul>
-                    <li><strong>Receipt Images (Optional):</strong> Images captured via camera or selected from your photo picker are processed solely to extract merchant, date, and line-item details.</li>
-                    <li><strong>Expense Records:</strong> Store names, dates, amounts, categories, and itemized lines are stored locally on your device.</li>
-                    <li><strong>Subscription Status:</strong> Artokulo Pro entitlements are verified via Google Play Billing or Apple In-App Purchase; Artokulo never accesses or stores your credit card details.</li>
+                    <li><strong>Controller:</strong> Enes Sırkıcıoğlu (individual developer)</li>
+                    <li><strong>Country:</strong> Türkiye</li>
+                    <li><strong>Email:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></li>
+                    <li><strong>Postal address:</strong> Available on request by email.</li>
+                </ul>
+                <p>App: <strong>Artokulo</strong> (<code>com.artokulo.app</code>), published for Android only.</p>
+            </section>
+
+            <section>
+                <h2>2. Data We Process</h2>
+                <p>Artokulo processes only the data needed to operate the app:</p>
+                <ul>
+                    <li><strong>Receipt image (optional):</strong> An image you capture with the camera or select through the system photo picker is processed to extract merchant, date, amount, tax, discount and line items. The app does not access other photos in your gallery.</li>
+                    <li><strong>Expense records:</strong> Merchant name, date/time, amount, tax, discount, currency, category, subcategory, payment method, note and line items (product name, raw receipt text, quantity, unit and unit price).</li>
+                    <li><strong>App settings:</strong> Country, currency, language, monthly budget cap, budget warning preference, inflation source, app-lock state, onboarding status, Pro status and an optional proxy address.</li>
+                    <li><strong>Subscription status:</strong> Your Pro entitlement is stored on the device. Payment and card details are processed by Google Play; Artokulo never sees or stores your card details.</li>
+                    <li><strong>Diagnostic data:</strong> Screen/button events and AI response times are held only in memory in a temporary buffer of at most 150 events. They are not sent to a server, not written to disk, and disappear when the app closes.</li>
+                </ul>
+                <p>Artokulo does not collect your name, email address, phone number, contacts, location, advertising ID or health data. The app has no user-account feature.</p>
+            </section>
+
+            <section>
+                <h2>3. Purposes and Legal Bases</h2>
+                <ul>
+                    <li><strong>Providing the service (performance of a contract):</strong> Receipt scanning, expense recording, budget tracking, price/size analysis, personal inflation calculation, CSV export and app lock.</li>
+                    <li><strong>AI processing at your request:</strong> Converting a receipt image into structured data. You start the scan; you may use the app manually without ever scanning.</li>
+                    <li><strong>Subscription management:</strong> Verifying Pro entitlement through Google Play and restoring purchases.</li>
+                    <li><strong>Security and abuse prevention (legitimate interests):</strong> Preventing overload, fixing errors and maintaining security.</li>
+                    <li><strong>Legal obligations:</strong> Responding to lawful requests from competent authorities.</li>
+                </ul>
+                <p>Your data is not used for marketing, profiling or automated decision-making.</p>
+            </section>
+
+            <section>
+                <h2>4. Receipt Images and AI Transfer</h2>
+                <p>When you start a scan, the receipt image is resized on the device (longest edge about 1600 px), compressed as JPEG and stripped of EXIF/location data. The image, a text prompt and your Pro status are then sent over HTTPS to the Artokulo proxy hosted on Cloudflare, which forwards the request to the Google Gemini API.</p>
+                <p>The request contains no account identifier, session token or username. Artokulo does not store or archive receipt images in its own database; the image is processed only to produce a response. Google's API terms and retention practices are controlled by Google. For this reason, do not scan receipts that contain unnecessary third-party personal data or sensitive information.</p>
+                <p>When an official inflation indicator is requested, only a text prompt containing the country name/code and a small technical image are sent; no personal data is included. The returned rate is cached on the device.</p>
+                <p>If a scan request fails, the app creates an empty draft you can edit, without retaining the image.</p>
+            </section>
+
+            <section>
+                <h2>5. Recipients, Subprocessors and International Transfers</h2>
+                <p>Your data is shared only with providers needed to deliver the service:</p>
+                <ul>
+                    <li><strong>Google:</strong> Gemini API (receipt/inflation analysis), Google Play Billing (payment and subscriptions) and Android Auto Backup (if backup is enabled).</li>
+                    <li><strong>Cloudflare:</strong> Proxy infrastructure that relays AI requests.</li>
+                    <li><strong>Proton:</strong> Support email service.</li>
+                </ul>
+                <p>Your data is not sold, shared with ad networks or transferred to data brokers. Because providers use global infrastructure, data may be processed outside Türkiye and the European Economic Area. Such transfers rely on the providers' standard contractual clauses and appropriate safeguards, and/or on your explicit consent given by starting a scan where the transfer is necessary to provide the service. If you do not want an international transfer, you can avoid using the receipt-scanning feature.</p>
+                <p>If we receive a lawful and binding request, we may disclose information to the extent permitted by law and will notify you where legally possible.</p>
+            </section>
+
+            <section>
+                <h2>6. On-Device Storage and Android Auto Backup</h2>
+                <p>Expense records are stored in a SQLite database (<code>artokulo_native.db</code>) inside the app's private sandbox, and settings are stored in DataStore/SharedPreferences. The app does not save receipt images to your gallery and does not keep an expense history on a server.</p>
+                <p>If Android Auto Backup is enabled, the operating system may upload the database, app files and preferences to the backup space linked to your Google account. Security-lock-related preference files and the <code>security/</code> folder are excluded from backup. On Android 12 and later, device-to-device transfer may use the same scope. Backup encryption, storage and deletion are controlled by Google and your device settings; you can disable backup in your device settings. See the <a href="deletion.html?lang=en">Data Deletion Procedure</a> for details.</p>
+            </section>
+
+            <section>
+                <h2>7. Security Measures</h2>
+                <ul>
+                    <li>All network traffic is encrypted with HTTPS/TLS; cleartext traffic is not permitted in the app.</li>
+                    <li>Data is kept in the app sandbox; other apps cannot normally access it. Operating-system-level encryption and your device lock apply.</li>
+                    <li>The app database is not separately encrypted at the app level; security relies on Android file-based encryption and your device lock.</li>
+                    <li>The optional app lock uses Android BiometricPrompt with biometrics or your device PIN/pattern/password. There is no separate Artokulo PIN and no custom failed-attempt counter in the app.</li>
+                    <li>When app lock is enabled, <code>FLAG_SECURE</code> is applied; screenshots and screen recording are blocked and the app is hidden in the recents view.</li>
+                    <li>The app contains no advertising, analytics or crash-reporting SDK.</li>
+                </ul>
+                <p>No method is absolutely secure. We recommend protecting your device with a strong screen lock and keeping the app up to date.</p>
+            </section>
+
+            <section>
+                <h2>8. Subscription and Payment</h2>
+                <p>Artokulo Pro subscriptions are sold through Google Play Billing. Payment methods, card details and invoicing are handled by Google; Artokulo only receives whether the subscription is active and stores that status on the device. You can manage your subscription via Google Play &gt; Payments &amp; subscriptions &gt; Subscriptions. Uninstalling the app or resetting data does not cancel the subscription.</p>
+            </section>
+
+            <section>
+                <h2>9. Retention Periods</h2>
+                <ul>
+                    <li><strong>On-device data:</strong> Until you delete it, clear the app's data or uninstall the app.</li>
+                    <li><strong>Auto Backup:</strong> According to your Google account backup settings and Google's retention periods.</li>
+                    <li><strong>AI requests:</strong> Not stored by Artokulo; provider-side periods are subject to Google's API terms.</li>
+                    <li><strong>Email correspondence:</strong> Until your request is resolved and for a reasonable period afterwards, then deleted.</li>
+                    <li><strong>Server-side account/expense history:</strong> None.</li>
                 </ul>
             </section>
 
             <section>
-                <h2>2. Camera and Photo Access</h2>
-                <p>Camera (<code>android.permission.CAMERA</code>) and photo picker access are requested solely when you initiate receipt scanning. The app never captures background photos or accesses unauthorized files.</p>
+                <h2>10. Your Rights and Complaints</h2>
+                <p>Under the GDPR and KVKK, you have the right to access, rectify, erase, restrict processing, object to processing, data portability (CSV export) and withdraw consent.</p>
+                <p>Because your data is largely on your device, you can exercise most rights in the app: edit records, delete them individually, or use <em>Profile &gt; Reset All Data</em>. For other requests, email <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a>. We respond within 30 days at the latest.</p>
+                <p>You may lodge a complaint with the Turkish Personal Data Protection Authority (KVKK) or, under the GDPR, with the supervisory authority of your country of residence.</p>
             </section>
 
             <section>
-                <h2>3. Multimodal Vision AI &amp; Encryption in Transit</h2>
-                <p>Receipt parsing is powered by multimodal vision AI models over encrypted HTTPS (TLS 1.3). Images are processed ephemerally to return structured JSON expense data; they are not archived on central servers and are never used to train public AI models.</p>
+                <h2>11. Children</h2>
+                <p>Artokulo is intended for users aged 18 or older and is not directed to children. If you are not of legal age in your country, you may use the app only with the consent of your legal guardian.</p>
             </section>
 
             <section>
-                <h2>4. On-Device Data Storage &amp; Security</h2>
-                <p>Your financial ledger is housed entirely within your device's isolated application sandbox (Android Application Sandbox &amp; DataStore on Android; iOS Application Sandbox on iOS). Biometric authentication and cryptographic keys are protected using hardware-backed <strong>Android Keystore</strong> and <strong>Apple Keychain</strong>.</p>
+                <h2>12. Changes</h2>
+                <p>We may update this policy. For material changes, we will update the date on this page. The current version is always published here; you can check this page periodically to stay informed.</p>
             </section>
 
             <section>
-                <h2>5. Data Deletion and Your Rights</h2>
-                <p>You can permanently delete your entire expense ledger at any time inside the app via <em>Profile &gt; Reset All Data</em>. Uninstalling the application also permanently removes all locally stored data. For external deletion instructions, visit our <a href="deletion.html?lang=en">Data Deletion Request</a> page.</p>
-            </section>
-
-            <section>
-                <h2>6. Contact Us</h2>
-                <p>For questions or requests regarding your privacy rights:</p>
-                <p><strong>Email:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
+                <h2>13. Contact</h2>
+                <p>For privacy questions or requests:</p>
+                <p><strong>Email:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></p>
             </section>
         </div>
 
         <!-- ================= GERMAN CONTENT ================= -->
         <div class="lang-content" id="content-de">
             <header>
-                <span class="badge">Google Play Datensicherheit &amp; DSGVO-konform</span>
+                <span class="badge">DSGVO- &amp; KVKK-Hinweis</span>
                 <h1>Datenschutzerklärung</h1>
-                <p class="date">Zuletzt aktualisiert: 15. November 2026 • Version 1.1.0</p>
+                <p class="date">Zuletzt aktualisiert: 17. November 2026 • Version 1.2.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Datenschutzversprechen:</strong> Artokulo basiert auf einer datenschutzfreundlichen lokalen Architektur. Ihre Beleg- und Ausgabendaten werden lokal auf Ihrem Gerät gespeichert. Wir verkaufen keine persönlichen Finanzdaten an Dritte und verwenden keine Werbe-SDKs.
+                <strong>Zusammenfassung:</strong> Artokulo funktioniert ohne Konto. Ihre Ausgabendaten und App-Einstellungen werden auf Ihrem Gerät gespeichert; auf einem zentralen Server werden kein Konto und kein Ausgabenverlauf geführt. Ein Belegbild wird nur dann an einen KI-Dienst gesendet, wenn Sie einen Scan starten, um strukturierte Ausgabendaten zu extrahieren. Es gibt keine Werbung und Ihre Daten werden nicht verkauft.
             </div>
 
             <section>
-                <h2>1. Verarbeitete Daten und Verwendungszweck</h2>
+                <h2>1. Verantwortlicher und Kontakt</h2>
+                <p>Verantwortlicher für die in dieser Erklärung beschriebenen personenbezogenen Daten ist:</p>
                 <ul>
-                    <li><strong>Belegfotos (Optional):</strong> Mit der Kamera aufgenommene oder aus der Galerie ausgewählte Belege werden ausschließlich zur Erkennung von Händler, Datum und Einzelposten verarbeitet.</li>
-                    <li><strong>Ausgabeneinträge:</strong> Händlernamen, Beträge, Kategorien und Artikel werden lokal auf Ihrem Gerät gespeichert.</li>
-                    <li><strong>Abonnementstatus:</strong> Artokulo Pro-Berechtigungen werden über Google Play Billing bzw. Apple In-App-Käufe geprüft; Zahlungsdaten werden niemals von Artokulo gespeichert.</li>
+                    <li><strong>Verantwortlicher:</strong> Enes Sırkıcıoğlu (Einzelentwickler)</li>
+                    <li><strong>Land:</strong> Türkiye</li>
+                    <li><strong>E-Mail:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></li>
+                    <li><strong>Postanschrift:</strong> Auf Anfrage per E-Mail erhältlich.</li>
+                </ul>
+                <p>App: <strong>Artokulo</strong> (<code>com.artokulo.app</code>), ausschließlich für Android veröffentlicht.</p>
+            </section>
+
+            <section>
+                <h2>2. Verarbeitete Daten</h2>
+                <p>Artokulo verarbeitet nur die für den Betrieb der App erforderlichen Daten:</p>
+                <ul>
+                    <li><strong>Belegbild (optional):</strong> Ein mit der Kamera aufgenommenes oder über die Systemfotoauswahl gewähltes Bild wird verarbeitet, um Händler, Datum, Betrag, Steuer, Rabatt und Positionen zu extrahieren. Die App greift nicht auf andere Fotos Ihrer Galerie zu.</li>
+                    <li><strong>Ausgabeneinträge:</strong> Händlername, Datum/Uhrzeit, Betrag, Steuer, Rabatt, Währung, Kategorie, Unterkategorie, Zahlungsmethode, Notiz und Positionen (Produktname, Rohtext des Belegs, Menge, Einheit und Einzelpreis).</li>
+                    <li><strong>App-Einstellungen:</strong> Land, Währung, Sprache, monatliches Budgetlimit, Budgetwarnung, Inflationsquelle, App-Sperre, Onboarding-Status, Pro-Status und eine optionale Proxy-Adresse.</li>
+                    <li><strong>Abonnementstatus:</strong> Ihr Pro-Anspruch wird auf dem Gerät gespeichert. Zahlungs- und Kartendaten werden von Google Play verarbeitet; Artokulo sieht und speichert Ihre Kartendaten nicht.</li>
+                    <li><strong>Diagnosedaten:</strong> Bildschirm-/Button-Ereignisse und KI-Antwortzeiten werden nur im Arbeitsspeicher in einem temporären Puffer von höchstens 150 Ereignissen gehalten. Sie werden nicht an einen Server gesendet, nicht auf die Festplatte geschrieben und verschwinden beim Schließen der App.</li>
+                </ul>
+                <p>Artokulo erhebt nicht Ihren Namen, Ihre E-Mail-Adresse, Telefonnummer, Kontakte, Ihren Standort, Ihre Werbe-ID oder Gesundheitsdaten. Die App bietet keine Benutzerkonten.</p>
+            </section>
+
+            <section>
+                <h2>3. Zwecke und Rechtsgrundlagen</h2>
+                <ul>
+                    <li><strong>Bereitstellung des Dienstes (Vertragserfüllung):</strong> Belegscan, Ausgabenerfassung, Budgetverfolgung, Preis-/Mengenanalyse, persönliche Inflationsberechnung, CSV-Export und App-Sperre.</li>
+                    <li><strong>KI-Verarbeitung auf Ihre Anfrage:</strong> Umwandlung eines Belegbildes in strukturierte Daten. Sie starten den Scan; Sie können die App auch ohne Scans manuell nutzen.</li>
+                    <li><strong>Abonnementverwaltung:</strong> Prüfung des Pro-Anspruchs über Google Play und Wiederherstellung von Käufen.</li>
+                    <li><strong>Sicherheit und Missbrauchsprävention (berechtigte Interessen):</strong> Verhinderung von Überlastung, Fehlerbehebung und Aufrechterhaltung der Sicherheit.</li>
+                    <li><strong>Rechtliche Pflichten:</strong> Beantwortung rechtmäßiger Anfragen zuständiger Behörden.</li>
+                </ul>
+                <p>Ihre Daten werden nicht für Marketing, Profiling oder automatisierte Entscheidungen verwendet.</p>
+            </section>
+
+            <section>
+                <h2>4. Belegbilder und KI-Übermittlung</h2>
+                <p>Wenn Sie einen Scan starten, wird das Belegbild auf dem Gerät verkleinert (längste Kante ca. 1600 px), als JPEG komprimiert und von EXIF-/Standortdaten befreit. Anschließend werden das Bild, ein Text-Prompt und Ihr Pro-Status über HTTPS an den auf Cloudflare gehosteten Artokulo-Proxy gesendet, der die Anfrage an die Google Gemini API weiterleitet.</p>
+                <p>Die Anfrage enthält keine Konto-ID, kein Sitzungstoken und keinen Benutzernamen. Artokulo speichert oder archiviert Belegbilder nicht in einer eigenen Datenbank; das Bild wird nur zur Erstellung einer Antwort verarbeitet. Die API-Bedingungen und Aufbewahrungspraktiken von Google unterliegen Google. Scannen Sie daher keine Belege mit unnötigen personenbezogenen Daten Dritter oder sensiblen Informationen.</p>
+                <p>Bei der Abfrage eines offiziellen Inflationsindikators werden nur ein Text-Prompt mit Ländername/-code und ein kleines technisches Bild gesendet; personenbezogene Daten sind nicht enthalten. Die zurückgegebene Rate wird auf dem Gerät zwischengespeichert.</p>
+                <p>Schlägt eine Scan-Anfrage fehl, erstellt die App einen leeren, bearbeitbaren Entwurf, ohne das Bild zu speichern.</p>
+            </section>
+
+            <section>
+                <h2>5. Empfänger, Auftragsverarbeiter und Drittlandtransfers</h2>
+                <p>Ihre Daten werden nur mit Anbietern geteilt, die für die Bereitstellung des Dienstes erforderlich sind:</p>
+                <ul>
+                    <li><strong>Google:</strong> Gemini API (Beleg-/Inflationsanalyse), Google Play Billing (Zahlung und Abonnements) und Android Auto-Backup (falls Backup aktiviert ist).</li>
+                    <li><strong>Cloudflare:</strong> Proxy-Infrastruktur zur Weiterleitung der KI-Anfragen.</li>
+                    <li><strong>Proton:</strong> E-Mail-Dienst für den Support.</li>
+                </ul>
+                <p>Ihre Daten werden nicht verkauft, nicht an Werbenetzwerke weitergegeben und nicht an Datenhändler übertragen. Da die Anbieter globale Infrastruktur nutzen, können Daten außerhalb der Türkei und des Europäischen Wirtschaftsraums verarbeitet werden. Solche Transfers stützen sich auf die Standardvertragsklauseln und geeigneten Garantien der Anbieter und/oder auf Ihre ausdrückliche Einwilligung, die Sie durch den Start eines Scans erteilen, soweit der Transfer für die Diensterbringung erforderlich ist. Wenn Sie keinen Drittlandtransfer wünschen, können Sie die Belegscan-Funktion nicht nutzen.</p>
+                <p>Bei einer rechtmäßigen und verbindlichen Anfrage können wir Informationen im gesetzlich zulässigen Umfang offenlegen und Sie – soweit rechtlich möglich – informieren.</p>
+            </section>
+
+            <section>
+                <h2>6. Speicherung auf dem Gerät und Android Auto-Backup</h2>
+                <p>Ausgabendaten werden in einer SQLite-Datenbank (<code>artokulo_native.db</code>) im privaten Sandbox-Bereich der App gespeichert, Einstellungen in DataStore/SharedPreferences. Die App speichert keine Belegbilder in Ihrer Galerie und führt keinen Ausgabenverlauf auf einem Server.</p>
+                <p>Wenn Android Auto-Backup aktiviert ist, kann das Betriebssystem die Datenbank, App-Dateien und Einstellungen in den mit Ihrem Google-Konto verknüpften Backup-Speicher hochladen. Einstellungsdateien der Sicherheitssperre und der Ordner <code>security/</code> sind vom Backup ausgeschlossen. Ab Android 12 kann die Gerät-zu-Gerät-Übertragung denselben Umfang nutzen. Verschlüsselung, Speicherung und Löschung des Backups unterliegen Google und Ihren Geräteeinstellungen; Sie können das Backup in den Geräteeinstellungen deaktivieren. Weitere Informationen finden Sie unter <a href="deletion.html?lang=de">Datenlöschung</a>.</p>
+            </section>
+
+            <section>
+                <h2>7. Sicherheitsmaßnahmen</h2>
+                <ul>
+                    <li>Der gesamte Netzwerkverkehr ist mit HTTPS/TLS verschlüsselt; unverschlüsselter Klartextverkehr ist in der App nicht erlaubt.</li>
+                    <li>Daten liegen in der App-Sandbox; andere Apps können normalerweise nicht darauf zugreifen. Die Verschlüsselung und Gerätesperre des Betriebssystems gelten.</li>
+                    <li>Die App-Datenbank wird nicht zusätzlich auf App-Ebene verschlüsselt; die Sicherheit beruht auf der dateibasierten Verschlüsselung von Android und Ihrer Gerätesperre.</li>
+                    <li>Die optionale App-Sperre nutzt Android BiometricPrompt mit Biometrie oder Ihrer Geräte-PIN/Ihrem Muster/Passwort. Es gibt keine separate Artokulo-PIN und keinen eigenen Zähler für Fehlversuche in der App.</li>
+                    <li>Bei aktivierter App-Sperre wird <code>FLAG_SECURE</code> gesetzt; Screenshots und Bildschirmaufnahmen werden blockiert und die App in der Übersicht der zuletzt verwendeten Apps ausgeblendet.</li>
+                    <li>Die App enthält keine Werbe-, Analyse- oder Absturzberichts-SDKs.</li>
+                </ul>
+                <p>Keine Methode ist absolut sicher. Schützen Sie Ihr Gerät mit einer starken Bildschirmsperre und halten Sie die App aktuell.</p>
+            </section>
+
+            <section>
+                <h2>8. Abonnement und Zahlung</h2>
+                <p>Artokulo Pro-Abonnements werden über Google Play Billing verkauft. Zahlungsmethoden, Kartendaten und Rechnungsstellung werden von Google verarbeitet; Artokulo erhält nur die Information, ob das Abonnement aktiv ist, und speichert diesen Status auf dem Gerät. Sie können Ihr Abonnement unter Google Play &gt; Zahlungen &amp; Abos &gt; Abos verwalten. Das Deinstallieren der App oder das Zurücksetzen von Daten kündigt das Abonnement nicht.</p>
+            </section>
+
+            <section>
+                <h2>9. Speicherdauer</h2>
+                <ul>
+                    <li><strong>Daten auf dem Gerät:</strong> Bis Sie sie löschen, die App-Daten bereinigen oder die App deinstallieren.</li>
+                    <li><strong>Auto-Backup:</strong> Gemäß Ihren Google-Konto-Backup-Einstellungen und den Aufbewahrungsfristen von Google.</li>
+                    <li><strong>KI-Anfragen:</strong> Werden von Artokulo nicht gespeichert; Fristen beim Anbieter unterliegen den Google-API-Bedingungen.</li>
+                    <li><strong>E-Mail-Korrespondenz:</strong> Bis zur Bearbeitung Ihrer Anfrage und für einen angemessenen Zeitraum danach; anschließend wird sie gelöscht.</li>
+                    <li><strong>Serverseitiges Konto/Ausgabenverlauf:</strong> Keine.</li>
                 </ul>
             </section>
 
             <section>
-                <h2>2. Kamera- und Fotozugriff</h2>
-                <p>Die Kameraberechtigung (<code>android.permission.CAMERA</code>) wird ausschließlich beim aktiven Scannen eines Kassenbons angefordert. Es erfolgt keine Hintergrundaufnahme.</p>
+                <h2>10. Ihre Rechte und Beschwerden</h2>
+                <p>Nach DSGVO und KVKK haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch, Datenübertragbarkeit (CSV-Export) und Widerruf der Einwilligung.</p>
+                <p>Da Ihre Daten überwiegend auf Ihrem Gerät liegen, können Sie die meisten Rechte in der App ausüben: Einträge bearbeiten, einzeln löschen oder <em>Profil &gt; Alle Daten zurücksetzen</em> verwenden. Für andere Anfragen schreiben Sie an <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a>. Wir antworten spätestens innerhalb von 30 Tagen.</p>
+                <p>Sie können sich bei der türkischen Datenschutzbehörde (KVKK) oder nach der DSGVO bei der Aufsichtsbehörde Ihres Wohnsitzlandes beschweren.</p>
             </section>
 
             <section>
-                <h2>3. KI-Beleganalyse &amp; Verschlüsselung</h2>
-                <p>Die Beleganalyse erfolgt über eine mittels TLS 1.3 (HTTPS) verschlüsselte Verbindung durch multimodale KI-Modelle. Bilder werden nur flüchtig zur Erstellung strukturierter JSON-Daten verarbeitet und nicht zum Training öffentlicher KI-Modelle gespeichert.</p>
+                <h2>11. Kinder</h2>
+                <p>Artokulo richtet sich an Nutzer ab 18 Jahren und nicht an Kinder. Wenn Sie in Ihrem Land nicht volljährig sind, dürfen Sie die App nur mit Zustimmung Ihres gesetzlichen Vormunds nutzen.</p>
             </section>
 
             <section>
-                <h2>4. Lokale Datenspeicherung &amp; Sicherheit</h2>
-                <p>Ihre Finanzdaten verbleiben lokal in der geschützten Anwendungsumgebung Ihres Geräts (Android Application Sandbox / iOS Sandbox) und werden durch den <strong>Android Keystore</strong> bzw. die <strong>Apple Keychain</strong> sowie biometrische Sperren geschützt.</p>
+                <h2>12. Änderungen</h2>
+                <p>Wir können diese Erklärung aktualisieren. Bei wesentlichen Änderungen aktualisieren wir das Datum auf dieser Seite. Die aktuelle Fassung ist stets hier veröffentlicht; Sie können diese Seite regelmäßig prüfen, um über Änderungen informiert zu bleiben.</p>
             </section>
 
             <section>
-                <h2>5. Datenlöschung und Nutzerrechte</h2>
-                <p>Sie können sämtliche Daten jederzeit direkt in der App unter <em>Profil &gt; Alle Daten zurücksetzen</em> unwiderruflich löschen. Weitere Informationen finden Sie auf unserer Seite zur <a href="deletion.html?lang=de">Datenlöschung</a>.</p>
-            </section>
-
-            <section>
-                <h2>6. Kontakt</h2>
-                <p>Bei Fragen zum Datenschutz erreichen Sie uns unter:</p>
-                <p><strong>E-Mail:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
+                <h2>13. Kontakt</h2>
+                <p>Bei Datenschutzfragen oder -anfragen:</p>
+                <p><strong>E-Mail:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></p>
             </section>
         </div>
 
         <!-- ================= INDONESIAN CONTENT ================= -->
         <div class="lang-content" id="content-id">
             <header>
-                <span class="badge">Kepatuhan Keamanan Data Google Play</span>
+                <span class="badge">Pemberitahuan GDPR &amp; KVKK</span>
                 <h1>Kebijakan Privasi</h1>
-                <p class="date">Terakhir Diperbarui: 15 November 2026 • Versi 1.1.0</p>
+                <p class="date">Terakhir Diperbarui: 17 November 2026 • Versi 1.2.0</p>
             </header>
 
             <div class="summary-card">
-                <strong>Komitmen Privasi:</strong> Artokulo dirancang dengan prinsip privasi utama. Data struk dan pengeluaran Anda disimpan secara lokal di perangkat Anda. Kami tidak pernah menjual data pribadi atau keuangan Anda kepada pihak ketiga atau pengiklan.
+                <strong>Ringkasan:</strong> Artokulo berjalan tanpa akun. Catatan pengeluaran dan pengaturan aplikasi disimpan di perangkat Anda; kami tidak menyimpan akun atau riwayat pengeluaran di server pusat. Gambar struk hanya dikirim ke layanan AI saat Anda memulai pemindaian, untuk mengekstrak data pengeluaran terstruktur. Tidak ada iklan dan data Anda tidak dijual.
             </div>
 
             <section>
-                <h2>1. Data yang Diproses dan Tujuannya</h2>
+                <h2>1. Pengendali Data dan Kontak</h2>
+                <p>Pengendali data untuk data pribadi yang dijelaskan dalam kebijakan ini adalah:</p>
                 <ul>
-                    <li><strong>Foto Struk Belanja (Opsional):</strong> Foto yang diambil melalui kamera atau galeri diproses semata-mata untuk mengekstrak nama toko, tanggal, dan rincian barang.</li>
-                    <li><strong>Catatan Pengeluaran:</strong> Nominal, mata uang, kategori, dan daftar barang disimpan di penyimpanan lokal perangkat Anda.</li>
-                    <li><strong>Status Langganan:</strong> Status Pro diverifikasi melalui Google Play Billing atau Apple In-App Purchase tanpa menyimpan informasi kartu kredit Anda.</li>
+                    <li><strong>Pengendali:</strong> Enes Sırkıcıoğlu (pengembang individu)</li>
+                    <li><strong>Negara:</strong> Türkiye</li>
+                    <li><strong>Email:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></li>
+                    <li><strong>Alamat pos:</strong> Tersedia atas permintaan melalui email.</li>
+                </ul>
+                <p>Aplikasi: <strong>Artokulo</strong> (<code>com.artokulo.app</code>), hanya diterbitkan untuk Android.</p>
+            </section>
+
+            <section>
+                <h2>2. Data yang Kami Proses</h2>
+                <p>Artokulo hanya memproses data yang diperlukan untuk menjalankan aplikasi:</p>
+                <ul>
+                    <li><strong>Gambar struk (opsional):</strong> Gambar yang Anda ambil dengan kamera atau pilih melalui pemilih foto sistem diproses untuk mengekstrak merchant, tanggal, jumlah, pajak, diskon, dan item. Aplikasi tidak mengakses foto lain di galeri Anda.</li>
+                    <li><strong>Catatan pengeluaran:</strong> Nama merchant, tanggal/waktu, jumlah, pajak, diskon, mata uang, kategori, subkategori, metode pembayaran, catatan, dan item (nama produk, teks asli struk, jumlah, satuan, dan harga satuan).</li>
+                    <li><strong>Pengaturan aplikasi:</strong> Negara, mata uang, bahasa, batas anggaran bulanan, peringatan anggaran, sumber inflasi, status kunci aplikasi, status onboarding, status Pro, dan alamat proxy opsional.</li>
+                    <li><strong>Status langganan:</strong> Hak Pro Anda disimpan di perangkat. Data pembayaran dan kartu diproses oleh Google Play; Artokulo tidak pernah melihat atau menyimpan data kartu Anda.</li>
+                    <li><strong>Data diagnostik:</strong> Peristiwa layar/tombol dan waktu respons AI hanya disimpan di memori dalam buffer sementara maksimal 150 peristiwa. Data ini tidak dikirim ke server, tidak ditulis ke disk, dan hilang saat aplikasi ditutup.</li>
+                </ul>
+                <p>Artokulo tidak mengumpulkan nama, alamat email, nomor telepon, kontak, lokasi, ID iklan, atau data kesehatan Anda. Aplikasi tidak memiliki fitur akun pengguna.</p>
+            </section>
+
+            <section>
+                <h2>3. Tujuan dan Dasar Hukum</h2>
+                <ul>
+                    <li><strong>Penyediaan layanan (pelaksanaan kontrak):</strong> Pemindaian struk, pencatatan pengeluaran, pelacakan anggaran, analisis harga/ukuran, perhitungan inflasi pribadi, ekspor CSV, dan kunci aplikasi.</li>
+                    <li><strong>Pemrosesan AI atas permintaan Anda:</strong> Mengubah gambar struk menjadi data terstruktur. Anda memulai pemindaian; Anda dapat menggunakan aplikasi secara manual tanpa pernah memindai.</li>
+                    <li><strong>Pengelolaan langganan:</strong> Memverifikasi hak Pro melalui Google Play dan memulihkan pembelian.</li>
+                    <li><strong>Keamanan dan pencegahan penyalahgunaan (kepentingan sah):</strong> Mencegah kelebihan beban, memperbaiki kesalahan, dan menjaga keamanan.</li>
+                    <li><strong>Kewajiban hukum:</strong> Menanggapi permintaan sah dari otoritas yang berwenang.</li>
+                </ul>
+                <p>Data Anda tidak digunakan untuk pemasaran, pembuatan profil, atau pengambilan keputusan otomatis.</p>
+            </section>
+
+            <section>
+                <h2>4. Gambar Struk dan Transfer AI</h2>
+                <p>Saat Anda memulai pemindaian, gambar struk diperkecil di perangkat (sisi terpanjang sekitar 1600 px), dikompresi sebagai JPEG, dan dihapus metadata EXIF/lokasinya. Gambar, prompt teks, dan status Pro Anda kemudian dikirim melalui HTTPS ke proxy Artokulo yang dihosting di Cloudflare, yang meneruskan permintaan ke Google Gemini API.</p>
+                <p>Permintaan tidak berisi ID akun, token sesi, atau nama pengguna. Artokulo tidak menyimpan atau mengarsipkan gambar struk dalam database miliknya; gambar hanya diproses untuk menghasilkan respons. Ketentuan API dan praktik retensi Google dikendalikan oleh Google. Karena itu, jangan memindai struk yang berisi data pribadi pihak ketiga yang tidak perlu atau informasi sensitif.</p>
+                <p>Saat indikator inflasi resmi diminta, hanya prompt teks berisi nama/kode negara dan gambar teknis kecil yang dikirim; tidak ada data pribadi. Nilai yang dikembalikan di-cache di perangkat.</p>
+                <p>Jika permintaan pemindaian gagal, aplikasi membuat draf kosong yang dapat Anda edit, tanpa menyimpan gambar.</p>
+            </section>
+
+            <section>
+                <h2>5. Penerima, Subprosesor, dan Transfer Internasional</h2>
+                <p>Data Anda hanya dibagikan kepada penyedia yang diperlukan untuk menyediakan layanan:</p>
+                <ul>
+                    <li><strong>Google:</strong> Gemini API (analisis struk/inflasi), Google Play Billing (pembayaran dan langganan), dan Android Auto Backup (jika backup diaktifkan).</li>
+                    <li><strong>Cloudflare:</strong> Infrastruktur proxy yang meneruskan permintaan AI.</li>
+                    <li><strong>Proton:</strong> Layanan email dukungan.</li>
+                </ul>
+                <p>Data Anda tidak dijual, tidak dibagikan ke jaringan iklan, dan tidak ditransfer ke perantara data. Karena penyedia menggunakan infrastruktur global, data dapat diproses di luar Türkiye dan Wilayah Ekonomi Eropa. Transfer tersebut bergantung pada klausul kontraktual standar dan pengamanan yang sesuai dari penyedia dan/atau persetujuan tegas Anda yang diberikan dengan memulai pemindaian, sejauh transfer diperlukan untuk menyediakan layanan. Jika Anda tidak ingin transfer internasional, Anda dapat menghindari fitur pemindaian struk.</p>
+                <p>Jika kami menerima permintaan yang sah dan mengikat, kami dapat mengungkapkan informasi sejauh diizinkan hukum dan akan memberi tahu Anda jika secara hukum memungkinkan.</p>
+            </section>
+
+            <section>
+                <h2>6. Penyimpanan di Perangkat dan Android Auto Backup</h2>
+                <p>Catatan pengeluaran disimpan dalam database SQLite (<code>artokulo_native.db</code>) di dalam sandbox privat aplikasi, dan pengaturan disimpan di DataStore/SharedPreferences. Aplikasi tidak menyimpan gambar struk ke galeri Anda dan tidak menyimpan riwayat pengeluaran di server.</p>
+                <p>Jika Android Auto Backup diaktifkan, sistem operasi dapat mengunggah database, file aplikasi, dan preferensi ke ruang cadangan yang terhubung dengan akun Google Anda. File preferensi terkait kunci keamanan dan folder <code>security/</code> dikecualikan dari backup. Pada Android 12 dan yang lebih baru, transfer antarperangkat dapat menggunakan cakupan yang sama. Enkripsi, penyimpanan, dan penghapusan backup dikendalikan oleh Google dan pengaturan perangkat Anda; Anda dapat menonaktifkan backup di pengaturan perangkat. Lihat <a href="deletion.html?lang=id">Prosedur Penghapusan Data</a> untuk detailnya.</p>
+            </section>
+
+            <section>
+                <h2>7. Tindakan Keamanan</h2>
+                <ul>
+                    <li>Semua lalu lintas jaringan dienkripsi dengan HTTPS/TLS; lalu lintas teks biasa tidak diizinkan di aplikasi.</li>
+                    <li>Data disimpan di sandbox aplikasi; aplikasi lain biasanya tidak dapat mengaksesnya. Enkripsi tingkat sistem operasi dan kunci perangkat Anda berlaku.</li>
+                    <li>Database aplikasi tidak dienkripsi secara terpisah di tingkat aplikasi; keamanan bergantung pada enkripsi berbasis file Android dan kunci perangkat Anda.</li>
+                    <li>Kunci aplikasi opsional menggunakan Android BiometricPrompt dengan biometrik atau PIN/pola/kata sandi perangkat Anda. Tidak ada PIN Artokulo terpisah dan tidak ada penghitung percobaan gagal khusus di aplikasi.</li>
+                    <li>Saat kunci aplikasi aktif, <code>FLAG_SECURE</code> diterapkan; tangkapan layar dan perekaman layar diblokir dan aplikasi disembunyikan di tampilan aplikasi terbaru.</li>
+                    <li>Aplikasi tidak berisi SDK iklan, analitik, atau pelaporan kerusakan.</li>
+                </ul>
+                <p>Tidak ada metode yang sepenuhnya aman. Kami menyarankan melindungi perangkat Anda dengan kunci layar yang kuat dan menjaga aplikasi tetap mutakhir.</p>
+            </section>
+
+            <section>
+                <h2>8. Langganan dan Pembayaran</h2>
+                <p>Langganan Artokulo Pro dijual melalui Google Play Billing. Metode pembayaran, data kartu, dan penagihan ditangani oleh Google; Artokulo hanya menerima informasi apakah langganan aktif dan menyimpan status tersebut di perangkat. Anda dapat mengelola langganan melalui Google Play &gt; Pembayaran &amp; langganan &gt; Langganan. Menghapus aplikasi atau mereset data tidak membatalkan langganan.</p>
+            </section>
+
+            <section>
+                <h2>9. Periode Retensi</h2>
+                <ul>
+                    <li><strong>Data di perangkat:</strong> Sampai Anda menghapusnya, membersihkan data aplikasi, atau menghapus aplikasi.</li>
+                    <li><strong>Auto Backup:</strong> Sesuai pengaturan backup akun Google Anda dan periode retensi Google.</li>
+                    <li><strong>Permintaan AI:</strong> Tidak disimpan oleh Artokulo; periode di penyedia tunduk pada ketentuan API Google.</li>
+                    <li><strong>Korespondensi email:</strong> Sampai permintaan Anda selesai dan untuk periode yang wajar setelahnya, lalu dihapus.</li>
+                    <li><strong>Akun/riwayat pengeluaran di server:</strong> Tidak ada.</li>
                 </ul>
             </section>
 
             <section>
-                <h2>2. Izin Kamera dan Galeri Foto</h2>
-                <p>Akses kamera (<code>android.permission.CAMERA</code>) dan galeri hanya diminta atas persetujuan Anda saat memindai struk belanja.</p>
+                <h2>10. Hak Anda dan Pengaduan</h2>
+                <p>Berdasarkan GDPR dan KVKK, Anda berhak mengakses, memperbaiki, menghapus, membatasi pemrosesan, menolak pemrosesan, memindahkan data (ekspor CSV), dan menarik persetujuan.</p>
+                <p>Karena data Anda sebagian besar berada di perangkat, Anda dapat menggunakan sebagian besar hak di aplikasi: edit catatan, hapus satu per satu, atau gunakan <em>Profil &gt; Reset Semua Data</em>. Untuk permintaan lain, kirim email ke <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a>. Kami merespons paling lambat dalam 30 hari.</p>
+                <p>Anda dapat mengajukan pengaduan kepada Otoritas Perlindungan Data Pribadi Türkiye (KVKK) atau, berdasarkan GDPR, kepada otoritas pengawas di negara tempat tinggal Anda.</p>
             </section>
 
             <section>
-                <h2>3. Pemrosesan Vision AI &amp; Enkripsi</h2>
-                <p>Pemindaian struk dilakukan menggunakan model kecerdasan buatan visual melalui koneksi terenkripsi HTTPS (TLS 1.3). Foto hanya dianalisis satu kali untuk menghasilkan data JSON dan tidak digunakan untuk melatih model AI publik.</p>
+                <h2>11. Anak-anak</h2>
+                <p>Artokulo ditujukan untuk pengguna berusia 18 tahun atau lebih dan tidak ditujukan untuk anak-anak. Jika Anda belum dewasa menurut hukum di negara Anda, Anda hanya boleh menggunakan aplikasi dengan persetujuan orang tua/wali yang sah.</p>
             </section>
 
             <section>
-                <h2>4. Keamanan dan Penyimpanan Data Perangkat</h2>
-                <p>Seluruh riwayat pengeluaran Anda disimpan di lingkungan aman perangkat (Android Application Sandbox &amp; DataStore / iOS Sandbox) serta dilindungi oleh enkripsi perangkat keras <strong>Android Keystore</strong> dan <strong>Apple Keychain</strong>.</p>
+                <h2>12. Perubahan</h2>
+                <p>Kami dapat memperbarui kebijakan ini. Untuk perubahan material, kami akan memperbarui tanggal di halaman ini. Versi terbaru selalu diterbitkan di sini; Anda dapat memeriksa halaman ini secara berkala untuk mengetahui perubahan.</p>
             </section>
 
             <section>
-                <h2>5. Penghapusan Data dan Hak Pengguna</h2>
-                <p>Anda dapat menghapus seluruh riwayat pengeluaran secara permanen kapan saja melalui menu <em>Profil &gt; Reset Semua Data</em>, atau mempelajari prosedur lengkap di halaman <a href="deletion.html?lang=id">Permintaan Penghapusan Data</a>.</p>
-            </section>
-
-            <section>
-                <h2>6. Kontak Kami</h2>
-                <p>Jika ada pertanyaan terkait kebijakan privasi ini:</p>
-                <p><strong>Email:</strong> <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a> / support@artokulo.com</p>
+                <h2>13. Kontak</h2>
+                <p>Untuk pertanyaan atau permintaan privasi:</p>
+                <p><strong>Email:</strong> <a href="mailto:eslab.support@proton.me">eslab.support@proton.me</a></p>
             </section>
         </div>
 
@@ -357,26 +653,26 @@
         function setLanguage(lang) {
             var validLangs = ['tr', 'en', 'de', 'id'];
             if (!validLangs.includes(lang)) { lang = 'en'; }
-            
+
             document.querySelectorAll('.lang-content').forEach(function(el) {
                 el.classList.remove('active');
             });
             document.querySelectorAll('.lang-btn').forEach(function(el) {
                 el.classList.remove('active');
             });
-            
+
             var targetContent = document.getElementById('content-' + lang);
             var targetBtn = document.getElementById('btn-' + lang);
             if (targetContent) targetContent.classList.add('active');
             if (targetBtn) targetBtn.classList.add('active');
-            
+
             try {
                 var url = new URL(window.location);
                 url.searchParams.set('lang', lang);
                 window.history.replaceState({}, '', url);
             } catch(e) {}
         }
-        
+
         var params = new URLSearchParams(window.location.search);
         var initialLang = params.get('lang');
         if (!initialLang) {
