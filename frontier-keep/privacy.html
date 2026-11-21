@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontier Keep: Castle Defense - Privacy Policy</title>
+    <style>
+        :root {
+            --bg-color: #0b0f17;
+            --surface-color: #131a26;
+            --surface-card: #1c2536;
+            --primary: #f59e0b;
+            --primary-glow: rgba(245, 158, 11, 0.15);
+            --text-main: #f0f4fc;
+            --text-muted: #94a3b8;
+            --border-color: rgba(255, 255, 255, 0.08);
+            --accent: #38bdf8;
+        }
+        @media (prefers-color-scheme: light) {
+            :root {
+                --bg-color: #f8fafc;
+                --surface-color: #ffffff;
+                --surface-card: #f1f5f9;
+                --primary: #d97706;
+                --primary-glow: rgba(217, 119, 6, 0.12);
+                --text-main: #0f172a;
+                --text-muted: #64748b;
+                --border-color: rgba(0, 0, 0, 0.08);
+                --accent: #0284c7;
+            }
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.65;
+            padding: 24px 16px;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        .nav-links {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 20px;
+            font-size: 13px;
+        }
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--primary);
+        }
+        .lang-switcher {
+            flex-wrap: wrap;
+            max-width: 100%;
+            display: flex;
+            gap: 8px;
+            margin-bottom: 24px;
+            background: var(--surface-color);
+            padding: 6px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            width: fit-content;
+        }
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-size: 13px;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .lang-btn.active {
+            background: var(--primary);
+            color: #ffffff;
+        }
+        header {
+            margin-bottom: 28px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .badge {
+            display: inline-block;
+            background: var(--primary-glow);
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+            border: 1px solid var(--border-color);
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+        .date {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        .summary-card {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--primary);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 24px;
+            font-size: 14px;
+        }
+        section {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 20px 24px;
+            margin-bottom: 16px;
+        }
+        h2 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        p:last-child {
+            margin-bottom: 0;
+        }
+        ul {
+            padding-left: 20px;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+        }
+        .lang-content {
+            display: none;
+        }
+        .lang-content.active {
+            display: block;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-links">
+            <a href="index.html">← Hub</a>
+            <a href="privacy.html" class="active">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+        </div>
+
+        <div class="lang-switcher">
+            <button class="lang-btn" id="btn-en" onclick="setLanguage('en')">English</button>
+            <button class="lang-btn" id="btn-tr" onclick="setLanguage('tr')">Türkçe</button>
+            <button class="lang-btn" id="btn-id" onclick="setLanguage('id')">Bahasa Indonesia</button>
+            <button class="lang-btn" id="btn-de" onclick="setLanguage('de')">Deutsch</button>
+            <button class="lang-btn" id="btn-es" onclick="setLanguage('es')">Español</button>
+        </div>
+
+        <div id="content-en" class="lang-content" lang="en">
+            <header>
+                <span class="badge">Privacy Policy</span>
+                <h1>Frontier Keep: Castle Defense</h1>
+                <p class="date">Last Updated: November 21, 2026</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Summary:</strong> "Frontier Keep: Castle Defense" is an offline single-player strategy game. We do not collect, store, transmit or sell any personal information. Your progress stays on your device.
+            </div>
+
+            <section>
+                <h2>1. Information We Do Not Collect</h2>
+                <p>The game works fully offline and requires no account or registration. We do NOT collect:</p>
+                <ul>
+                    <li>Personal information (name, email, address, phone number).</li>
+                    <li>Precise or approximate location data.</li>
+                    <li>Advertising identifiers or cross-app tracking data.</li>
+                    <li>Contacts, photos, media, camera or microphone access.</li>
+                    <li>Payment information (the game has no real-money purchases).</li>
+                </ul>
+            </section>
+            <section>
+                <h2>2. Data Stored Locally on Your Device</h2>
+                <p>Your game progress — Fame, castle building levels, cleared regions, best nights, tutorial status and settings (sound, music, vibration, language) — is saved only in the app's private storage on your device (<code>user://save.json</code>).</p>
+                <p>This data never leaves your device. Uninstalling the app or clearing its data deletes it permanently.</p>
+            </section>
+            <section>
+                <h2>3. Device Permissions</h2>
+                <p>The app only requests the standard Android <code>VIBRATE</code> permission:</p>
+                <ul>
+                    <li><strong>Vibration:</strong> short haptic feedback at key battle moments (heavy hits on your walls, boss fights, defeat). It can be turned off in the game settings.</li>
+                </ul>
+                <p>The game does not request internet access (<code>android.permission.INTERNET</code>), so it cannot send any data over the network.</p>
+            </section>
+            <section>
+                <h2>4. Third-Party Services</h2>
+                <p>The game contains no third-party advertising, analytics or tracking SDKs (such as AdMob, Unity Ads or Firebase Analytics). If this ever changes, this policy will be updated before the change is released.</p>
+            </section>
+            <section>
+                <h2>5. Children's Privacy</h2>
+                <p>Frontier Keep is suitable for a general audience. Because we collect no personal data at all, we do not knowingly collect personal information from children under 13 (or 16 where applicable).</p>
+            </section>
+            <section>
+                <h2>6. Changes to This Policy</h2>
+                <p>We may update this policy as the game evolves. Changes will be published at this URL with a new "Last Updated" date.</p>
+            </section>
+            <section>
+                <h2>7. Contact</h2>
+                <p>Questions about this policy? Contact the developer:</p>
+                <p><strong>Enes Sirkecioğlu</strong><br>
+                Developer of Frontier Keep: Castle Defense<br>
+                Email: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a></p>
+            </section>
+        </div>
+
+        <div id="content-tr" class="lang-content" lang="tr">
+            <header>
+                <span class="badge">Gizlilik Politikası</span>
+                <h1>Frontier Keep: Castle Defense</h1>
+                <p class="date">Son Güncelleme: 21 Kasım 2026</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Özet:</strong> "Sınır Kalesi" (Frontier Keep: Castle Defense) çevrimdışı, tek oyunculu bir strateji oyunudur. Hiçbir kişisel bilgi toplamıyor, saklamıyor, aktarmıyor veya satmıyoruz. İlerlemeniz cihazınızda kalır.
+            </div>
+
+            <section>
+                <h2>1. Toplamadığımız Veriler</h2>
+                <p>Oyun tamamen çevrimdışı çalışır; hesap veya kayıt gerektirmez. Oyunumuz şunları TOPLAMAZ:</p>
+                <ul>
+                    <li>Kişisel bilgiler (ad, e-posta, adres, telefon numarası).</li>
+                    <li>Kesin veya yaklaşık konum verisi.</li>
+                    <li>Reklam kimlikleri veya uygulamalar arası takip verisi.</li>
+                    <li>Rehber, fotoğraf, medya, kamera veya mikrofon erişimi.</li>
+                    <li>Ödeme bilgileri (oyunda gerçek parayla satın alım yoktur).</li>
+                </ul>
+            </section>
+            <section>
+                <h2>2. Cihazınızda Yerel Olarak Saklanan Veriler</h2>
+                <p>Oyun ilerlemeniz — Şöhret, kale binası seviyeleri, temizlenen bölgeler, en iyi geceler, öğretici durumu ve ayarlar (ses, müzik, titreşim, dil) — yalnızca cihazınızdaki uygulamaya özel depolama alanında saklanır (<code>user://save.json</code>).</p>
+                <p>Bu veriler cihazınızın dışına çıkmaz. Uygulamayı silmek veya verilerini temizlemek bu kayıtları kalıcı olarak siler.</p>
+            </section>
+            <section>
+                <h2>3. Cihaz İzinleri</h2>
+                <p>Uygulama yalnızca standart Android <code>VIBRATE</code> (titreşim) iznini ister:</p>
+                <ul>
+                    <li><strong>Titreşim:</strong> Önemli savaş anlarında (surlara ağır darbeler, boss savaşları, yenilgi) kısa dokunsal geri bildirim verir. Oyun ayarlarından kapatılabilir.</li>
+                </ul>
+                <p>Oyun internet izni (<code>android.permission.INTERNET</code>) istemez; bu nedenle ağ üzerinden veri gönderemez.</p>
+            </section>
+            <section>
+                <h2>4. Üçüncü Taraf Hizmetler</h2>
+                <p>Oyunda üçüncü taraf reklam, analitik veya takip SDK'sı (AdMob, Unity Ads, Firebase Analytics vb.) bulunmaz. Bu durum değişirse, değişiklik yayınlanmadan önce bu politika güncellenecektir.</p>
+            </section>
+            <section>
+                <h2>5. Çocukların Gizliliği</h2>
+                <p>Sınır Kalesi genel kitleye uygundur. Hiçbir kişisel veri toplamadığımız için 13 yaşından (geçerli olduğu yerlerde 16) küçük çocuklardan bilerek kişisel bilgi toplamayız.</p>
+            </section>
+            <section>
+                <h2>6. Politika Değişiklikleri</h2>
+                <p>Oyun geliştikçe bu politikayı güncelleyebiliriz. Değişiklikler bu adreste yeni "Son Güncelleme" tarihiyle yayınlanır.</p>
+            </section>
+            <section>
+                <h2>7. İletişim</h2>
+                <p>Bu politika hakkında sorularınız için geliştiriciye ulaşın:</p>
+                <p><strong>Enes Sirkecioğlu</strong><br>
+                Sınır Kalesi geliştiricisi<br>
+                E-posta: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a></p>
+            </section>
+        </div>
+
+        <div id="content-id" class="lang-content" lang="id">
+            <header>
+                <span class="badge">Kebijakan Privasi</span>
+                <h1>Frontier Keep: Castle Defense</h1>
+                <p class="date">Terakhir Diperbarui: 21 November 2026</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Ringkasan:</strong> "Frontier Keep: Castle Defense" adalah game strategi pemain tunggal yang berjalan offline. Kami tidak mengumpulkan, menyimpan, mengirim, atau menjual informasi pribadi apa pun. Progres Anda tetap berada di perangkat Anda.
+            </div>
+
+            <section>
+                <h2>1. Informasi yang Tidak Kami Kumpulkan</h2>
+                <p>Game ini sepenuhnya berjalan offline dan tidak memerlukan akun atau pendaftaran. Kami TIDAK mengumpulkan:</p>
+                <ul>
+                    <li>Informasi pribadi (nama, email, alamat, nomor telepon).</li>
+                    <li>Data lokasi, baik tepat maupun perkiraan.</li>
+                    <li>ID iklan atau data pelacakan lintas aplikasi.</li>
+                    <li>Akses kontak, foto, media, kamera, atau mikrofon.</li>
+                    <li>Informasi pembayaran (game ini tidak memiliki pembelian dengan uang sungguhan).</li>
+                </ul>
+            </section>
+            <section>
+                <h2>2. Data yang Disimpan di Perangkat Anda</h2>
+                <p>Progres game Anda — Ketenaran, level bangunan kastil, wilayah yang ditaklukkan, malam terbaik, status tutorial, dan pengaturan (suara, musik, getaran, bahasa) — hanya disimpan di penyimpanan pribadi aplikasi di perangkat Anda (<code>user://save.json</code>).</p>
+                <p>Data ini tidak pernah meninggalkan perangkat Anda. Menghapus aplikasi atau datanya akan menghapusnya secara permanen.</p>
+            </section>
+            <section>
+                <h2>3. Izin Perangkat</h2>
+                <p>Aplikasi hanya meminta izin Android standar <code>VIBRATE</code>:</p>
+                <ul>
+                    <li><strong>Getaran:</strong> umpan balik haptik singkat pada momen penting pertempuran (hantaman keras ke tembok, pertarungan bos, kekalahan). Dapat dimatikan di pengaturan game.</li>
+                </ul>
+                <p>Game ini tidak meminta akses internet (<code>android.permission.INTERNET</code>), sehingga tidak dapat mengirim data apa pun melalui jaringan.</p>
+            </section>
+            <section>
+                <h2>4. Layanan Pihak Ketiga</h2>
+                <p>Game ini tidak berisi SDK iklan, analitik, atau pelacakan pihak ketiga (seperti AdMob, Unity Ads, atau Firebase Analytics). Jika hal ini berubah, kebijakan ini akan diperbarui sebelum perubahan dirilis.</p>
+            </section>
+            <section>
+                <h2>5. Privasi Anak</h2>
+                <p>Frontier Keep cocok untuk semua kalangan. Karena kami tidak mengumpulkan data pribadi sama sekali, kami tidak secara sadar mengumpulkan informasi pribadi dari anak di bawah 13 tahun (atau 16 tahun jika berlaku).</p>
+            </section>
+            <section>
+                <h2>6. Perubahan Kebijakan</h2>
+                <p>Kami dapat memperbarui kebijakan ini seiring perkembangan game. Perubahan akan dipublikasikan di URL ini dengan tanggal "Terakhir Diperbarui" yang baru.</p>
+            </section>
+            <section>
+                <h2>7. Kontak</h2>
+                <p>Ada pertanyaan tentang kebijakan ini? Hubungi pengembang:</p>
+                <p><strong>Enes Sirkecioğlu</strong><br>
+                Pengembang Frontier Keep: Castle Defense<br>
+                Email: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a></p>
+            </section>
+        </div>
+
+        <div id="content-de" class="lang-content" lang="de">
+            <header>
+                <span class="badge">Datenschutzerklärung</span>
+                <h1>Frontier Keep: Castle Defense</h1>
+                <p class="date">Zuletzt aktualisiert: 21. November 2026</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Zusammenfassung:</strong> "Frontier Keep: Castle Defense" ist ein Offline-Strategiespiel für einen Spieler. Wir erheben, speichern, übertragen oder verkaufen keinerlei personenbezogene Daten. Dein Fortschritt bleibt auf deinem Gerät.
+            </div>
+
+            <section>
+                <h2>1. Daten, die wir nicht erheben</h2>
+                <p>Das Spiel funktioniert vollständig offline und benötigt weder Konto noch Registrierung. Wir erheben NICHT:</p>
+                <ul>
+                    <li>Personenbezogene Daten (Name, E-Mail, Adresse, Telefonnummer).</li>
+                    <li>Genaue oder ungefähre Standortdaten.</li>
+                    <li>Werbe-IDs oder App-übergreifende Tracking-Daten.</li>
+                    <li>Zugriff auf Kontakte, Fotos, Medien, Kamera oder Mikrofon.</li>
+                    <li>Zahlungsdaten (das Spiel enthält keine Käufe mit echtem Geld).</li>
+                </ul>
+            </section>
+            <section>
+                <h2>2. Lokal auf deinem Gerät gespeicherte Daten</h2>
+                <p>Dein Spielfortschritt — Ruhm, Burggebäude-Stufen, geschaffte Regionen, beste Nächte, Tutorial-Status und Einstellungen (Ton, Musik, Vibration, Sprache) — wird nur im privaten App-Speicher deines Geräts gespeichert (<code>user://save.json</code>).</p>
+                <p>Diese Daten verlassen dein Gerät nie. Durch Deinstallieren der App oder Löschen ihrer Daten werden sie dauerhaft entfernt.</p>
+            </section>
+            <section>
+                <h2>3. Geräteberechtigungen</h2>
+                <p>Die App fordert nur die Standard-Android-Berechtigung <code>VIBRATE</code> an:</p>
+                <ul>
+                    <li><strong>Vibration:</strong> kurzes haptisches Feedback in wichtigen Kampfmomenten (schwere Treffer auf die Mauern, Bosskämpfe, Niederlage). In den Spieleinstellungen abschaltbar.</li>
+                </ul>
+                <p>Das Spiel fordert keinen Internetzugriff an (<code>android.permission.INTERNET</code>) und kann daher keine Daten über das Netzwerk senden.</p>
+            </section>
+            <section>
+                <h2>4. Dienste Dritter</h2>
+                <p>Das Spiel enthält keine Werbe-, Analyse- oder Tracking-SDKs Dritter (z. B. AdMob, Unity Ads oder Firebase Analytics). Sollte sich das ändern, wird diese Erklärung vor der Veröffentlichung der Änderung aktualisiert.</p>
+            </section>
+            <section>
+                <h2>5. Datenschutz für Kinder</h2>
+                <p>Frontier Keep ist für ein allgemeines Publikum geeignet. Da wir überhaupt keine personenbezogenen Daten erheben, erheben wir wissentlich keine Daten von Kindern unter 13 Jahren (bzw. 16, wo zutreffend).</p>
+            </section>
+            <section>
+                <h2>6. Änderungen</h2>
+                <p>Wir können diese Erklärung im Zuge der Weiterentwicklung des Spiels aktualisieren. Änderungen werden unter dieser URL mit neuem Datum veröffentlicht.</p>
+            </section>
+            <section>
+                <h2>7. Kontakt</h2>
+                <p>Fragen zu dieser Erklärung? Wende dich an den Entwickler:</p>
+                <p><strong>Enes Sirkecioğlu</strong><br>
+                Entwickler von Frontier Keep: Castle Defense<br>
+                E-Mail: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a></p>
+            </section>
+        </div>
+
+        <div id="content-es" class="lang-content" lang="es">
+            <header>
+                <span class="badge">Política de privacidad</span>
+                <h1>Frontier Keep: Castle Defense</h1>
+                <p class="date">Última actualización: 21 de noviembre de 2026</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Resumen:</strong> "Frontier Keep: Castle Defense" es un juego de estrategia para un jugador que funciona sin conexión. No recopilamos, almacenamos, transmitimos ni vendemos ninguna información personal. Tu progreso se queda en tu dispositivo.
+            </div>
+
+            <section>
+                <h2>1. Información que no recopilamos</h2>
+                <p>El juego funciona totalmente sin conexión y no requiere cuenta ni registro. NO recopilamos:</p>
+                <ul>
+                    <li>Información personal (nombre, correo, dirección, teléfono).</li>
+                    <li>Datos de ubicación precisa o aproximada.</li>
+                    <li>Identificadores publicitarios o datos de seguimiento entre aplicaciones.</li>
+                    <li>Acceso a contactos, fotos, multimedia, cámara o micrófono.</li>
+                    <li>Datos de pago (el juego no tiene compras con dinero real).</li>
+                </ul>
+            </section>
+            <section>
+                <h2>2. Datos guardados en tu dispositivo</h2>
+                <p>Tu progreso — Fama, niveles de los edificios del castillo, regiones superadas, mejores noches, estado del tutorial y ajustes (sonido, música, vibración, idioma) — se guarda solo en el almacenamiento privado de la app en tu dispositivo (<code>user://save.json</code>).</p>
+                <p>Estos datos nunca salen de tu dispositivo. Desinstalar la app o borrar sus datos los elimina de forma permanente.</p>
+            </section>
+            <section>
+                <h2>3. Permisos del dispositivo</h2>
+                <p>La app solo solicita el permiso estándar de Android <code>VIBRATE</code>:</p>
+                <ul>
+                    <li><strong>Vibración:</strong> breve respuesta háptica en momentos clave de la batalla (golpes fuertes a las murallas, jefes, derrota). Se puede desactivar en los ajustes del juego.</li>
+                </ul>
+                <p>El juego no solicita acceso a internet (<code>android.permission.INTERNET</code>), por lo que no puede enviar datos por la red.</p>
+            </section>
+            <section>
+                <h2>4. Servicios de terceros</h2>
+                <p>El juego no contiene SDK de publicidad, analítica o seguimiento de terceros (como AdMob, Unity Ads o Firebase Analytics). Si esto cambia, esta política se actualizará antes de publicar el cambio.</p>
+            </section>
+            <section>
+                <h2>5. Privacidad de menores</h2>
+                <p>Frontier Keep es apto para todo público. Como no recopilamos ningún dato personal, no recopilamos a sabiendas información de menores de 13 años (o 16 donde corresponda).</p>
+            </section>
+            <section>
+                <h2>6. Cambios en esta política</h2>
+                <p>Podemos actualizar esta política a medida que evolucione el juego. Los cambios se publicarán en esta URL con una nueva fecha.</p>
+            </section>
+            <section>
+                <h2>7. Contacto</h2>
+                <p>¿Preguntas sobre esta política? Contacta con el desarrollador:</p>
+                <p><strong>Enes Sirkecioğlu</strong><br>
+                Desarrollador de Frontier Keep: Castle Defense<br>
+                Correo: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a></p>
+            </section>
+        </div>
+
+        <footer>
+            &copy; 2026 Enes Sirkecioğlu. All rights reserved.<br>
+            <span style="font-size: 11px; opacity: 0.75;">Frontier Keep: Castle Defense &bull; com.enessirkecioglu.frontierkeep</span>
+        </footer>
+    </div>
+    <script>
+        var validLangs = ['en', 'tr', 'id', 'de', 'es'];
+        function setLanguage(lang) {
+            if (!validLangs.includes(lang)) { lang = 'en'; }
+            document.querySelectorAll('.lang-content').forEach(function(el) { el.classList.remove('active'); });
+            document.querySelectorAll('.lang-btn').forEach(function(el) { el.classList.remove('active'); });
+            var targetContent = document.getElementById('content-' + lang);
+            var targetBtn = document.getElementById('btn-' + lang);
+            if (targetContent) targetContent.classList.add('active');
+            if (targetBtn) targetBtn.classList.add('active');
+            document.documentElement.lang = lang;
+            try {
+                var url = new URL(window.location);
+                url.searchParams.set('lang', lang);
+                window.history.replaceState({}, '', url);
+            } catch(e) {}
+        }
+        var params = new URLSearchParams(window.location.search);
+        var initialLang = params.get('lang');
+        if (!initialLang) {
+            initialLang = (navigator.language || 'en').substring(0, 2).toLowerCase();
+        }
+        setLanguage(initialLang);
+    </script>
+</body>
+</html>

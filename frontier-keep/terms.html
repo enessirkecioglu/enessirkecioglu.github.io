@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontier Keep: Castle Defense - Terms of Service</title>
+    <style>
+        :root {
+            --bg-color: #0b0f17;
+            --surface-color: #131a26;
+            --surface-card: #1c2536;
+            --primary: #f59e0b;
+            --primary-glow: rgba(245, 158, 11, 0.15);
+            --text-main: #f0f4fc;
+            --text-muted: #94a3b8;
+            --border-color: rgba(255, 255, 255, 0.08);
+            --accent: #38bdf8;
+        }
+        @media (prefers-color-scheme: light) {
+            :root {
+                --bg-color: #f8fafc;
+                --surface-color: #ffffff;
+                --surface-card: #f1f5f9;
+                --primary: #d97706;
+                --primary-glow: rgba(217, 119, 6, 0.12);
+                --text-main: #0f172a;
+                --text-muted: #64748b;
+                --border-color: rgba(0, 0, 0, 0.08);
+                --accent: #0284c7;
+            }
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.65;
+            padding: 24px 16px;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        .nav-links {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 20px;
+            font-size: 13px;
+        }
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--primary);
+        }
+        .lang-switcher {
+            flex-wrap: wrap;
+            max-width: 100%;
+            display: flex;
+            gap: 8px;
+            margin-bottom: 24px;
+            background: var(--surface-color);
+            padding: 6px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            width: fit-content;
+        }
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-size: 13px;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .lang-btn.active {
+            background: var(--primary);
+            color: #ffffff;
+        }
+        header {
+            margin-bottom: 28px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .badge {
+            display: inline-block;
+            background: var(--primary-glow);
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+            border: 1px solid var(--border-color);
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+        .date {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        .summary-card {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--primary);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 24px;
+            font-size: 14px;
+        }
+        section {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 20px 24px;
+            margin-bottom: 16px;
+        }
+        h2 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        p:last-child {
+            margin-bottom: 0;
+        }
+        ul {
+            padding-left: 20px;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+        }
+        .lang-content {
+            display: none;
+        }
+        .lang-content.active {
+            display: block;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-links">
+            <a href="index.html">← Hub</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html" class="active">Terms of Service</a>
+        </div>
+
+        <div class="lang-switcher">
+            <button class="lang-btn" id="btn-en" onclick="setLanguage('en')">English</button>
+            <button class="lang-btn" id="btn-tr" onclick="setLanguage('tr')">Türkçe</button>
+            <button class="lang-btn" id="btn-id" onclick="setLanguage('id')">Bahasa Indonesia</button>
+            <button class="lang-btn" id="btn-de" onclick="setLanguage('de')">Deutsch</button>
+            <button class="lang-btn" id="btn-es" onclick="setLanguage('es')">Español</button>
+        </div>
+
+        <div id="content-en" class="lang-content" lang="en">
+            <header>
+                <span class="badge">Terms of Service</span>
+                <h1>Frontier Keep: Castle Defense</h1>
+                <p class="date">Last Updated: November 21, 2026</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Summary:</strong> Frontier Keep is a free, offline single-player game. Play it for fun, don't redistribute or reverse-engineer it, and know that progress lives only on your device.
+            </div>
+
+            <section>
+                <h2>1. Acceptance</h2>
+                <p>By downloading or playing "Frontier Keep: Castle Defense" you agree to these terms. If you do not agree, please uninstall the game.</p>
+            </section>
+            <section>
+                <h2>2. License</h2>
+                <p>You receive a personal, non-exclusive, non-transferable license to install and play the game on devices you own or control, for non-commercial use.</p>
+            </section>
+            <section>
+                <h2>3. Restrictions</h2>
+                <p>You may not:</p>
+                <ul>
+                    <li>Copy, sell, rent or redistribute the game or its assets.</li>
+                    <li>Decompile, modify or create derivative works, except where the law allows it.</li>
+                    <li>Use the game for any unlawful purpose.</li>
+                </ul>
+            </section>
+            <section>
+                <h2>4. In-Game Progress</h2>
+                <p>Fame, buildings and other in-game progress have no real-world monetary value and cannot be exchanged for money. Progress is stored only on your device; we cannot restore lost progress.</p>
+            </section>
+            <section>
+                <h2>5. Intellectual Property</h2>
+                <p>The game, its code, models, art, text and sounds are owned by the developer or used under license. All rights not expressly granted are reserved.</p>
+            </section>
+            <section>
+                <h2>6. Disclaimer</h2>
+                <p>The game is provided "as is" without warranties of any kind. To the extent permitted by law, the developer is not liable for any damages arising from use of the game.</p>
+            </section>
+            <section>
+                <h2>7. Changes</h2>
+                <p>These terms may be updated. Continued use after an update means you accept the revised terms.</p>
+            </section>
+            <section>
+                <h2>8. Contact</h2>
+                <p>Questions about these terms? Contact the developer:</p>
+                <p><strong>Enes Sirkecioğlu</strong><br>
+                Developer of Frontier Keep: Castle Defense<br>
+                Email: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a></p>
+            </section>
+        </div>
+
+        <div id="content-tr" class="lang-content" lang="tr">
+            <header>
+                <span class="badge">Kullanım Koşulları</span>
+                <h1>Frontier Keep: Castle Defense</h1>
+                <p class="date">Son Güncelleme: 21 Kasım 2026</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Özet:</strong> Sınır Kalesi ücretsiz, çevrimdışı, tek oyunculu bir oyundur. Keyfinize oynayın; yeniden dağıtmayın veya tersine mühendislik yapmayın. İlerlemeniz yalnızca cihazınızda tutulur.
+            </div>
+
+            <section>
+                <h2>1. Kabul</h2>
+                <p>"Sınır Kalesi" (Frontier Keep: Castle Defense) oyununu indirerek veya oynayarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen oyunu kaldırın.</p>
+            </section>
+            <section>
+                <h2>2. Lisans</h2>
+                <p>Oyunu sahip olduğunuz veya kontrol ettiğiniz cihazlarda ticari olmayan amaçla kurup oynamanız için kişisel, münhasır olmayan, devredilemez bir lisans verilir.</p>
+            </section>
+            <section>
+                <h2>3. Kısıtlamalar</h2>
+                <p>Şunları yapamazsınız:</p>
+                <ul>
+                    <li>Oyunu veya varlıklarını kopyalamak, satmak, kiralamak ya da yeniden dağıtmak.</li>
+                    <li>Yasanın izin verdiği durumlar dışında kaynak koda dönüştürmek, değiştirmek veya türev eser oluşturmak.</li>
+                    <li>Oyunu yasa dışı amaçlarla kullanmak.</li>
+                </ul>
+            </section>
+            <section>
+                <h2>4. Oyun İçi İlerleme</h2>
+                <p>Şöhret, binalar ve diğer oyun içi ilerlemenin gerçek parasal değeri yoktur ve paraya çevrilemez. İlerleme yalnızca cihazınızda saklanır; kaybolan ilerlemeyi geri yükleyemeyiz.</p>
+            </section>
+            <section>
+                <h2>5. Fikri Mülkiyet</h2>
+                <p>Oyun; kodu, modelleri, görselleri, metinleri ve sesleriyle birlikte geliştiriciye aittir veya lisansla kullanılmaktadır. Açıkça verilmeyen tüm haklar saklıdır.</p>
+            </section>
+            <section>
+                <h2>6. Sorumluluk Reddi</h2>
+                <p>Oyun "olduğu gibi", hiçbir garanti olmaksızın sunulur. Yasanın izin verdiği ölçüde geliştirici, oyunun kullanımından doğan zararlardan sorumlu değildir.</p>
+            </section>
+            <section>
+                <h2>7. Değişiklikler</h2>
+                <p>Bu koşullar güncellenebilir. Güncellemeden sonra oyunu kullanmaya devam etmeniz yeni koşulları kabul ettiğiniz anlamına gelir.</p>
+            </section>
+            <section>
+                <h2>8. İletişim</h2>
+                <p>Bu koşullarla ilgili sorularınız için geliştiriciye ulaşın:</p>
+                <p><strong>Enes Sirkecioğlu</strong><br>
+                Sınır Kalesi geliştiricisi<br>
+                E-posta: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a></p>
+            </section>
+        </div>
+
+        <div id="content-id" class="lang-content" lang="id">
+            <header>
+                <span class="badge">Ketentuan Layanan</span>
+                <h1>Frontier Keep: Castle Defense</h1>
+                <p class="date">Terakhir Diperbarui: 21 November 2026</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Ringkasan:</strong> Frontier Keep adalah game pemain tunggal gratis yang berjalan offline. Mainkan untuk bersenang-senang, jangan mendistribusikan ulang atau merekayasa balik, dan progres hanya tersimpan di perangkat Anda.
+            </div>
+
+            <section>
+                <h2>1. Persetujuan</h2>
+                <p>Dengan mengunduh atau memainkan "Frontier Keep: Castle Defense", Anda menyetujui ketentuan ini. Jika tidak setuju, silakan hapus game ini.</p>
+            </section>
+            <section>
+                <h2>2. Lisensi</h2>
+                <p>Anda menerima lisensi pribadi, non-eksklusif, dan tidak dapat dialihkan untuk memasang dan memainkan game di perangkat milik Anda, untuk penggunaan non-komersial.</p>
+            </section>
+            <section>
+                <h2>3. Larangan</h2>
+                <p>Anda tidak boleh:</p>
+                <ul>
+                    <li>Menyalin, menjual, menyewakan, atau mendistribusikan ulang game atau asetnya.</li>
+                    <li>Mendekompilasi, memodifikasi, atau membuat karya turunan, kecuali diizinkan oleh hukum.</li>
+                    <li>Menggunakan game untuk tujuan yang melanggar hukum.</li>
+                </ul>
+            </section>
+            <section>
+                <h2>4. Progres Dalam Game</h2>
+                <p>Ketenaran, bangunan, dan progres lainnya tidak memiliki nilai uang nyata dan tidak dapat ditukar dengan uang. Progres hanya disimpan di perangkat Anda; kami tidak dapat memulihkan progres yang hilang.</p>
+            </section>
+            <section>
+                <h2>5. Kekayaan Intelektual</h2>
+                <p>Game ini beserta kode, model, gambar, teks, dan suaranya dimiliki oleh pengembang atau digunakan berdasarkan lisensi. Semua hak yang tidak diberikan secara tegas dilindungi.</p>
+            </section>
+            <section>
+                <h2>6. Penafian</h2>
+                <p>Game disediakan "sebagaimana adanya" tanpa jaminan apa pun. Sejauh diizinkan hukum, pengembang tidak bertanggung jawab atas kerugian yang timbul dari penggunaan game.</p>
+            </section>
+            <section>
+                <h2>7. Perubahan</h2>
+                <p>Ketentuan ini dapat diperbarui. Terus menggunakan game setelah pembaruan berarti Anda menerima ketentuan yang baru.</p>
+            </section>
+            <section>
+                <h2>8. Kontak</h2>
+                <p>Ada pertanyaan tentang ketentuan ini? Hubungi pengembang:</p>
+                <p><strong>Enes Sirkecioğlu</strong><br>
+                Pengembang Frontier Keep: Castle Defense<br>
+                Email: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a></p>
+            </section>
+        </div>
+
+        <div id="content-de" class="lang-content" lang="de">
+            <header>
+                <span class="badge">Nutzungsbedingungen</span>
+                <h1>Frontier Keep: Castle Defense</h1>
+                <p class="date">Zuletzt aktualisiert: 21. November 2026</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Zusammenfassung:</strong> Frontier Keep ist ein kostenloses Offline-Spiel für einen Spieler. Spiel es zum Spaß, verbreite oder dekompiliere es nicht, und dein Fortschritt liegt nur auf deinem Gerät.
+            </div>
+
+            <section>
+                <h2>1. Zustimmung</h2>
+                <p>Durch Herunterladen oder Spielen von "Frontier Keep: Castle Defense" stimmst du diesen Bedingungen zu. Andernfalls deinstalliere das Spiel bitte.</p>
+            </section>
+            <section>
+                <h2>2. Lizenz</h2>
+                <p>Du erhältst eine persönliche, nicht exklusive, nicht übertragbare Lizenz, das Spiel auf deinen eigenen Geräten für nicht kommerzielle Zwecke zu installieren und zu spielen.</p>
+            </section>
+            <section>
+                <h2>3. Einschränkungen</h2>
+                <p>Nicht erlaubt ist:</p>
+                <ul>
+                    <li>Das Spiel oder seine Inhalte zu kopieren, zu verkaufen, zu vermieten oder weiterzuverbreiten.</li>
+                    <li>Es zu dekompilieren, zu verändern oder abgeleitete Werke zu erstellen, soweit das Gesetz es nicht erlaubt.</li>
+                    <li>Das Spiel für rechtswidrige Zwecke zu nutzen.</li>
+                </ul>
+            </section>
+            <section>
+                <h2>4. Spielfortschritt</h2>
+                <p>Ruhm, Gebäude und anderer Spielfortschritt haben keinen realen Geldwert und können nicht in Geld umgetauscht werden. Der Fortschritt liegt nur auf deinem Gerät; verlorener Fortschritt kann nicht wiederhergestellt werden.</p>
+            </section>
+            <section>
+                <h2>5. Geistiges Eigentum</h2>
+                <p>Das Spiel samt Code, Modellen, Grafiken, Texten und Sounds gehört dem Entwickler oder wird unter Lizenz verwendet. Alle nicht ausdrücklich gewährten Rechte bleiben vorbehalten.</p>
+            </section>
+            <section>
+                <h2>6. Haftungsausschluss</h2>
+                <p>Das Spiel wird "wie besehen" ohne jegliche Gewährleistung bereitgestellt. Soweit gesetzlich zulässig, haftet der Entwickler nicht für Schäden aus der Nutzung des Spiels.</p>
+            </section>
+            <section>
+                <h2>7. Änderungen</h2>
+                <p>Diese Bedingungen können aktualisiert werden. Wer das Spiel danach weiter nutzt, akzeptiert die neuen Bedingungen.</p>
+            </section>
+            <section>
+                <h2>8. Kontakt</h2>
+                <p>Fragen zu diesen Bedingungen? Wende dich an den Entwickler:</p>
+                <p><strong>Enes Sirkecioğlu</strong><br>
+                Entwickler von Frontier Keep: Castle Defense<br>
+                E-Mail: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a></p>
+            </section>
+        </div>
+
+        <div id="content-es" class="lang-content" lang="es">
+            <header>
+                <span class="badge">Términos de servicio</span>
+                <h1>Frontier Keep: Castle Defense</h1>
+                <p class="date">Última actualización: 21 de noviembre de 2026</p>
+            </header>
+
+            <div class="summary-card">
+                <strong>Resumen:</strong> Frontier Keep es un juego gratuito para un jugador que funciona sin conexión. Juega por diversión, no lo redistribuyas ni lo descompiles, y recuerda que tu progreso solo está en tu dispositivo.
+            </div>
+
+            <section>
+                <h2>1. Aceptación</h2>
+                <p>Al descargar o jugar "Frontier Keep: Castle Defense" aceptas estos términos. Si no estás de acuerdo, desinstala el juego.</p>
+            </section>
+            <section>
+                <h2>2. Licencia</h2>
+                <p>Recibes una licencia personal, no exclusiva e intransferible para instalar y jugar el juego en tus dispositivos con fines no comerciales.</p>
+            </section>
+            <section>
+                <h2>3. Restricciones</h2>
+                <p>No puedes:</p>
+                <ul>
+                    <li>Copiar, vender, alquilar o redistribuir el juego o sus recursos.</li>
+                    <li>Descompilar, modificar o crear obras derivadas, salvo donde la ley lo permita.</li>
+                    <li>Usar el juego con fines ilícitos.</li>
+                </ul>
+            </section>
+            <section>
+                <h2>4. Progreso en el juego</h2>
+                <p>La Fama, los edificios y demás progreso no tienen valor monetario real y no se pueden canjear por dinero. El progreso solo se guarda en tu dispositivo; no podemos recuperar progreso perdido.</p>
+            </section>
+            <section>
+                <h2>5. Propiedad intelectual</h2>
+                <p>El juego, su código, modelos, gráficos, textos y sonidos pertenecen al desarrollador o se usan bajo licencia. Se reservan todos los derechos no concedidos expresamente.</p>
+            </section>
+            <section>
+                <h2>6. Exención de responsabilidad</h2>
+                <p>El juego se ofrece "tal cual", sin garantías de ningún tipo. En la medida permitida por la ley, el desarrollador no es responsable de daños derivados de su uso.</p>
+            </section>
+            <section>
+                <h2>7. Cambios</h2>
+                <p>Estos términos pueden actualizarse. Seguir usando el juego tras una actualización implica aceptar los nuevos términos.</p>
+            </section>
+            <section>
+                <h2>8. Contacto</h2>
+                <p>¿Preguntas sobre estos términos? Contacta con el desarrollador:</p>
+                <p><strong>Enes Sirkecioğlu</strong><br>
+                Desarrollador de Frontier Keep: Castle Defense<br>
+                Correo: <a href="mailto:enes.sirkecioglu1@gmail.com">enes.sirkecioglu1@gmail.com</a></p>
+            </section>
+        </div>
+
+        <footer>
+            &copy; 2026 Enes Sirkecioğlu. All rights reserved.<br>
+            <span style="font-size: 11px; opacity: 0.75;">Frontier Keep: Castle Defense &bull; com.enessirkecioglu.frontierkeep</span>
+        </footer>
+    </div>
+    <script>
+        var validLangs = ['en', 'tr', 'id', 'de', 'es'];
+        function setLanguage(lang) {
+            if (!validLangs.includes(lang)) { lang = 'en'; }
+            document.querySelectorAll('.lang-content').forEach(function(el) { el.classList.remove('active'); });
+            document.querySelectorAll('.lang-btn').forEach(function(el) { el.classList.remove('active'); });
+            var targetContent = document.getElementById('content-' + lang);
+            var targetBtn = document.getElementById('btn-' + lang);
+            if (targetContent) targetContent.classList.add('active');
+            if (targetBtn) targetBtn.classList.add('active');
+            document.documentElement.lang = lang;
+            try {
+                var url = new URL(window.location);
+                url.searchParams.set('lang', lang);
+                window.history.replaceState({}, '', url);
+            } catch(e) {}
+        }
+        var params = new URLSearchParams(window.location.search);
+        var initialLang = params.get('lang');
+        if (!initialLang) {
+            initialLang = (navigator.language || 'en').substring(0, 2).toLowerCase();
+        }
+        setLanguage(initialLang);
+    </script>
+</body>
+</html>
